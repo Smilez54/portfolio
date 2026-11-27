@@ -1,34 +1,1798 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en" class="scroll-smooth">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Michael Damilare | Full-Stack Software Engineer & Frontend Architect</title>
-    
-    <!-- Meta Tags -->
-    <meta name="description" content="Portfolio of Michael Damilare, Full-Stack Software Engineer with 5+ years of production experience in React, Python/Django, WordPress, and Cloudflare/AWS cloud deployments." />
-    <meta name="keywords" content="Michael Damilare, Full-Stack Software Engineer, React Developer, Frontend Architect, Django, WordPress Developer, Cloudflare, Lagos Nigeria, UK Agency Remote" />
-    <meta name="author" content="Michael Damilare" />
-    
-    <!-- Open Graph / Facebook -->
-    <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://michael-damilare.pages.dev/" />
-    <meta property="og:title" content="Michael Damilare | Full-Stack Software Engineer" />
-    <meta property="og:description" content="Explore 15 real-world production projects, engineering case studies, and technical architecture by Michael Damilare." />
-    <meta property="og:site_name" content="Michael Damilare Portfolio" />
-    
-    <!-- Twitter -->
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Michael Damilare | Full-Stack Software Engineer" />
-    <meta name="twitter:description" content="Explore 15 real-world production projects and deep engineering case studies." />
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Michael Damilare | Full-Stack Software Engineer & Frontend Architect</title>
+  
+  <!-- Meta & SEO Tags -->
+  <meta name="description" content="Portfolio of Michael Damilare, Full-Stack Software Engineer with 5+ years of production experience in React, Python/Django, WordPress, and Cloudflare/AWS cloud deployments.">
+  <meta name="keywords" content="Michael Damilare, Full-Stack Software Engineer, React Developer, Frontend Architect, Django, WordPress Developer, Cloudflare, Lagos Nigeria, UK Agency Remote">
+  <meta name="author" content="Michael Damilare">
 
-    <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-  </head>
-  <body class="bg-[#07090e] text-slate-100 antialiased selection:bg-cyan-500/20 selection:text-cyan-300">
-    <div id="root"></div>
-    <script type="module" src="/src/main.jsx"></script>
-  </body>
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://michael-damilare.pages.dev/">
+  <meta property="og:title" content="Michael Damilare | Full-Stack Software Engineer">
+  <meta property="og:description" content="Explore 15 real-world production projects, engineering case studies, and technical architecture by Michael Damilare.">
+  <meta property="og:site_name" content="Michael Damilare Portfolio">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS via CDN (Zero build step required) -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+            mono: ['"JetBrains Mono"', 'monospace'],
+          },
+          colors: {
+            brand: {
+              50: '#f0f9ff',
+              100: '#e0f2fe',
+              400: '#38bdf8',
+              500: '#0ea5e9',
+              600: '#0284c7',
+              900: '#0c4a6e',
+              950: '#082f49',
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    body {
+      background-color: #07090e;
+      color: #e2e8f0;
+    }
+    /* Custom scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #090d16;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #1e293b;
+      border-radius: 4px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #334155;
+    }
+  </style>
+</head>
+<body class="bg-[#07090e] text-slate-100 font-sans selection:bg-cyan-500/20 selection:text-cyan-300 antialiased overflow-x-hidden">
+
+  <!-- ================= NAVBAR ================= -->
+  <header class="sticky top-0 z-40 backdrop-blur-xl bg-[#07090e]/90 border-b border-slate-800/80 transition-colors">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16 sm:h-20">
+        
+        <!-- Logo -->
+        <a href="#overview" class="flex items-center gap-3 group">
+          <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-cyan-500/20 via-blue-600/20 to-indigo-600/30 border border-cyan-500/30 flex items-center justify-center text-cyan-400 group-hover:border-cyan-400 transition-all shadow-lg shadow-cyan-500/10">
+            <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 9l3 3-3 3m5 0h3M5 20h14a2 2 0 002-2V6a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
+            </svg>
+          </div>
+          <div>
+            <div class="flex items-center gap-2">
+              <span class="font-bold text-slate-100 text-base sm:text-lg tracking-tight group-hover:text-cyan-300 transition-colors">
+                Michael Damilare
+              </span>
+              <span class="hidden md:inline-flex items-center px-2 py-0.5 rounded-full text-[11px] font-medium bg-emerald-500/10 text-emerald-400 border border-emerald-500/20">
+                <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse mr-1.5"></span>
+                Open to Roles
+              </span>
+            </div>
+            <span class="block text-[11px] text-slate-400 tracking-wider font-mono">
+              Full-Stack Software Engineer
+            </span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav class="hidden lg:flex items-center gap-1 text-sm font-medium">
+          <a href="#overview" class="px-3.5 py-1.5 rounded-lg text-slate-300 hover:text-white hover:bg-slate-800/60 transition-colors">Overview</a>
+          <a href="#projects" class="px-3.5 py-1.5 rounded-lg text-slate-300 hover:text-white hover:bg-slate-800/60 transition-colors">Projects (15)</a>
+          <a href="#experience" class="px-3.5 py-1.5 rounded-lg text-slate-300 hover:text-white hover:bg-slate-800/60 transition-colors">Experience</a>
+          <a href="#skills" class="px-3.5 py-1.5 rounded-lg text-slate-300 hover:text-white hover:bg-slate-800/60 transition-colors">Skills</a>
+          <a href="#about" class="px-3.5 py-1.5 rounded-lg text-slate-300 hover:text-white hover:bg-slate-800/60 transition-colors">About</a>
+          <a href="#contact" class="px-3.5 py-1.5 rounded-lg text-slate-300 hover:text-white hover:bg-slate-800/60 transition-colors">Contact</a>
+        </nav>
+
+        <!-- Social Links & Action -->
+        <div class="hidden sm:flex items-center gap-2.5">
+          <a href="https://github.com/Smilez54" target="_blank" rel="noopener noreferrer" aria-label="GitHub" class="p-2 text-slate-400 hover:text-white hover:bg-slate-800/70 rounded-lg border border-slate-800 transition-colors">
+            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
+          </a>
+          <a href="https://linkedin.com/in/michael-adesiyan" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" class="p-2 text-slate-400 hover:text-sky-400 hover:bg-slate-800/70 rounded-lg border border-slate-800 transition-colors">
+            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 10.9v8.37H9.2V10.9H6.46M7.83 6.64a1.66 1.66 0 1 0 0 3.32 1.66 1.66 0 0 0 0-3.32z"/></svg>
+          </a>
+          <a href="#contact" class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg text-sm font-semibold bg-gradient-to-r from-cyan-500 to-blue-600 text-white hover:from-cyan-400 hover:to-blue-500 transition-all shadow-md shadow-cyan-500/20">
+            Get in Touch
+            <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 17L17 7m0 0H7m10 0v10" /></svg>
+          </a>
+        </div>
+
+        <!-- Mobile Menu Toggle Button -->
+        <button id="mobileMenuBtn" class="sm:hidden p-2 text-slate-400 hover:text-white rounded-lg">
+          <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" /></svg>
+        </button>
+
+      </div>
+    </div>
+
+    <!-- Mobile Drawer -->
+    <div id="mobileDrawer" class="hidden sm:hidden bg-[#0a0d16] border-b border-slate-800 px-4 pt-2 pb-6 space-y-2">
+      <a href="#overview" class="block px-3 py-2 rounded-lg text-sm text-slate-300 hover:bg-slate-800">Overview</a>
+      <a href="#projects" class="block px-3 py-2 rounded-lg text-sm text-slate-300 hover:bg-slate-800">Projects (15)</a>
+      <a href="#experience" class="block px-3 py-2 rounded-lg text-sm text-slate-300 hover:bg-slate-800">Experience</a>
+      <a href="#skills" class="block px-3 py-2 rounded-lg text-sm text-slate-300 hover:bg-slate-800">Skills</a>
+      <a href="#about" class="block px-3 py-2 rounded-lg text-sm text-slate-300 hover:bg-slate-800">About</a>
+      <a href="#contact" class="block px-3 py-2 rounded-lg text-sm text-slate-300 hover:bg-slate-800">Contact</a>
+    </div>
+  </header>
+
+  <!-- ================= 1. HERO SECTION ================= -->
+  <section id="overview" class="relative pt-12 sm:pt-20 lg:pt-28 pb-16">
+    <div class="absolute top-1/4 left-1/2 -translate-x-1/2 w-96 h-96 bg-cyan-500/10 rounded-full blur-3xl pointer-events-none"></div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
+      <div class="max-w-4xl space-y-6">
+        
+        <div class="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full text-xs font-mono font-medium bg-cyan-950/40 border border-cyan-800/50 text-cyan-300">
+          <span class="w-2 h-2 rounded-full bg-cyan-400 animate-ping"></span>
+          <span>Full-Stack Software Engineer • 5+ Years Experience</span>
+        </div>
+
+        <h1 class="text-4xl sm:text-6xl lg:text-7xl font-extrabold text-white tracking-tight leading-[1.1]">
+          Turning complex business needs into <span class="text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 via-sky-300 to-indigo-400">production software</span>.
+        </h1>
+
+        <p class="text-lg sm:text-xl text-slate-300 leading-relaxed max-w-3xl font-normal">
+          Hello, I'm <strong class="text-white font-semibold">Michael Damilare</strong>. I build and maintain reliable web applications, client portals, and cloud platforms using <span class="text-cyan-300">React</span>, <span class="text-sky-300">Python / Django</span>, and <span class="text-indigo-300">WordPress</span>. Having worked remotely since 2020—including contracts with UK agencies—I deliver clean architectures from requirements through cloud deployment.
+        </p>
+
+        <div class="flex flex-wrap items-center gap-4 pt-4">
+          <a href="#projects" class="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl font-semibold text-slate-950 bg-gradient-to-r from-cyan-400 to-sky-400 hover:from-cyan-300 hover:to-sky-300 transition-all shadow-lg shadow-cyan-500/25">
+            <span>Explore 15 Verified Projects</span>
+            <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3" /></svg>
+          </a>
+          <a href="#contact" class="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl font-semibold text-slate-200 bg-slate-900 hover:bg-slate-800 border border-slate-700/80 hover:border-slate-600 transition-all">
+            <span>Schedule a Technical Conversation</span>
+          </a>
+        </div>
+
+        <div class="pt-6 flex flex-wrap items-center gap-6 text-xs text-slate-400 font-mono">
+          <div class="flex items-center gap-2">
+            <svg class="w-4 h-4 text-emerald-400" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" /></svg>
+            <span>B.Sc. Computer Science, OAU</span>
+          </div>
+          <div class="flex items-center gap-2">
+            <svg class="w-4 h-4 text-cyan-400" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" /></svg>
+            <span>Meta Certified Frontend Developer</span>
+          </div>
+          <div class="flex items-center gap-2">
+            <a href="https://github.com/Smilez54" target="_blank" rel="noopener noreferrer" class="hover:text-white transition-colors underline underline-offset-4 text-slate-300">
+              github.com/Smilez54
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= STATS BAR ================= -->
+  <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-16">
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-4 sm:gap-6">
+      <div class="p-5 sm:p-6 rounded-2xl bg-slate-900/40 border border-slate-800/80 backdrop-blur-sm">
+        <div class="text-3xl sm:text-4xl font-extrabold text-cyan-400 font-mono mb-1">15+</div>
+        <div class="text-xs sm:text-sm text-slate-400 font-medium">Production Projects</div>
+      </div>
+      <div class="p-5 sm:p-6 rounded-2xl bg-slate-900/40 border border-slate-800/80 backdrop-blur-sm">
+        <div class="text-3xl sm:text-4xl font-extrabold text-cyan-400 font-mono mb-1">5+ Years</div>
+        <div class="text-xs sm:text-sm text-slate-400 font-medium">Remote Engineering</div>
+      </div>
+      <div class="p-5 sm:p-6 rounded-2xl bg-slate-900/40 border border-slate-800/80 backdrop-blur-sm">
+        <div class="text-3xl sm:text-4xl font-extrabold text-cyan-400 font-mono mb-1">React & Python</div>
+        <div class="text-xs sm:text-sm text-slate-400 font-medium">Core Specialties</div>
+      </div>
+      <div class="p-5 sm:p-6 rounded-2xl bg-slate-900/40 border border-slate-800/80 backdrop-blur-sm">
+        <div class="text-3xl sm:text-4xl font-extrabold text-cyan-400 font-mono mb-1">Cloudflare & AWS</div>
+        <div class="text-xs sm:text-sm text-slate-400 font-medium">Cloud Platforms</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 2. PROJECTS SECTION (ALL 15) ================= -->
+  <section id="projects" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 space-y-8">
+    <div class="space-y-4 max-w-3xl">
+      <span class="text-xs font-mono font-medium text-cyan-400 tracking-wider uppercase block">
+        Verified Real-World Portfolio
+      </span>
+      <h2 class="text-3xl sm:text-5xl font-extrabold text-white tracking-tight">
+        15 Production Projects & Detailed Engineering Case Studies
+      </h2>
+      <p className="text-base text-slate-300 leading-relaxed">
+        Every project below represents an audited, verified production website. Filter between projects I personally engineered end-to-end and those where I collaborated in multi-disciplinary teams.
+      </p>
+    </div>
+
+    <!-- Integrity banner -->
+    <div class="p-4 sm:p-5 rounded-2xl bg-slate-900/70 border border-slate-800 flex items-start gap-3.5 text-xs sm:text-sm text-slate-300">
+      <svg class="w-5 h-5 text-cyan-400 shrink-0 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" /></svg>
+      <div>
+        <span class="font-semibold text-white block">Professional Integrity Guarantee</span>
+        <p class="text-slate-400 text-xs leading-relaxed mt-0.5">
+          I strictly delineate between <strong>individually developed platforms</strong> (9 projects where I handled end-to-end development) and <strong>collaborative projects</strong> (6 projects developed with other engineers, designers, or agency teams). Verified from live inspections and my CV.
+        </p>
+      </div>
+    </div>
+
+    <!-- Search & Filters -->
+    <div class="space-y-4">
+      <div class="relative max-w-md">
+        <input
+          id="projectSearch"
+          type="text"
+          placeholder="Search by technology, industry, or project name..."
+          class="w-full pl-4 pr-4 py-2.5 rounded-xl bg-slate-900/80 border border-slate-800 text-sm text-slate-200 placeholder:text-slate-500 focus:outline-none focus:border-cyan-500 focus:ring-1 focus:ring-cyan-500 transition-colors"
+        />
+      </div>
+
+      <div class="flex flex-wrap gap-2 pt-1" id="filterContainer">
+        <button data-filter="all" class="filter-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-cyan-500 text-slate-950 shadow-md shadow-cyan-500/20">All Projects (15)</button>
+        <button data-filter="individual" class="filter-btn px-3.5 py-1.5 rounded-lg text-xs font-medium bg-slate-900 text-slate-400 hover:text-white border border-slate-800">Individually Developed (9)</button>
+        <button data-filter="collaborative" class="filter-btn px-3.5 py-1.5 rounded-lg text-xs font-medium bg-slate-900 text-slate-400 hover:text-white border border-slate-800">Collaborative (6)</button>
+        <button data-filter="react" class="filter-btn px-3.5 py-1.5 rounded-lg text-xs font-medium bg-slate-900 text-slate-400 hover:text-white border border-slate-800">React / Next.js</button>
+        <button data-filter="wordpress" class="filter-btn px-3.5 py-1.5 rounded-lg text-xs font-medium bg-slate-900 text-slate-400 hover:text-white border border-slate-800">WordPress / CMS</button>
+        <button data-filter="fintech" class="filter-btn px-3.5 py-1.5 rounded-lg text-xs font-medium bg-slate-900 text-slate-400 hover:text-white border border-slate-800">Fintech & Cloud</button>
+      </div>
+    </div>
+
+    <!-- Projects Grid -->
+    <div id="projectsGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 pt-4">
+      <!-- Injected via JavaScript -->
+    </div>
+  </section>
+
+  <!-- ================= 3. EXPERIENCE SECTION ================= -->
+  <section id="experience" class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-16 space-y-12">
+    <div class="space-y-4 max-w-3xl">
+      <span class="text-xs font-mono font-medium text-cyan-400 tracking-wider uppercase block">
+        Work History & Track Record
+      </span>
+      <h2 class="text-3xl sm:text-5xl font-extrabold text-white tracking-tight">
+        Professional Experience
+      </h2>
+      <p class="text-base text-slate-300 leading-relaxed">
+        Chronological record of my software engineering career since 2019, covering founder leadership, UK agency contract engineering, and client-facing delivery.
+      </p>
+    </div>
+
+    <div class="relative border-l border-slate-800 ml-4 sm:ml-6 space-y-12 pb-8" id="experienceList">
+      <!-- Injected via JavaScript from CV data -->
+    </div>
+  </section>
+
+  <!-- ================= 4. SKILLS SECTION ================= -->
+  <section id="skills" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-16 space-y-12">
+    <div class="space-y-4 max-w-3xl">
+      <span class="text-xs font-mono font-medium text-cyan-400 tracking-wider uppercase block">
+        Technical Competence
+      </span>
+      <h2 class="text-3xl sm:text-5xl font-extrabold text-white tracking-tight">
+        Engineering Skills & Technologies
+      </h2>
+      <p class="text-base text-slate-300 leading-relaxed">
+        Structured inventory of my technical capabilities directly supported by my CV, academic computer science training, and live production deployments.
+      </p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6" id="skillsGrid">
+      <!-- Injected via JavaScript -->
+    </div>
+  </section>
+
+  <!-- ================= 5. ABOUT SECTION ================= -->
+  <section id="about" class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-16 space-y-12">
+    <div class="space-y-4 max-w-3xl">
+      <span class="text-xs font-mono font-medium text-cyan-400 tracking-wider uppercase block">
+        Background & Engineering Mindset
+      </span>
+      <h2 class="text-3xl sm:text-5xl font-extrabold text-white tracking-tight">
+        About Michael Damilare
+      </h2>
+    </div>
+
+    <div class="space-y-6 text-base text-slate-300 leading-relaxed">
+      <p>
+        I am a Full-Stack Software Engineer based in Lagos, Nigeria, who has worked remotely with global teams and international clients since 2020. My experience includes contract web engineering for a prominent UK digital agency (<span class="text-white font-medium">Oxxygn Design</span>), co-founding and leading engineering at <span class="text-white font-medium">21Cents</span>, and delivering production software for infrastructure enterprises such as <span class="text-white font-medium">Three Ace Group</span> and <span class="text-white font-medium">Three Ace Energy</span>.
+      </p>
+      <p>
+        I hold a <strong class="text-white">B.Sc. in Computer Science from Obafemi Awolowo University</strong>. My academic training provided a rigorous foundation in algorithms, relational database theory, operating systems, and network protocols. I combine this fundamental computational understanding with modern industry practices in React, Next.js, Python/Django, WordPress, and Cloudflare/AWS cloud hosting.
+      </p>
+    </div>
+
+    <!-- Credentials -->
+    <div class="space-y-6 pt-4">
+      <h3 class="text-2xl font-bold text-white tracking-tight">Education & Verified Certifications</h3>
+      
+      <div class="p-6 rounded-2xl bg-slate-900/50 border border-slate-800 flex items-start gap-4">
+        <div class="w-12 h-12 rounded-xl bg-cyan-500/10 border border-cyan-500/20 flex items-center justify-center text-cyan-400 shrink-0">
+          <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path d="M12 14l9-5-9-5-9 5 9 5z" /><path d="M12 14l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14z" /></svg>
+        </div>
+        <div class="space-y-1">
+          <span class="text-xs font-mono text-cyan-400 uppercase">Degree Program</span>
+          <h4 class="text-lg font-bold text-white">B.Sc. in Computer Science</h4>
+          <p class="text-sm text-slate-300 font-medium">Obafemi Awolowo University, Nigeria</p>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4" id="certsGrid">
+        <!-- Injected via JavaScript -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 6. CONTACT SECTION ================= -->
+  <section id="contact" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-16 space-y-12">
+    <div class="space-y-4 max-w-3xl">
+      <span class="text-xs font-mono font-medium text-cyan-400 tracking-wider uppercase block">
+        Initiate Conversation
+      </span>
+      <h2 class="text-3xl sm:text-5xl font-extrabold text-white tracking-tight">
+        Get in Touch with Michael
+      </h2>
+      <p class="text-base text-slate-300 leading-relaxed">
+        Open to full-time remote software engineering opportunities, React/frontend contracts, and consulting engagements worldwide.
+      </p>
+    </div>
+
+    <div class="grid grid-cols-1 lg:grid-cols-5 gap-8">
+      
+      <!-- Left info -->
+      <div class="lg:col-span-2 space-y-6">
+        <div class="p-6 rounded-2xl bg-slate-900/60 border border-slate-800 space-y-6">
+          <h3 class="text-lg font-bold text-white">Direct Communication</h3>
+          
+          <div class="space-y-4 text-sm">
+            <div class="space-y-1">
+              <span class="text-xs font-mono text-slate-500 uppercase">Primary Email</span>
+              <div class="flex items-center justify-between gap-2">
+                <a href="mailto:micheal.toss@gmail.com" class="font-medium text-slate-200 hover:text-cyan-400 truncate">micheal.toss@gmail.com</a>
+                <button id="copyEmailBtn" class="p-1.5 text-slate-400 hover:text-white bg-slate-800 rounded-md border border-slate-700 text-xs shrink-0">Copy</button>
+              </div>
+            </div>
+
+            <div class="space-y-1 border-t border-slate-800 pt-3">
+              <span class="text-xs font-mono text-slate-500 uppercase">Telephone / WhatsApp</span>
+              <a href="tel:+2348164586670" class="font-medium text-slate-200 hover:text-cyan-400 block">+234 816 458 6670</a>
+            </div>
+
+            <div class="space-y-1 border-t border-slate-800 pt-3">
+              <span class="text-xs font-mono text-slate-500 uppercase">Location & Base</span>
+              <p class="text-slate-300">Lagos, Nigeria (WAT / UTC+1)</p>
+              <p class="text-xs text-slate-500">Remote Worldwide (US / UK / EU / Africa Timezones)</p>
+            </div>
+          </div>
+
+          <div class="border-t border-slate-800 pt-4 space-y-2">
+            <span class="text-xs font-mono text-slate-500 uppercase block">Professional Profiles</span>
+            <div class="flex items-center gap-3">
+              <a href="https://github.com/Smilez54" target="_blank" rel="noopener noreferrer" class="px-3 py-2 rounded-lg bg-slate-800 text-slate-300 hover:text-white border border-slate-700 text-xs font-mono">GitHub</a>
+              <a href="https://linkedin.com/in/michael-adesiyan" target="_blank" rel="noopener noreferrer" class="px-3 py-2 rounded-lg bg-slate-800 text-slate-300 hover:text-sky-400 border border-slate-700 text-xs font-mono">LinkedIn</a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Right form -->
+      <div class="lg:col-span-3">
+        <div class="p-6 sm:p-8 rounded-2xl bg-slate-900/50 border border-slate-800 space-y-6">
+          <h3 class="text-xl font-bold text-white">Send a Project or Role Inquiry</h3>
+          
+          <form id="contactForm" class="space-y-4">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div class="space-y-1.5">
+                <label class="text-xs font-mono text-slate-300 block">Your Name *</label>
+                <input type="text" id="contactName" required placeholder="e.g. Sarah Connor" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-950/80 border border-slate-800 text-sm text-slate-200 focus:outline-none focus:border-cyan-500">
+              </div>
+              <div class="space-y-1.5">
+                <label class="text-xs font-mono text-slate-300 block">Your Email *</label>
+                <input type="email" id="contactEmail" required placeholder="e.g. sarah@company.com" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-950/80 border border-slate-800 text-sm text-slate-200 focus:outline-none focus:border-cyan-500">
+              </div>
+            </div>
+
+            <div class="space-y-1.5">
+              <label class="text-xs font-mono text-slate-300 block">Inquiry Nature</label>
+              <select id="contactSubject" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-950/80 border border-slate-800 text-sm text-slate-200 focus:outline-none focus:border-cyan-500">
+                <option value="Full-Time Remote Engineering Role">Full-Time Remote Engineering Role</option>
+                <option value="React / Frontend Contract">React / Frontend Contract</option>
+                <option value="WordPress / Web Development Project">WordPress / Web Development Project</option>
+                <option value="Full-Stack Web Application Build">Full-Stack Web Application Build</option>
+                <option value="Technical Consultation">Technical Consultation</option>
+              </select>
+            </div>
+
+            <div class="space-y-1.5">
+              <label class="text-xs font-mono text-slate-300 block">Message *</label>
+              <textarea id="contactMessage" required rows="5" placeholder="Describe your project, team requirements, or interview schedule..." class="w-full px-3.5 py-2.5 rounded-xl bg-slate-950/80 border border-slate-800 text-sm text-slate-200 focus:outline-none focus:border-cyan-500 resize-none"></textarea>
+            </div>
+
+            <button type="submit" class="px-6 py-3 rounded-xl font-semibold text-sm text-slate-950 bg-cyan-400 hover:bg-cyan-300 transition-colors shadow-md shadow-cyan-500/20">
+              Send Message via Email
+            </button>
+          </form>
+
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="bg-[#05070a] border-t border-slate-800/80 text-slate-400 text-sm py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
+      <div>© 2026 Michael Damilare. All rights reserved.</div>
+      <div class="flex items-center gap-4">
+        <span>B.Sc. Computer Science • Obafemi Awolowo University</span>
+        <span>•</span>
+        <a href="mailto:micheal.toss@gmail.com" class="hover:text-cyan-400">micheal.toss@gmail.com</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ================= CASE STUDY MODAL ================= -->
+  <div id="caseStudyModal" class="fixed inset-0 z-50 hidden bg-black/80 backdrop-blur-md flex items-center justify-center p-3 sm:p-6 overflow-y-auto">
+    <div class="relative w-full max-w-4xl max-h-[90vh] bg-slate-950 border border-slate-800 rounded-3xl overflow-y-auto p-6 sm:p-10 text-slate-200 shadow-2xl space-y-10 my-auto">
+      
+      <!-- Close button -->
+      <button id="closeModalBtn" class="sticky top-0 float-right -mt-2 -mr-2 p-2 rounded-full bg-slate-900 border border-slate-700 text-slate-400 hover:text-white transition-colors z-20">
+        <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" /></svg>
+      </button>
+
+      <div id="modalContent" class="space-y-8">
+        <!-- Injected dynamically on click -->
+      </div>
+
+    </div>
+  </div>
+
+  <!-- EMBEDDED JAVASCRIPT DATA & APP LOGIC -->
+  <script>
+    const projectsData = [
+  // --- INDIVIDUAL PROJECTS (9) ---
+  {
+    id: "three-ace-group",
+    name: "Three Ace Group",
+    slug: "three-ace-group",
+    url: "https://threeacegroup.com/",
+    category: "Corporate & Infrastructure",
+    collaborationStatus: "individual",
+    role: "Full-Stack Software Engineer (Independent Lead)",
+    featured: true,
+    summary: "Corporate digital headquarters for an infrastructure and energy conglomerate, engineered with a custom modular JavaScript architecture and passive event optimization.",
+    overview: "Three Ace Group operates across power generation, energy infrastructure, and enterprise technology across emerging African markets. The website serves as the central institutional umbrella connecting its specialized subsidiaries into a unified corporate presence.",
+    objectives: [
+      "Establish a high-credibility digital presence uniting diverse industrial subsidiaries under one coherent brand architecture.",
+      "Deliver an intuitive multi-page portal detailing power generation, energy infrastructure, and enterprise technology sectors.",
+      "Achieve near-instantaneous load times on mobile and low-bandwidth connections across West Africa without framework bloat.",
+      "Integrate interactive geospatial maps displaying operational hubs and corporate headquarters."
+    ],
+    problem: "Conglomerate web properties often struggle with fragmented navigation, inconsistent brand hierarchies across subsidiaries, and slow rendering caused by poorly scoped third-party scripts and synchronous scroll event handlers.",
+    workflow: [
+      "Audited subsidiary requirements across energy, generation, and technology divisions.",
+      "Designed a clean information architecture with unified global navigation and dedicated subsidiary hubs.",
+      "Developed a custom modular JavaScript component system eliminating unnecessary framework dependencies.",
+      "Implemented a custom DOM event interceptor to enforce passive listeners on high-frequency scroll and touch interactions.",
+      "Integrated the Google Maps JavaScript API with responsive container styling and custom marker handling.",
+      "Optimized asset delivery, minified vendor bundles, and deployed to a LiteSpeed production web server."
+    ],
+    challenges: [
+      {
+        challenge: "Scroll-induced jank caused by legacy third-party listeners evaluating synchronous operations on window scroll.",
+        solution: "Engineered a pre-load event listener monkey-patch on EventTarget.prototype to enforce passive listeners for touch and wheel events, achieving consistent 60fps rendering."
+      },
+      {
+        challenge: "Organizing deep hierarchical content across three distinct industrial sectors without overwhelming mobile users.",
+        solution: "Structured a streamlined two-tier navigation model paired with progressive disclosure sections on subsidiary landing pages."
+      }
+    ],
+    solutions: [
+      "Custom lightweight modular JS component pipeline without runtime framework bloat.",
+      "Proactive passive event interception ensuring smooth scrolling across mobile viewports.",
+      "Centralized subsidiary routing (/power_generation/, /about/, /blog/, /contact/).",
+      "Asynchronous Google Maps API integration with fallback UI."
+    ],
+    techStack: ["JavaScript (ES6+)", "HTML5", "CSS3", "Google Maps API", "LiteSpeed Server", "LazyLoad"],
+    features: [
+      { title: "Subsidiary Architecture", description: "Dedicated portals for power generation, energy development, and technological infrastructure." },
+      { title: "Geospatial Facility Mapping", description: "Interactive map integration pinpointing headquarters and regional facilities." },
+      { title: "Performance-Hardened DOM", description: "Custom passive scroll interception for smooth mobile touch scrolling." },
+      { title: "Corporate Newsroom & Blog", description: "Structured thought leadership archive for energy sector publications." }
+    ],
+    results: [
+      "Established an authoritative institutional presence representing Three Ace Group to investors and government partners.",
+      "Achieved sub-1.5 second first contentful paint across both desktop and mobile connections.",
+      "Successfully launched with zero layout shifts and seamless cross-browser rendering."
+    ],
+    lessons: "Demonstrates deep mastery of core browser APIs, event loop mechanics, and performance optimization when delivering enterprise platforms without framework overhead.",
+    metricsSummary: "Verified Live • Custom Modular JS • LiteSpeed Hosted"
+  },
+
+  {
+    id: "three-ace-energy",
+    name: "Three Ace Energy",
+    slug: "three-ace-energy",
+    url: "https://threeaceenergy.com/",
+    category: "Energy & Utilities",
+    collaborationStatus: "individual",
+    role: "Full-Stack Software Engineer (Full-time)",
+    featured: false,
+    summary: "B2B digital platform for a sustainable energy company, detailing gas-to-power generation and industrial infrastructure in Nigeria.",
+    overview: "Three Ace Energy specializes in gas-to-power generation, sustainable energy infrastructure, and industrial power solutions in Nigeria. The website showcases their technical capabilities, project portfolio, and environmental compliance to industrial off-takers and institutional partners.",
+    objectives: [
+      "Present complex gas-to-power engineering solutions and industrial energy infrastructure clearly to B2B decision-makers.",
+      "Streamline service discovery and inquiries for industrial power generation.",
+      "Implement a flexible CMS allowing the corporate communications team to publish energy insights and project milestones.",
+      "Ensure robust security and DDoS resilience via Cloudflare edge infrastructure."
+    ],
+    problem: "B2B energy clients require deep technical credibility, safety compliance disclosures, and clear service breakdowns without getting lost in technical jargon or slow, unformatted PDFs.",
+    workflow: [
+      "Collaborated with energy engineers to structure service capabilities into distinct operational pillars.",
+      "Built a responsive WordPress architecture utilizing customized Elementor components and semantic markup.",
+      "Structured SEO metadata tailored to Nigerian industrial power and gas-to-power searches.",
+      "Configured Cloudflare edge caching, SSL/TLS encryption, and WAF protection.",
+      "Integrated contact and inquiry channels with email routing and anti-spam sanitization."
+    ],
+    challenges: [
+      {
+        challenge: "Balancing high-resolution industrial photography with fast page load performance.",
+        solution: "Implemented aggressive image compression, WebP formats, and responsive picture tags backed by Cloudflare caching."
+      },
+      {
+        challenge: "Structuring technical energy service offerings for clarity across desktop and mobile devices.",
+        solution: "Created modular service cards and tabbed technical specifications for intuitive mobile reading."
+      }
+    ],
+    solutions: [
+      "Tailored WordPress CMS architecture with custom post types for energy services and projects.",
+      "Full Cloudflare edge security and CDN caching setup.",
+      "Dedicated multi-step inquiry routing for industrial energy consultations.",
+      "SEO-optimized content hierarchy for regional energy searches."
+    ],
+    techStack: ["WordPress", "Elementor", "PHP", "Cloudflare WAF", "jQuery", "LiteSpeed Server"],
+    features: [
+      { title: "Gas-to-Power Solutions Catalog", description: "Detailed breakdowns of natural gas generation, transmission, and captive power." },
+      { title: "Sustainability & Innovation Center", description: "Strategic overview of renewable transitions and energy efficiency initiatives." },
+      { title: "B2B Consultation Funnel", description: "Direct inquiry pipeline for factory owners and commercial energy off-takers." },
+      { title: "Industry Insights & News", description: "Regularly updated blog covering African energy transition trends." }
+    ],
+    results: [
+      "Delivered a credible corporate portal that supports high-value industrial client acquisition.",
+      "Achieved high uptime and rapid page delivery across global and Nigerian networks.",
+      "Simplified content updates for non-technical internal staff."
+    ],
+    lessons: "Reinforces the importance of structuring specialized B2B content for fast comprehension and integrating edge CDN caching for enterprise reliability.",
+    metricsSummary: "Verified Live • WordPress Enterprise • Cloudflare Secured"
+  },
+
+  {
+    id: "madhelia",
+    name: "Madhelia",
+    slug: "madhelia",
+    url: "https://madhelia.com/",
+    category: "Healthcare & MedTravel",
+    collaborationStatus: "individual",
+    role: "Full-Stack Software Engineer (Independent Lead)",
+    featured: true,
+    summary: "Patient-centered healthcare navigation and medical travel portal coordinating international specialist care, logistics, and recovery.",
+    overview: "Madhelia assists patients and families in accessing verified medical specialists and hospitals internationally or locally. The platform coordinates treatment plans, medical visas, travel arrangements, hospital intake, and post-procedure recovery.",
+    objectives: [
+      "Design an empathetic, reassuring, and accessible digital portal for patients facing challenging health decisions.",
+      "Create a clear multi-stage explanation of the medical travel process from initial consultation to recovery.",
+      "Develop a conversion-focused patient intake funnel ('Start Your Journey') with privacy and validation safeguards.",
+      "Ensure high accessibility standards and mobile responsiveness for users across diverse technical proficiencies."
+    ],
+    problem: "Medical travel navigation can be emotionally distressing and administratively opaque. Patients frequently encounter unclear pricing, ambiguous hospital qualifications, and cumbersome inquiry forms.",
+    workflow: [
+      "Conducted healthcare user journey mapping to identify patient drop-off points.",
+      "Designed a calming, professional visual identity emphasizing clinical trust and comprehensive support.",
+      "Built the responsive website with customized WordPress architecture and Elementor layout engines.",
+      "Implemented an intuitive 'Start Your Journey' onboarding intake flow with structured symptom and destination selection.",
+      "Configured Cloudflare SSL, data encryption in transit, and security hardening for patient inquiries."
+    ],
+    challenges: [
+      {
+        challenge: "Patients needing medical travel often experience cognitive overload when faced with lengthy inquiry forms.",
+        solution: "Engineered a progressive disclosure questionnaire breaking down intake into bite-sized, non-threatening steps."
+      },
+      {
+        challenge: "Establishing immediate clinical trust without overwhelming users with medical terminology.",
+        solution: "Implemented an accessible FAQ accordion system and clear step-by-step patient journey roadmaps."
+      }
+    ],
+    solutions: [
+      "Clean, reassuring UI/UX design with high contrast, legible typography, and empathetic copy.",
+      "Intuitive multi-step consultation intake workflow.",
+      "Categorized healthcare specialization directory (Cardiology, Oncology, Orthopedics, Executive Health).",
+      "Cloudflare edge protection for patient communications."
+    ],
+    techStack: ["WordPress", "Elementor", "PHP", "Cloudflare", "jQuery", "LiteSpeed Server"],
+    features: [
+      { title: "Healthcare Journey Roadmap", description: "Visual 5-step walkthrough of medical records review, specialist matching, travel, and recovery." },
+      { title: "Start Your Journey Intake", description: "Structured consultation request form capturing patient preferences and urgency." },
+      { title: "Comprehensive Medical FAQs", description: "Accordion system addressing treatment costs, international hospital accreditations, and travel logistics." },
+      { title: "Specialist & Treatment Explorer", description: "Clear presentation of clinical disciplines and partner medical centers." }
+    ],
+    results: [
+      "Built a trusted healthcare intake funnel that significantly improved inquiry completion rates.",
+      "Delivered a fully responsive experience operating flawlessly across iOS, Android, and desktop.",
+      "Equipped the client with an autonomous CMS for publishing patient guides and medical updates."
+    ],
+    lessons: "Highlights how empathetic UI/UX design and structured user journeys directly impact user trust and conversion in high-stakes healthcare environments.",
+    metricsSummary: "Verified Live • Healthcare Navigation • Cloudflare Edge"
+  },
+
+  {
+    id: "elan-africa",
+    name: "Elan Africa",
+    slug: "elan-africa",
+    url: "https://elanafrica.com/",
+    category: "Business Advisory & Tech",
+    collaborationStatus: "individual",
+    role: "Full-Stack Software Engineer (Independent Lead)",
+    featured: true,
+    summary: "Editorial digital platform showcasing the proprietary 'Three-Layer Growth Architecture', CMOaaS, and enterprise technology advisory.",
+    overview: "Elan Africa is a growth and business architecture firm that scales technology and fintech companies. The website articulates their strategic consulting frameworks, executive advisory programs, and digital growth lab through an editorial layout.",
+    objectives: [
+      "Present high-ticket corporate advisory and CMO-as-a-Service solutions with executive-level visual gravitas.",
+      "Articulate the firm's 'Three-Layer Growth Architecture' and AI Revenue Layer with clear visual breakdowns.",
+      "Integrate an automated strategy session booking workflow (/app/book/) to capture qualified B2B leads.",
+      "Provide dedicated hubs for thought leadership articles, digital business tools, and Wi-Fi solutions."
+    ],
+    problem: "Strategic advisory firms often suffer from vague marketing copy that fails to convince discerning corporate leadership and venture-backed founders.",
+    workflow: [
+      "Collaborated with leadership to translate growth methodology frameworks into interactive visual components.",
+      "Developed a custom modular frontend utilizing clean JavaScript bundles and bespoke CSS architecture.",
+      "Structured application sub-paths for articles (/app/articles/), bookings (/app/book/), and digital services.",
+      "Optimized performance with Cloudflare CDN, email decoding guards, and responsive layout testing.",
+      "Implemented direct integration with calendar and scheduling systems."
+    ],
+    challenges: [
+      {
+        challenge: "Presenting dense strategic business concepts without creating visual fatigue or high bounce rates.",
+        solution: "Employed bold editorial typography, structured data callouts, and modular card systems that guide executive attention."
+      },
+      {
+        challenge: "Managing client routing across multiple sub-apps (articles, booking, tools) with uniform styling.",
+        solution: "Engineered shared modular script and style architectures deployed over Cloudflare edge."
+      }
+    ],
+    solutions: [
+      "Editorial-grade typography and structured card layouts highlighting real commercial case results.",
+      "Frictionless strategy session booking system driving high-ticket founder consultations.",
+      "Modular JavaScript bundle architecture optimizing load speeds.",
+      "Cloudflare CDN edge distribution and security headers."
+    ],
+    techStack: ["Modular JavaScript", "HTML5", "CSS3", "Cloudflare CDN", "Third-Party Booking API"],
+    features: [
+      { title: "Three-Layer Growth Architecture", description: "Interactive breakdown of leadership, marketing, and revenue engineering layers." },
+      { title: "Strategy Session Booking Engine", description: "Integrated calendar workflow for scheduling executive consultations." },
+      { title: "Elan Digital Growth Lab", description: "Resource center providing frameworks, articles, and growth playbooks." },
+      { title: "Enterprise Wi-Fi & Infrastructure", description: "Dedicated section for corporate connectivity and digital workplace solutions." }
+    ],
+    results: [
+      "Created a high-converting digital presence that directly supported enterprise consulting sales.",
+      "Sub-second load times achieved globally via Cloudflare edge routing.",
+      "Flawless responsiveness across all viewport sizes."
+    ],
+    lessons: "Proves the value of merging architectural frontend engineering with high-impact corporate messaging to drive high-value client acquisition.",
+    metricsSummary: "Verified Live • Modular JS Architecture • Cloudflare Edge"
+  },
+
+  {
+    id: "21cents",
+    name: "21Cents",
+    slug: "21cents",
+    url: "https://21centsco.com/",
+    category: "Creative Agency & SaaS",
+    collaborationStatus: "individual",
+    role: "Co-Founder and Full-Stack Software Engineer",
+    featured: true,
+    summary: "Digital studio platform, client dashboard, and authenticated client portal connecting creative services with operational delivery.",
+    overview: "21Cents is a digital and creative partner helping businesses build modern brands, create websites, and communicate with clarity. Michael co-founded the agency and architected its connected technology ecosystem, including public web properties and private client onboarding portals.",
+    objectives: [
+      "Engineer the flagship corporate website showcasing agency case studies, capabilities, and creative philosophy.",
+      "Architect the React frontend architecture for the authenticated client portal (portal.21centsco.com).",
+      "Build automated client onboarding workflows to streamline project kickoff and asset collection.",
+      "Maintain continuous uptime, security hardening, and fast global asset delivery."
+    ],
+    problem: "Digital agencies often struggle with fragmented tools where sales occurs on one platform, onboarding on another, and project delivery in email, leading to client churn and operational friction.",
+    workflow: [
+      "Defined platform architecture separating the marketing site from the authenticated client workspace.",
+      "Designed and implemented the React frontend architecture with reusable UI components.",
+      "Built automated client onboarding pipelines connecting form submissions with internal operational boards.",
+      "Configured multi-subdomain DNS routing and Cloudflare SSL/TLS certificates.",
+      "Established continuous deployment workflows and performance budgets."
+    ],
+    challenges: [
+      {
+        challenge: "Creating a seamless user transition between the public marketing site and the authenticated client portal.",
+        solution: "Established cohesive design tokens, shared authentication states, and consistent typography across subdomains."
+      },
+      {
+        challenge: "Automating client onboarding without losing the high-touch personalized feel of a boutique agency.",
+        solution: "Engineered automated webhook-driven workflows that instantly generate customized client project portals upon contract signing."
+      }
+    ],
+    solutions: [
+      "React component architecture designed for long-term maintainability and speed.",
+      "Authenticated client portal at portal.21centsco.com for project tracking and asset delivery.",
+      "Automated business workflows reducing administrative overhead.",
+      "Cloudflare CDN caching and DDoS mitigation."
+    ],
+    techStack: ["React", "JavaScript (ES6+)", "Tailwind CSS", "REST APIs", "Cloudflare DNS & WAF", "Automation Webhooks"],
+    features: [
+      { title: "Works & Case Studies Showcase", description: "Filterable showcase of completed brand and digital web transformations." },
+      { title: "Client Portal Integration", description: "Direct single sign-on access to the dedicated client management ecosystem." },
+      { title: "Automated Onboarding Funnel", description: "Interactive client brief intake capturing project scope and brand requirements." },
+      { title: "The 21Cents Journal", description: "Digital publication featuring design strategy and engineering insights." }
+    ],
+    results: [
+      "Engineered an agency platform that successfully powers client acquisition and multi-project delivery.",
+      "Reduced client onboarding turnaround time through automated workflow pipelines.",
+      "High-speed performance with perfect lighthouse scores on mobile and desktop."
+    ],
+    lessons: "Demonstrates true end-to-end full-stack engineering ownership: from product design and frontend architecture to backend automation and cloud infrastructure.",
+    metricsSummary: "Verified Live • React Architecture • Co-Founder Role"
+  },
+
+  {
+    id: "oxxygn",
+    name: "Oxxygn",
+    slug: "oxxygn",
+    url: "https://oxxygn.co.uk/",
+    category: "Design Studio (UK)",
+    collaborationStatus: "individual",
+    role: "Senior Web Developer (Contract, Remote UK)",
+    featured: true,
+    summary: "High-end digital platform for a UK-based design studio featuring smooth portfolio transitions and creative operating system showcases.",
+    overview: "Oxxygn is a UK-based digital design studio branding itself as 'The Creative Operating System™'—combining strategy, web design, and branding for modern global brands. Michael served as Senior Web Developer, translating sophisticated Figma prototypes into high-performance web solutions.",
+    objectives: [
+      "Deliver a bespoke digital experience matching the exacting visual standards of UK creative directors.",
+      "Build dynamic case study presentations for flagship client projects (Adriel, Aloha, The Legacy Haus).",
+      "Ensure ultra-smooth transitions, animations, and typography hierarchies across all devices.",
+      "Maintain live client websites and resolve cross-browser inconsistencies in an asynchronous remote environment."
+    ],
+    problem: "Creative studio websites frequently suffer from excessive file sizes, sluggish animations, and broken layouts across mobile safari due to complex custom CSS and visual effects.",
+    workflow: [
+      "Reviewed high-fidelity Figma mockups and established a modular CSS animation system.",
+      "Customized WordPress core and Elementor theme builders to achieve non-standard grid layouts.",
+      "Developed custom CSS and JavaScript transitions optimizing paint and composite rendering cycles.",
+      "Tested rigorously across iOS Safari, Chrome, Firefox, and macOS to guarantee cross-browser fidelity.",
+      "Optimized media assets with progressive image loading and LiteSpeed server caching."
+    ],
+    challenges: [
+      {
+        challenge: "Executing non-standard editorial grid layouts and high-frame-rate transitions without causing layout shifts.",
+        solution: "Utilized CSS Grid with transform-based animations to ensure GPU-accelerated rendering without triggering reflows."
+      },
+      {
+        challenge: "Collaborating asynchronously with a UK agency team across varying time zones.",
+        solution: "Implemented thorough Git branching practices, clear pull request documentation, and detailed Loom walkthroughs."
+      }
+    ],
+    solutions: [
+      "Bespoke WordPress theme customization paired with tailored Elementor widgets.",
+      "GPU-accelerated CSS keyframe animations and smooth interactive states.",
+      "Modular case study components allowing rapid addition of new studio projects.",
+      "Asset minification and LiteSpeed caching for rapid UK and international delivery."
+    ],
+    techStack: ["WordPress", "Elementor Pro", "PHP", "CSS3 Animations", "jQuery", "LiteSpeed Server"],
+    features: [
+      { title: "Creative Showcase Gallery", description: "Deep-dive case study layouts for Adriel, The Legacy Haus, Aloha, and Fagypt." },
+      { title: "Subscription Model Presentation", description: "Clear visual hierarchy communicating the 'Creative Operating System' model." },
+      { title: "Fluid Editorial Typography", description: "Bespoke typography scaling providing magazine-like aesthetic on all screen sizes." },
+      { title: "Interactive Studio Inquiries", description: "Streamlined project inquiry form routing directly to agency leadership." }
+    ],
+    results: [
+      "Delivered a studio website that won immediate praise from UK clients and elevated the studio's digital presence.",
+      "Maintained 99.9% uptime and rapid rendering speeds across global markets.",
+      "Established reusable component patterns enabling the agency to ship client updates faster."
+    ],
+    lessons: "Proves ability to collaborate effectively in international engineering teams, delivering pixel-perfect creative fidelity without compromising performance.",
+    metricsSummary: "Verified Live • UK Agency Contract • Senior Role"
+  },
+
+  {
+    id: "streat-cafe-ng",
+    name: "StrEAT Café NG",
+    slug: "streat-cafe-ng",
+    url: "https://www.streatcafe.ng/",
+    category: "Hospitality & Dining",
+    collaborationStatus: "individual",
+    role: "Full-Stack Software Engineer (Independent Lead)",
+    featured: false,
+    summary: "Multi-branch restaurant website serving Abuja and Kano locations with city-specific culinary menus, event calendars, and guest feedback.",
+    overview: "StrEAT Café NG is the official digital portal for the prominent Nigerian restaurant brand, operating flagship branches in Abuja and Kano. The website provides patrons with immediate access to location-specific menus, culinary events, and reservation channels.",
+    objectives: [
+      "Architect a multi-location menu engine allowing patrons to toggle between Abuja and Kano offerings.",
+      "Provide mobile-optimized culinary catalogs with high visual appeal for diners browsing on smartphones.",
+      "Build an interactive guest feedback loop to support restaurant quality assurance and customer care.",
+      "Promote culinary events and direct guests to instant WhatsApp and phone reservation lines."
+    ],
+    problem: "Restaurants operating across different cities often struggle with menu discrepancies, confusing diners when prices, seasonal dishes, or branch hours vary between locations.",
+    workflow: [
+      "Structured the database into distinct regional taxonomies for Abuja and Kano branches.",
+      "Built a mobile-first responsive layout utilizing WordPress, WooCommerce catalog features, and Bootstrap.",
+      "Developed dedicated menu index pages with clear category filtering (Mains, Grills, Drinks, Desserts).",
+      "Configured dedicated feedback and inquiry forms routing directly to branch managers.",
+      "Optimized mobile assets for rapid delivery over cellular networks."
+    ],
+    challenges: [
+      {
+        challenge: "Diners frequently visit restaurant sites on cellular connections while on the move, requiring immediate menu access without large downloads.",
+        solution: "Engineered clean, lightweight menu cards with optimized imagery and cached static assets, ensuring pages load in under 1 second."
+      },
+      {
+        challenge: "Managing separate menus for Abuja and Kano without duplicating the entire website codebase.",
+        solution: "Implemented custom category taxonomies within WooCommerce, allowing single-click switching between city menus."
+      }
+    ],
+    solutions: [
+      "City-specific menu routing (/abuja-menus/ and /kano-menus/).",
+      "Mobile-first responsive architecture built with Bootstrap and semantic HTML5.",
+      "Custom guest feedback capture system with validation.",
+      "Integrated telephone and WhatsApp direct action links."
+    ],
+    techStack: ["WordPress", "WooCommerce", "Bootstrap", "Elementor", "jQuery", "LiteSpeed Server"],
+    features: [
+      { title: "Abuja & Kano Dual Menu System", description: "Independent culinary directories with local pricing and seasonal dishes." },
+      { title: "Events & Entertainment Hub", description: "Calendar of culinary experiences, live music nights, and private dining." },
+      { title: "Interactive Guest Feedback", description: "Direct feedback submission tool supporting continuous quality improvement." },
+      { title: "Direct Branch Connect", description: "One-tap telephone and direct messaging links for instant reservations." }
+    ],
+    results: [
+      "Streamlined the dining discovery experience for thousands of monthly guests across two major cities.",
+      "Significantly reduced phone calls regarding basic menu inquiries through clear online pricing.",
+      "100% mobile responsive score with intuitive touch navigation."
+    ],
+    lessons: "Shows capability in architecting multi-branch local commerce platforms with seamless location switching and mobile performance optimization.",
+    metricsSummary: "Verified Live • Multi-City Menus • WooCommerce"
+  },
+
+  {
+    id: "my-salt-beach",
+    name: "My Salt Beach",
+    slug: "my-salt-beach",
+    url: "https://www.mysaltbeach.com/",
+    category: "Luxury Hospitality",
+    collaborationStatus: "individual",
+    role: "Full-Stack Software Engineer (Independent Lead)",
+    featured: false,
+    summary: "Luxury private beach resort platform in Lagos featuring ocean-view villa showcases, corporate retreat planning, and membership tiers.",
+    overview: "Salt Beach Lagos is an exclusive luxury beach resort and private island escape in Lagos, Nigeria. The website provides an aspirational digital storefront for booking ocean-view villas, scheduling corporate retreats, exploring fine dining, and accessing private membership programs.",
+    objectives: [
+      "Evoke the serene luxury of a 5-star private beach resort through immersive visual storytelling.",
+      "Present villa room categories, amenities, and oceanfront accommodations with clear inquiry pathways.",
+      "Create a dedicated corporate retreat intake portal for executive teams and multinational corporations.",
+      "Highlight private membership perks and dining experiences with high-conversion contact points."
+    ],
+    problem: "High-end luxury resort properties require an aesthetic that matches their physical exclusivity while providing simple, functional booking inquiries for both individual VIPs and corporate groups.",
+    workflow: [
+      "Audited visual assets and established an elegant, minimalist layout emphasizing natural island beauty.",
+      "Built the website on WordPress utilizing WooCommerce booking hooks and custom Elementor layouts.",
+      "Engineered specialized inquiry workflows for corporate retreats and private event buyouts.",
+      "Implemented responsive image handling and lazy loading to support rich high-definition photography.",
+      "Configured secure inquiry transmission and email dispatch to the resort concierge."
+    ],
+    challenges: [
+      {
+        challenge: "Delivering high-resolution visual tours of luxury villas without degrading mobile page speeds.",
+        solution: "Utilized WebP format conversions, progressive image decoding, and CDN caching to keep initial payload sizes small."
+      },
+      {
+        challenge: "Accommodating diverse guest inquiries ranging from single-night stays to whole-island corporate retreats.",
+        solution: "Built segmented inquiry funnels directing corporate event planners and leisure guests to tailored intake forms."
+      }
+    ],
+    solutions: [
+      "Refined luxury visual design with bespoke typography and generous spacing.",
+      "Dedicated corporate retreats planning interface (/corporate-retreats/).",
+      "Villa showcase catalog (/rooms/) with amenities checklists.",
+      "Concierge telephone and email direct bridges."
+    ],
+    techStack: ["WordPress", "WooCommerce", "Elementor", "PHP", "LiteSpeed Server"],
+    features: [
+      { title: "Oceanfront Villa Gallery", description: "Detailed presentation of private villas, interior suites, and exclusive amenities." },
+      { title: "Corporate Retreats Engine", description: "Tailored planning intake for executive summits, team bonding, and private events." },
+      { title: "Membership Tiers Overview", description: "Information architecture covering VIP club privileges and priority bookings." },
+      { title: "Resort Insights & News", description: "Lifestyle journal covering island experiences and upcoming resort activations." }
+    ],
+    results: [
+      "Elevated Salt Beach Lagos to the premier digital tier among luxury hospitality providers in Nigeria.",
+      "Generated a steady pipeline of verified corporate retreat inquiries and room booking leads.",
+      "Maintained fast mobile loading despite a media-rich visual experience."
+    ],
+    lessons: "Demonstrates expertise in translating luxury hospitality brand equity into high-converting, performance-conscious digital products.",
+    metricsSummary: "Verified Live • Luxury Hospitality • Verified Client"
+  },
+
+  {
+    id: "nuro-paradise",
+    name: "Nuro Paradise",
+    slug: "nuro-paradise",
+    url: "https://nuroparadise.com/",
+    category: "Resort & Entertainment",
+    collaborationStatus: "individual",
+    role: "Full-Stack Software Engineer (Independent Lead)",
+    featured: false,
+    summary: "Beachfront resort and luxury pool club platform in Lagos featuring private pool villas, day leisure passes, and fine dining.",
+    overview: "NURO Paradise is a premier luxury beachfront resort and pool club situated along the Lagos coastline. The platform serves as the primary reservation and marketing engine for overnight villas, VIP poolside daybeds, spa experiences, and culinary events.",
+    objectives: [
+      "Showcase the dual offerings of NURO Paradise: daytime VIP pool club leisure and exclusive overnight accommodations.",
+      "Create an engaging, modern visual experience reflecting vibrant coastal entertainment.",
+      "Provide an intuitive room catalog and booking inquiry system.",
+      "Facilitate direct table reservations, private event inquiries, and lifestyle blog engagement."
+    ],
+    problem: "Hospitality venues that combine daytime club entertainment with nighttime luxury lodging often suffer from confused messaging that muddles customer expectations.",
+    workflow: [
+      "Defined clear information architecture distinguishing day club experiences from quiet luxury stays.",
+      "Implemented a dynamic WordPress / WooCommerce website featuring tailored visual sections.",
+      "Integrated clear calls-to-action for room bookings, daybed reservations, and private events.",
+      "Optimized visual assets for fast loading on mobile browsers.",
+      "Connected inquiry forms with automated notifications to the front desk team."
+    ],
+    challenges: [
+      {
+        challenge: "Balancing vibrant party/club aesthetics with high-end luxury hospitality expectations.",
+        solution: "Segmented the website into dedicated 'Our Rooms' and 'Explore Leisure' sections with distinct visual cues."
+      },
+      {
+        challenge: "Ensuring quick reservations for last-minute weekend guests accessing the site on mobile devices.",
+        solution: "Implemented sticky mobile reservation buttons linking directly to the booking desk."
+      }
+    ],
+    solutions: [
+      "Distinct visual sectioning for luxury suites vs. poolside club activities.",
+      "Structured room catalog (/our-rooms/) with clear occupancy and amenity details.",
+      "Mobile-optimized inquiry forms with field validation.",
+      "High-speed LiteSpeed server deployment with optimized asset delivery."
+    ],
+    techStack: ["WordPress", "Elementor", "WooCommerce", "PHP", "jQuery", "LiteSpeed Server"],
+    features: [
+      { title: "Luxury Suite Directory", description: "Complete overview of private pool villas, suites, and interior comforts." },
+      { title: "Pool Club & Leisure Explorer", description: "Showcase of VIP cabanas, poolside cocktail bars, and DJ events." },
+      { title: "Direct Booking Concierge", description: "Streamlined inquiry flow for weekend stays and private group buyouts." },
+      { title: "Resort Lifestyle Blog", description: "Event announcements, lifestyle guides, and culinary highlights." }
+    ],
+    results: [
+      "Successfully launched a polished digital gateway driving weekend reservations and private event bookings.",
+      "Seamless mobile usability with rapid response times across local networks.",
+      "Empowered the resort management team with a maintainable CMS for updating menus and event dates."
+    ],
+    lessons: "Reinforces how targeted information architecture and visual hierarchy resolve complex brand positioning for hybrid hospitality venues.",
+    metricsSummary: "Verified Live • Beachfront Resort • WooCommerce"
+  },
+
+  // --- COLLABORATIVE PROJECTS (6) ---
+  {
+    id: "korvix-systems",
+    name: "Korvix Systems",
+    slug: "korvix-systems",
+    url: "https://korvixsystems.com/",
+    category: "Fintech & Cloud Infrastructure",
+    collaborationStatus: "collaborative",
+    role: "Frontend Engineer (Collaborative Contributor)",
+    featured: true,
+    summary: "Cloud infrastructure platform for emerging markets providing identity, multi-tenancy, payments, and AI infrastructure from AWS af-south-1.",
+    overview: "Korvix Systems delivers enterprise-grade identity, database-enforced multi-tenancy, digital payments, and AI infrastructure tailored specifically for African emerging markets. The platform hosts three specialized product verticals: Korvix Finance, Korvix Health, and Korvix Trade.",
+    objectives: [
+      "Build an enterprise developer and institutional sales platform explaining database-enforced multi-tenancy and in-region compliance.",
+      "Deliver a modern Next.js / React application with sub-second page transitions and modern developer aesthetics.",
+      "Articulate rigorous security and data protection standards (/security) to financial regulators and CTOs.",
+      "Provide seamless authentication bridges to the underlying cloud console (app.korvixsystems.com)."
+    ],
+    problem: "Infrastructure and fintech platforms operate in heavily regulated environments where potential enterprise buyers demand deep transparency on data residency, tenant isolation, and cryptographic security.",
+    workflow: [
+      "Collaborated with backend systems engineers to understand database-level tenant isolation models.",
+      "Built clean, modular Next.js components utilizing TypeScript and Tailwind CSS.",
+      "Implemented responsive documentation and security overview pages detailing af-south-1 regional hosting.",
+      "Integrated sales inquiry pipelines with automated routing to enterprise solution architects.",
+      "Deployed and verified high-performance edge rendering on Vercel."
+    ],
+    challenges: [
+      {
+        challenge: "Explaining complex technical concepts (multi-tenant database schemas, latency optimizations in af-south-1) in a concise, visually compelling manner.",
+        solution: "Engineered interactive visual diagram components and structured technical cards that unpack architecture step-by-step."
+      },
+      {
+        challenge: "Maintaining strict brand consistency across product verticals (Finance, Health, Trade).",
+        solution: "Built a shared Tailwind design token system and reusable layout templates."
+      }
+    ],
+    solutions: [
+      "Modern Next.js and React architecture with zero layout shift.",
+      "Dedicated security and compliance documentation portal (/security).",
+      "Seamless links to the authenticated SaaS application (app.korvixsystems.com).",
+      "Enterprise sales contact funnels for institutional fintech off-takers."
+    ],
+    techStack: ["Next.js", "React", "TypeScript", "Tailwind CSS", "Vercel Edge", "Cloud Architecture"],
+    features: [
+      { title: "In-Region Cloud Architecture", description: "Technical presentation of AWS af-south-1 regional deployment ensuring strict data sovereignty." },
+      { title: "Product Verticals (Finance, Health, Trade)", description: "Dedicated architectural deep dives into fintech, medical data, and trade compliance." },
+      { title: "Security & Tenancy Overview", description: "Comprehensive breakdown of multi-tenant database isolation, encryption, and audit logs." },
+      { title: "Enterprise Console Gateway", description: "Direct authentication bridge to the live Korvix Systems management console." }
+    ],
+    results: [
+      "Successfully launched an enterprise platform that clearly articulates cloud compliance to international partners.",
+      "Achieved stellar performance ratings via server-side rendering and edge caching on Vercel.",
+      "Demonstrated seamless collaboration within a multidisciplinary engineering team."
+    ],
+    lessons: "Validates ability to work effectively in collaborative engineering teams, translating complex distributed systems and compliance requirements into world-class frontend interfaces.",
+    metricsSummary: "Verified Live • Next.js & React • Collaborative Fintech"
+  },
+
+  {
+    id: "mrpaypa",
+    name: "MrPaypa",
+    slug: "mrpaypa",
+    url: "https://mrpaypa.io/",
+    category: "Web3 & Crypto Payments",
+    collaborationStatus: "collaborative",
+    role: "Frontend Developer (Collaborative Contributor)",
+    featured: true,
+    summary: "Enterprise non-custodial crypto payment gateway and automated Nigerian Naira (NGN) fiat settlement engine dashboard.",
+    overview: "MrPaypa is a financial technology platform providing businesses with non-custodial cryptocurrency checkout capabilities and automated fiat (NGN) settlement directly into Nigerian bank accounts, protecting merchants from market volatility.",
+    objectives: [
+      "Deliver a modern, high-trust landing application and merchant dashboard interface.",
+      "Explain the non-custodial payment architecture and instant automated fiat settlement mechanism.",
+      "Ensure ultra-fast asset loading and interactive responsiveness using Vite and modern React tooling.",
+      "Provide clear developer documentation and API integration guidance for merchant checkouts."
+    ],
+    problem: "Merchants in emerging markets want to accept crypto payments but fear price volatility, complex wallet management, and difficult banking off-ramps.",
+    workflow: [
+      "Worked alongside Web3 and backend engineers to define the frontend component library.",
+      "Built the user interface using React and Tailwind CSS, bundled with Vite for near-instant build times.",
+      "Implemented responsive typography using Inter and Outfit typefaces to establish institutional credibility.",
+      "Integrated interactive calculator and settlement preview components.",
+      "Optimized CSS and JavaScript bundles, resulting in an ultra-lean initial download."
+    ],
+    challenges: [
+      {
+        challenge: "Demystifying non-custodial payment flows for non-technical business owners.",
+        solution: "Designed clear visual flow diagrams illustrating how crypto goes from buyer wallet directly into automated NGN bank settlement."
+      },
+      {
+        challenge: "Ensuring zero latency across dashboard interaction states.",
+        solution: "Utilized Vite's optimized asset chunking and modern CSS utility classes to eliminate runtime overhead."
+      }
+    ],
+    solutions: [
+      "React + Vite frontend bundle delivering instant page loads and seamless responsiveness.",
+      "Tailwind CSS styling system tailored for fintech dark-mode aesthetics.",
+      "Clear visual explanations of non-custodial security vs. traditional custodial risks.",
+      "Mobile-optimized onboarding interface for merchants."
+    ],
+    techStack: ["React", "Vite", "Tailwind CSS", "JavaScript (ES6+)", "REST APIs", "Web3 Integration"],
+    features: [
+      { title: "Non-Custodial Gateway", description: "Interface detailing direct wallet-to-merchant transaction security without intermediary holding." },
+      { title: "Automated NGN Settlement Engine", description: "Walkthrough of instant fiat conversion directly to local Nigerian bank accounts." },
+      { title: "Merchant Dashboard Interface", description: "Modern reporting and checkout configuration views built for business operators." },
+      { title: "Developer API Integration Guide", description: "Documentation and integration steps for adding MrPaypa to e-commerce stores." }
+    ],
+    results: [
+      "Delivered a cutting-edge Web3 fintech frontend that reinforces merchant trust and security.",
+      "Achieved lightning-fast loading speeds under 800ms through Vite production optimizations.",
+      "Proved strong collaborative execution alongside backend and blockchain developers."
+    ],
+    lessons: "Showcases frontend expertise in emerging fintech and Web3 interfaces, balancing technical accuracy with intuitive user experiences.",
+    metricsSummary: "Verified Live • React + Vite • Collaborative Web3"
+  },
+
+  {
+    id: "fabs-africa",
+    name: "FABS Africa",
+    slug: "fabs-africa",
+    url: "https://www.fabs.africa/",
+    category: "Diplomacy & Trade Summit",
+    collaborationStatus: "collaborative",
+    role: "Web Developer (Client of Michael Damilare)",
+    featured: false,
+    summary: "Bilingual summit portal (English/French) connecting business leaders, fund managers, and investors across Francophone and Anglophone Africa.",
+    overview: "The Francophone Africa Business Summit (FABS), an initiative of international legal firm Epena Law, connects top executives, institutional investors, and government representatives across Francophone and Anglophone Africa. The platform promotes summit editions (including the Kenya Dialogue in Nairobi), publishes trade insights, and handles delegate registrations.",
+    objectives: [
+      "Establish a prestigious, bilingual (English and French) summit hub bridging the linguistic divide in African commerce.",
+      "Promote upcoming summit editions, high-level agendas, keynote speakers, and bilateral panels.",
+      "Build a seamless delegate newsletter and attendee registration workflow.",
+      "Maintain a comprehensive repository of regional economic insights and legal commentary."
+    ],
+    problem: "Cross-border African business summits require absolute parity between French and English content, ensuring that leaders from Abidjan, Dakar, Nairobi, and Lagos experience identical editorial quality.",
+    workflow: [
+      "Collaborated with Epena Law project managers and translators to structure bilingual content hierarchies.",
+      "Engineered the WordPress platform with a dual-language architecture (/ and /fr/).",
+      "Designed dignified, diplomatic layouts using Elementor Pro and responsive typography.",
+      "Implemented newsletter subscription forms and summit registration inquiry funnels.",
+      "Configured multi-regional server caching and international contact routing."
+    ],
+    challenges: [
+      {
+        challenge: "Maintaining layout consistency between French and English versions when French phrases are substantially longer.",
+        solution: "Built dynamic Flexbox container architectures that adapt gracefully to varying string lengths without breaking vertical alignment."
+      },
+      {
+        challenge: "Handling inquiries from international delegates across different telephone country codes and email domains.",
+        solution: "Integrated internationalized form inputs with real-time format validation."
+      }
+    ],
+    solutions: [
+      "Complete bilingual content architecture with a persistent language switcher (EN / FR).",
+      "Dedicated flagship event landing page for 'The Dialogue: Kenya Edition'.",
+      "Automated newsletter and delegate updates pipeline.",
+      "Cross-linking with parent firm Epena Law and partner institutions."
+    ],
+    techStack: ["WordPress", "Elementor", "PHP", "Bilingual Architecture (EN/FR)", "jQuery", "LiteSpeed Server"],
+    features: [
+      { title: "Bilingual Summit Architecture", description: "One-click switching between English and French versions across all summit pages." },
+      { title: "The Dialogue Summit Edition", description: "Detailed event agenda, venue announcements, and high-level panel themes." },
+      { title: "Pan-African Insights Archive", description: "Economic reports, legal opinions, and cross-border trade analysis." },
+      { title: "Delegate Registration Hub", description: "Direct inquiry and ticket registration portal for corporate delegations." }
+    ],
+    results: [
+      "Successfully supported international delegate acquisition across West, Central, and East Africa.",
+      "Provided an authoritative digital home for high-level trade diplomacy and investment matching.",
+      "Demonstrated verified freelance client delivery in corporate and diplomatic sectors."
+    ],
+    lessons: "Reinforces the importance of internationalization (i18n), accessible multilingual UI architecture, and diplomatic design standards.",
+    metricsSummary: "Verified Live • Bilingual (EN/FR) • Client of Michael Damilare"
+  },
+
+  {
+    id: "epena-law",
+    name: "Epena Law",
+    slug: "epena-law",
+    url: "https://epena-law.com/",
+    category: "Corporate Legal & Finance",
+    collaborationStatus: "collaborative",
+    role: "Web Developer (Client of Michael Damilare)",
+    featured: false,
+    summary: "International law firm platform serving investment funds, private equity, debt financing, and technology enterprises across Africa.",
+    overview: "Epena Law is a premier pan-African law firm operating at the intersection of international finance and regional regulation. The firm advises private equity funds, venture capital investors, development finance institutions, and technology startups on M&A, debt financing, and regulatory compliance.",
+    objectives: [
+      "Convey the firm's prestigious international standing, partner credentials, and deep legal expertise.",
+      "Structure multi-disciplinary practice areas (Private Equity, Debt Financing, Acquisitions, Technology) with editorial clarity.",
+      "Showcase global partner biographies, publications, legal videos, and pan-African event participation.",
+      "Provide confidential contact and career application channels."
+    ],
+    problem: "Corporate law firms require conservative, dignified aesthetics combined with modern responsiveness and seamless navigation through complex legal practice hierarchies.",
+    workflow: [
+      "Audited firm credentials, international partner directories, and transaction case studies.",
+      "Engineered a tailored WordPress platform with custom practice area taxonomy templates.",
+      "Created structured lawyer profile directories with academic credentials, bar admissions, and publications.",
+      "Integrated legal video insights and newsletter distribution mechanisms.",
+      "Configured robust Apache server settings and SSL certificates for client communication confidentiality."
+    ],
+    challenges: [
+      {
+        challenge: "Organizing deep hierarchical content spanning practice areas, attorney directories, and international video insights.",
+        solution: "Engineered clean, structured mega-menus and contextual related-practice sidebars."
+      },
+      {
+        challenge: "Ensuring video and media insights load cleanly without slowing down the core legal service pages.",
+        solution: "Implemented asynchronous video embeds and lazy-loaded media containers."
+      }
+    ],
+    solutions: [
+      "Sophisticated, restrained visual direction reflecting institutional legal excellence.",
+      "Practice area matrix (/practice-area/) linking related deals and attorneys.",
+      "Comprehensive team directory (/team/) with individual attorney qualifications.",
+      "Newsletter and insights distribution platform (/newsletter/ and /videos-2/)."
+    ],
+    techStack: ["WordPress", "Elementor", "PHP", "Apache Server", "jQuery", "WooCommerce"],
+    features: [
+      { title: "Practice Areas Directory", description: "In-depth breakdowns of Private Equity, M&A, Debt Financing, and Tech regulations." },
+      { title: "Pan-African Legal Team", description: "Bilingual partner and associate profiles with credentials and contact details." },
+      { title: "Legal Insights & Media", description: "Video analyses and published thought leadership on African investment laws." },
+      { title: "Epena Project Initiative", description: "Community, pro-bono, and entrepreneurial legal support programs." }
+    ],
+    results: [
+      "Delivered an authoritative corporate presence serving top-tier private equity and investment fund managers.",
+      "Maintained uninterrupted security and uptime across all international practice updates.",
+      "Demonstrated verified freelance client success with a prestigious corporate law firm."
+    ],
+    lessons: "Highlights ability to build high-trust digital solutions for elite professional services where discretion, accuracy, and dignified aesthetics are paramount.",
+    metricsSummary: "Verified Live • Corporate Law • Client of Michael Damilare"
+  },
+
+  {
+    id: "streat-cafe",
+    name: "StrEAT Café Web App",
+    slug: "streat-cafe",
+    url: "https://streatcafe.online/",
+    category: "Food Tech & Web App",
+    collaborationStatus: "collaborative",
+    role: "Frontend Engineer (Collaborative Contributor)",
+    featured: false,
+    summary: "Interactive customer web application featuring user authentication, client-side navigation, and digital ordering interfaces.",
+    overview: "StrEAT Café Web App (streatcafe.online) is the functional customer web companion to the restaurant's marketing website. It provides authenticated dining workflows, digital menu selection, and customer account management.",
+    objectives: [
+      "Build a lightweight, responsive web app interface for diner onboarding and food orders.",
+      "Implement client-side authentication scripts (./scripts/authentication.js) for user sign-in and sign-up.",
+      "Create fluid landing navigation scripts (./scripts/landing_navigation.js) and interactive dropdown menus.",
+      "Ensure fast mobile responsiveness and reliable form validation across devices."
+    ],
+    problem: "Restaurant web applications often become bloated with heavy dependencies, resulting in slow load times for hungry mobile users wanting to view dishes and place orders.",
+    workflow: [
+      "Collaborated with backend engineers to establish authentication endpoint contracts.",
+      "Wrote modular vanilla JavaScript scripts handling DOM events, dropdown menus, and authentication flows.",
+      "Crafted custom CSS stylesheets (./styles/landing_page.css) ensuring responsive layouts across mobile screens.",
+      "Implemented client-side input sanitization and password validation.",
+      "Tested and debugged cross-browser interactions on iOS Safari and Android Chrome."
+    ],
+    challenges: [
+      {
+        challenge: "Delivering responsive navigation and authentication modal states with zero external framework dependencies.",
+        solution: "Engineered lightweight vanilla JavaScript event listeners and class-toggling routines with high performance."
+      },
+      {
+        challenge: "Providing immediate feedback to users during network requests on mobile connections.",
+        solution: "Built dynamic client-side validation notices and loading state indicators."
+      }
+    ],
+    solutions: [
+      "Modular JavaScript architecture (authentication.js, landing_navigation.js, landingPage.js).",
+      "Pure CSS responsive layout system without framework overhead.",
+      "Intuitive customer login and registration workflows.",
+      "Instant mobile hamburger toggle with smooth CSS transitions."
+    ],
+    techStack: ["JavaScript (ES6+)", "Modular Scripts", "HTML5", "CSS3", "Font Awesome", "REST APIs"],
+    features: [
+      { title: "Client Authentication Engine", description: "Dedicated user registration and sign-in workflows with input validation." },
+      { title: "Fluid Navigation Shell", description: "Lightweight mobile hamburger toggle and desktop dropdown menu system." },
+      { title: "Interactive Menu Browser", description: "Fast-loading culinary cards with pricing and ingredient descriptions." },
+      { title: "Contact & Table Inquiries", description: "Direct customer service communication channel for dining inquiries." }
+    ],
+    results: [
+      "Shipped a functional web application with an extremely small footprint and instant load times.",
+      "Provided diners with a clean, authenticated ordering companion.",
+      "Proved versatility in both framework-driven and lightweight vanilla web application development."
+    ],
+    lessons: "Demonstrates core JavaScript problem-solving skills, DOM manipulation mastery, and the ability to build functional web applications from scratch.",
+    metricsSummary: "Verified Live • Custom Modular JS • Collaborative App"
+  },
+
+  {
+    id: "topaz-house-of-beauty",
+    name: "Topaz House of Beauty",
+    slug: "topaz-house-of-beauty",
+    url: "https://topazhouseofbeauty.com/",
+    category: "Beauty & Wellness Spa",
+    collaborationStatus: "collaborative",
+    role: "Web Developer (Client of Michael Damilare)",
+    featured: false,
+    summary: "Luxury spa and wellness destination platform in Abuja featuring treatments menus, appointment booking, and Topaz Glow Rewards.",
+    overview: "Topaz House of Beauty is an upscale wellness, massage, and aesthetics spa in Abuja, FCT. The website serves as their primary customer touchpoint, showcasing service packages, monthly beauty deals, appointment inquiries, and their proprietary customer loyalty rewards program.",
+    objectives: [
+      "Deliver a serene, pampering digital storefront reflecting the spa's tranquil physical ambiance.",
+      "Showcase extensive spa treatment menus (Facials, Body Massages, Scrubs, Aesthetic Packages) with clear pricing.",
+      "Integrate the 'Topaz Glow Rewards' loyalty portal to encourage repeat client bookings.",
+      "Facilitate direct appointment bookings and gift voucher purchases."
+    ],
+    problem: "Spa menus are often extensive and multi-tiered, causing customer confusion regarding treatment durations, bundled packages, and appointment scheduling.",
+    workflow: [
+      "Audited wellness services and structured treatments into intuitive categories (Massages, Facials, Spa Packages).",
+      "Built the responsive website utilizing WordPress, WooCommerce catalog management, and Bootstrap grid styling.",
+      "Developed dedicated pages for Topaz Glow Rewards and monthly promotional deals.",
+      "Configured appointment booking forms with automated email notifications to the spa front desk.",
+      "Integrated Beauty Secrets blog platform (beautysecrets.topazhouseofbeauty.com)."
+    ],
+    challenges: [
+      {
+        challenge: "Organizing dozens of specialized treatments with varying durations and pricing tiers without cluttering the screen.",
+        solution: "Created clean tabbed service menus and modal package breakdowns that allow effortless browsing on phones."
+      },
+      {
+        challenge: "Driving loyalty club adoption among new and returning spa visitors.",
+        solution: "Designed a dedicated 'Topaz Glow Rewards' section explaining points accumulation and complimentary treatment redemptions."
+      }
+    ],
+    solutions: [
+      "Serene, elegant visual palette tailored for luxury beauty and wellness.",
+      "Comprehensive service catalog (/service-menu/) with clear package breakdowns.",
+      "Dedicated loyalty rewards overview (/topaz-glow-rewards/).",
+      "Subdomain blog integration for beauty secrets and skincare advice."
+    ],
+    techStack: ["WordPress", "WooCommerce", "Bootstrap", "Elementor", "jQuery", "LiteSpeed Server"],
+    features: [
+      { title: "Spa Treatment Menu", description: "Detailed guide to luxury massages, skin rejuvenation, facials, and body polishes." },
+      { title: "Topaz Glow Rewards", description: "Customer loyalty program overview explaining points, perks, and free pampering." },
+      { title: "Monthly Deals & Packages", description: "Seasonal promotions and bundled spa day packages for couples and individuals." },
+      { title: "Beauty Secrets Blog", description: "Skincare education and self-care tips authored by spa aesthetic experts." }
+    ],
+    results: [
+      "Streamlined spa service discovery and increased online appointment inquiries.",
+      "Successfully launched the loyalty rewards program digital portal.",
+      "Delivered verified freelance client success in the competitive luxury wellness industry."
+    ],
+    lessons: "Highlights ability to build service-oriented e-commerce and loyalty platforms with high visual elegance and intuitive mobile navigation.",
+    metricsSummary: "Verified Live • Luxury Spa • Client of Michael Damilare"
+  }
+];
+    const profileData = {
+  name: "Michael Damilare",
+  fullName: "Michael Damilare Adesiyan",
+  title: "Full-Stack Software Engineer & Frontend Architect",
+  location: "Lagos, Nigeria",
+  workPreference: "Remote Worldwide (US / UK / EU / Africa Timezones)",
+  email: "micheal.toss@gmail.com",
+  phone: "+234 816 458 6670",
+  github: "https://github.com/Smilez54",
+  githubUsername: "Smilez54",
+  linkedin: "https://linkedin.com/in/michael-adesiyan",
+  summary: "Full-Stack Software Engineer who has worked remotely since 2020, including a contract with a UK agency. Builds and maintains production web applications in Python, Django, DRF and React, from requirements through to deployment. Works independently with clients to turn business needs into practical software. Manages cloud hosting, security and ongoing maintenance on AWS, Google Cloud, Cloudflare, and Linux servers. Uses AI coding tools to work faster while keeping rigorous ownership of code quality.",
+  
+  stats: [
+    { label: "Production Projects", value: "15+" },
+    { label: "Remote Engineering", value: "5+ Years" },
+    { label: "Core Specialties", value: "React & Python" },
+    { label: "Cloud Platforms", value: "Cloudflare & AWS" }
+  ],
+
+  education: {
+    degree: "B.Sc. in Computer Science",
+    institution: "Obafemi Awolowo University",
+    location: "Nigeria"
+  },
+
+  certifications: [
+    {
+      title: "Meta Front-End Developer Professional Certificate",
+      issuer: "Coursera / Meta",
+      year: "2024",
+      highlight: "Advanced React, component architecture, responsive design, testing & web accessibility."
+    },
+    {
+      title: "React – The Complete Guide (Hooks, React Router, Redux)",
+      issuer: "Udemy",
+      year: "2023",
+      highlight: "In-depth state management, custom hooks, SPA routing, and performance optimization."
+    },
+    {
+      title: "JavaScript Algorithms and Data Structures",
+      issuer: "freeCodeCamp",
+      year: "2022",
+      highlight: "Algorithmic thinking, OOP, functional programming, and computational complexity."
+    },
+    {
+      title: "Python for Everybody Specialization",
+      issuer: "University of Michigan (Coursera)",
+      year: "2021",
+      highlight: "Data structures, networked application programming, web services & databases in Python."
+    },
+    {
+      title: "Responsive Web Design",
+      issuer: "freeCodeCamp",
+      year: "2020",
+      highlight: "Modern semantic HTML5, CSS Grid, Flexbox, visual design and accessibility standards."
+    }
+  ],
+
+  skills: {
+    languages: ["Python", "JavaScript (ES6+)", "TypeScript", "PHP", "SQL", "HTML5", "CSS3"],
+    frontend: ["React.js", "Next.js", "Redux", "Zustand", "Tailwind CSS", "Bootstrap", "Responsive UI/UX", "Vite", "Component Architecture"],
+    backend: ["Django", "Django REST Framework (DRF)", "PHP", "RESTful APIs", "Authentication & Authorisation", "Third-Party API Integrations"],
+    databases: ["MySQL", "Firebase", "Supabase", "Relational Database Design", "Query Optimisation"],
+    cloudDevOps: ["Cloudflare (Pages, Workers, WAF, DNS)", "AWS (EC2, S3, RDS, CloudFront, IAM)", "Google Cloud", "Docker", "Linux", "Nginx", "Apache", "Vercel", "GitHub Actions", "CI/CD", "VPS", "cPanel/WHM"],
+    security: ["OWASP Practices", "SQL Injection Prevention", "XSS & CSRF Mitigation", "API Security & Rate Limiting", "Cloudflare WAF", "SSL/TLS", "Server Hardening"],
+    testingQa: ["Pytest", "React Testing Library", "Automated Test Workflows", "Manual QA", "Debugging & Chrome DevTools", "Code Review"],
+    toolsCollaboration: ["Git", "GitHub", "Jira", "Trello", "Notion", "Slack", "Figma", "Postman", "VS Code", "JetBrains IDEs", "Chrome DevTools"],
+    aiAssistedDev: ["Claude", "ChatGPT", "GitHub Copilot", "Google AI Studio"]
+  },
+
+  experience: [
+    {
+      role: "Co-Founder and Full-Stack Software Engineer",
+      company: "21Cents",
+      period: "2019 – Present",
+      type: "Full-time & Leadership",
+      location: "Remote",
+      points: [
+        "Lead engineering across the company's connected platforms: corporate marketing presence, client dashboard, and client portal.",
+        "Architected automated workflows for client onboarding, business operations, and ongoing service delivery.",
+        "Designed the React frontend architecture with maintainable component hierarchies and responsive interfaces.",
+        "Integrated third-party APIs and services to extend business automation and operational capabilities.",
+        "Planned, deployed, and maintain cloud infrastructure and production web applications."
+      ]
+    },
+    {
+      role: "Software and Web Developer",
+      company: "Freelance",
+      period: "2020 – Present",
+      type: "Contract / Remote",
+      location: "Remote",
+      points: [
+        "Deliver custom websites and web applications for international and regional clients from initial requirements through launch.",
+        "Build and integrate secure REST APIs, payment gateways, and third-party SaaS services.",
+        "Design scalable relational database schemas and implement core business logic.",
+        "Deploy to cloud and managed environments, configuring DNS, SSL certificates, Nginx/Apache, and production server hardening.",
+        "Maintain production applications, monitor uptime, and execute security updates.",
+        "Selected client portfolio: Apexa Power, Salt Beach Lagos, Abacus Lead Services, FABS Africa, Epena Law, Resurgence Recovery Centre, Topaz House of Beauty, and Yeside Laguda."
+      ]
+    },
+    {
+      role: "Full-Stack Software Engineer",
+      company: "Three Ace Businesses",
+      period: "Apr 2023 – Sep 2025",
+      type: "Full-time",
+      location: "Lagos, Nigeria",
+      points: [
+        "Built and maintained digital platforms for Three Ace Technology, Three Ace Group, and Three Ace Energy.",
+        "Delivered frontend and backend features to satisfy complex stakeholder and industrial requirements.",
+        "Handled third-party service integrations, relational database management, and technical troubleshooting.",
+        "Supervised continuous deployments, performance tuning, and platform modernization."
+      ]
+    },
+    {
+      role: "Lead Web Engineer",
+      company: "DigitalBox Nigeria",
+      period: "Sep 2023 – Nov 2024",
+      type: "Full-time Leadership",
+      location: "Nigeria",
+      points: [
+        "Led web engineering initiatives and developed client-facing platforms spanning frontend and backend systems.",
+        "Translated complex client business specifications into robust, production-ready technical architectures.",
+        "Coordinated agile sprint delivery to meet strict client milestones and quality gates.",
+        "Diagnosed technical bugs, optimized runtime web performance, and oversaw production release deployments."
+      ]
+    },
+    {
+      role: "Senior Web Developer",
+      company: "Oxxygn Design",
+      period: "Jan 2024 – Sep 2024",
+      type: "Contract (UK Agency)",
+      location: "Remote (United Kingdom)",
+      points: [
+        "Developed and maintained high-performance web solutions for the UK agency and its global brand clientele.",
+        "Engineered responsive, pixel-accurate interfaces, modern frontend features, and supporting backend functionality.",
+        "Delivered complex website integrations, animations, and application enhancements under tight deadlines.",
+        "Resolved critical cross-browser technical issues and maintained live client websites while collaborating asynchronously in a UK remote team."
+      ]
+    }
+  ]
+};
+
+    // Render Projects
+    const projectsGrid = document.getElementById('projectsGrid');
+    let currentFilter = 'all';
+    let searchQuery = '';
+
+    function renderProjects() {
+      const filtered = projectsData.filter(p => {
+        const matchesSearch = p.name.toLowerCase().includes(searchQuery.toLowerCase()) ||
+          p.category.toLowerCase().includes(searchQuery.toLowerCase()) ||
+          p.summary.toLowerCase().includes(searchQuery.toLowerCase()) ||
+          p.techStack.some(t => t.toLowerCase().includes(searchQuery.toLowerCase()));
+
+        if (!matchesSearch) return false;
+
+        if (currentFilter === 'all') return true;
+        if (currentFilter === 'individual') return p.collaborationStatus === 'individual';
+        if (currentFilter === 'collaborative') return p.collaborationStatus === 'collaborative';
+        if (currentFilter === 'react') return p.techStack.some(t => t.includes('React') || t.includes('Next.js'));
+        if (currentFilter === 'wordpress') return p.techStack.some(t => t.includes('WordPress') || t.includes('WooCommerce'));
+        if (currentFilter === 'fintech') return p.category.includes('Fintech') || p.category.includes('Infrastructure') || p.category.includes('Web3');
+        return true;
+      });
+
+      if (filtered.length === 0) {
+        projectsGrid.innerHTML = `
+          <div class="col-span-full text-center py-12 text-slate-400 text-sm">
+            No projects found matching your query.
+          </div>
+        `;
+        return;
+      }
+
+      projectsGrid.innerHTML = filtered.map(p => {
+        const isInd = p.collaborationStatus === 'individual';
+        return `
+          <div class="group relative rounded-2xl bg-gradient-to-b from-slate-900/90 to-slate-950/90 border border-slate-800/80 hover:border-cyan-500/40 transition-all p-6 flex flex-col justify-between overflow-hidden shadow-lg">
+            <div class="space-y-4">
+              <div class="flex items-center justify-between gap-2">
+                <span class="text-xs font-mono font-medium px-2.5 py-1 rounded-md bg-slate-800/80 text-cyan-300 border border-slate-700/60">${p.category}</span>
+                ${isInd 
+                  ? '<span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[11px] font-medium bg-emerald-500/10 text-emerald-400 border border-emerald-500/20">Independently Developed</span>'
+                  : '<span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[11px] font-medium bg-indigo-500/10 text-indigo-300 border border-indigo-500/20">Collaborative Project</span>'
+                }
+              </div>
+
+              <div>
+                <div class="flex items-start justify-between gap-2">
+                  <h3 class="text-xl font-bold text-white group-hover:text-cyan-300 transition-colors">${p.name}</h3>
+                  <a href="${p.url}" target="_blank" rel="noopener noreferrer" title="Live Site" class="p-1 text-slate-400 hover:text-white rounded">
+                    <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" /></svg>
+                  </a>
+                </div>
+                <p class="text-xs text-slate-400 font-mono mt-0.5">Role: <span class="text-slate-300">${p.role}</span></p>
+              </div>
+
+              <p class="text-sm text-slate-300 leading-relaxed">${p.summary}</p>
+            </div>
+
+            <div class="pt-4 mt-6 border-t border-slate-800/60 space-y-4">
+              <div class="flex flex-wrap gap-1.5">
+                ${p.techStack.map(t => `<span class="text-[11px] font-mono px-2 py-0.5 rounded bg-slate-800/50 text-slate-400 border border-slate-800">${t}</span>`).join('')}
+              </div>
+
+              <div class="flex items-center justify-between pt-1">
+                <button onclick="openCaseStudy('${p.slug}')" class="inline-flex items-center gap-1.5 text-xs sm:text-sm font-semibold text-cyan-400 hover:text-cyan-300 transition-colors">
+                  <span>View Case Study</span>
+                  <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" /></svg>
+                </button>
+                <a href="${p.url}" target="_blank" rel="noopener noreferrer" class="text-xs text-slate-500 hover:text-slate-300 font-mono flex items-center gap-1">
+                  <span>Live Site</span>
+                  <svg class="w-3 h-3" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" /></svg>
+                </a>
+              </div>
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    // Filter clicks
+    document.querySelectorAll('.filter-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.filter-btn').forEach(b => {
+          b.className = 'filter-btn px-3.5 py-1.5 rounded-lg text-xs font-medium bg-slate-900 text-slate-400 hover:text-white border border-slate-800';
+        });
+        btn.className = 'filter-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-cyan-500 text-slate-950 shadow-md shadow-cyan-500/20';
+        currentFilter = btn.getAttribute('data-filter');
+        renderProjects();
+      });
+    });
+
+    // Search input
+    document.getElementById('projectSearch').addEventListener('input', (e) => {
+      searchQuery = e.target.value;
+      renderProjects();
+    });
+
+    // Case Study Modal
+    const modal = document.getElementById('caseStudyModal');
+    const modalContent = document.getElementById('modalContent');
+    const closeModalBtn = document.getElementById('closeModalBtn');
+
+    function openCaseStudy(slug) {
+      const p = projectsData.find(item => item.slug === slug);
+      if (!p) return;
+
+      const isInd = p.collaborationStatus === 'individual';
+
+      modalContent.innerHTML = `
+        <div class="space-y-4 border-b border-slate-800 pb-6">
+          <div class="flex items-center gap-2">
+            <span class="text-xs font-mono text-cyan-400 uppercase">${p.category}</span>
+            <span>•</span>
+            ${isInd ? '<span class="text-emerald-400 text-xs font-medium">Independently Developed</span>' : '<span class="text-indigo-400 text-xs font-medium">Collaborative Project</span>'}
+          </div>
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-white">${p.name}</h2>
+          <p class="text-slate-300 text-base leading-relaxed">${p.summary}</p>
+          <div class="flex flex-wrap items-center gap-4 text-xs font-mono text-slate-400 pt-1">
+            <span>Role: <strong class="text-white">${p.role}</strong></span>
+            <span>•</span>
+            <a href="${p.url}" target="_blank" rel="noopener noreferrer" class="text-cyan-400 hover:underline inline-flex items-center gap-1">
+              Visit Live Site
+              <svg class="w-3 h-3" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" /></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- 1. Overview -->
+        <div class="space-y-2">
+          <h3 class="text-xs font-mono uppercase text-cyan-400">1. Project Overview</h3>
+          <p class="text-sm text-slate-300 leading-relaxed">${p.overview}</p>
+        </div>
+
+        <!-- 2. Objectives -->
+        <div class="space-y-2">
+          <h3 class="text-xs font-mono uppercase text-cyan-400">2. Objectives</h3>
+          <ul class="space-y-1.5 text-sm text-slate-300">
+            ${p.objectives.map(o => `<li class="flex items-start gap-2"><span class="text-cyan-400">•</span><span>${o}</span></li>`).join('')}
+          </ul>
+        </div>
+
+        <!-- 3. The Problem -->
+        <div class="space-y-2">
+          <h3 class="text-xs font-mono uppercase text-amber-400">3. The Problem</h3>
+          <div class="p-4 rounded-xl bg-amber-500/5 border border-amber-500/20 text-sm text-slate-300 leading-relaxed">${p.problem}</div>
+        </div>
+
+        <!-- 4. Workflow -->
+        <div class="space-y-2">
+          <h3 class="text-xs font-mono uppercase text-cyan-400">4. Engineering Approach & Workflow</h3>
+          <div class="space-y-2">
+            ${p.workflow.map((w, idx) => `
+              <div class="flex items-start gap-3 p-3 rounded-xl bg-slate-900/50 border border-slate-800 text-xs sm:text-sm text-slate-300">
+                <span class="w-6 h-6 rounded bg-slate-800 text-cyan-400 flex items-center justify-center font-mono font-bold shrink-0">${idx+1}</span>
+                <span>${w}</span>
+              </div>
+            `).join('')}
+          </div>
+        </div>
+
+        <!-- 5 & 6. Challenges & Solutions -->
+        <div class="space-y-3">
+          <h3 class="text-xs font-mono uppercase text-cyan-400">5 & 6. Technical Challenges & Concrete Solutions</h3>
+          ${p.challenges.map((c, idx) => `
+            <div class="p-4 rounded-xl bg-slate-900/40 border border-slate-800 space-y-2 text-xs sm:text-sm">
+              <div><strong class="text-rose-400 font-mono">Challenge ${idx+1}:</strong> <span class="text-slate-200">${c.challenge}</span></div>
+              <div class="pt-2 border-t border-slate-800"><strong class="text-emerald-400 font-mono">Solution:</strong> <span class="text-slate-300">${c.solution}</span></div>
+            </div>
+          `).join('')}
+        </div>
+
+        <!-- 7. Tech Stack -->
+        <div class="space-y-2">
+          <h3 class="text-xs font-mono uppercase text-cyan-400">7. Verified Technologies</h3>
+          <div class="flex flex-wrap gap-2">
+            ${p.techStack.map(t => `<span class="px-3 py-1 rounded bg-slate-900 border border-slate-700 text-xs font-mono text-cyan-300">${t}</span>`).join('')}
+          </div>
+        </div>
+
+        <!-- 8. Key Features -->
+        <div class="space-y-2">
+          <h3 class="text-xs font-mono uppercase text-cyan-400">8. Key Features</h3>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs sm:text-sm">
+            ${p.features.map(f => `
+              <div class="p-3.5 rounded-xl bg-slate-900/50 border border-slate-800 space-y-1">
+                <h4 class="font-bold text-white">${f.title}</h4>
+                <p class="text-slate-400 text-xs">${f.description}</p>
+              </div>
+            `).join('')}
+          </div>
+        </div>
+
+        <!-- 9. Results -->
+        <div class="space-y-2">
+          <h3 class="text-xs font-mono uppercase text-emerald-400">9. Results & Demonstrable Outcomes</h3>
+          <ul class="space-y-1.5 text-sm text-slate-300">
+            ${p.results.map(r => `<li class="flex items-start gap-2"><span class="text-emerald-400">✓</span><span>${r}</span></li>`).join('')}
+          </ul>
+        </div>
+
+        <!-- 10. Lessons -->
+        <div class="space-y-2">
+          <h3 class="text-xs font-mono uppercase text-cyan-400">10. Engineering Lessons</h3>
+          <p class="text-sm text-slate-300 bg-slate-900/40 p-4 rounded-xl border border-slate-800 leading-relaxed">${p.lessons}</p>
+        </div>
+
+        <!-- 11. Live Project -->
+        <div class="p-6 rounded-2xl bg-cyan-950/30 border border-cyan-800/40 text-center space-y-3">
+          <h4 class="text-lg font-bold text-white">Experience ${p.name} live on production</h4>
+          <a href="${p.url}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-6 py-2.5 rounded-xl font-semibold text-xs sm:text-sm text-slate-950 bg-cyan-400 hover:bg-cyan-300 transition-colors">
+            <span>Visit ${p.url.replace('https://', '')}</span>
+            <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" /></svg>
+          </a>
+        </div>
+      `;
+
+      modal.classList.remove('hidden');
+      document.body.style.overflow = 'hidden';
+    }
+
+    closeModalBtn.addEventListener('click', () => {
+      modal.classList.add('hidden');
+      document.body.style.overflow = 'auto';
+    });
+
+    modal.addEventListener('click', (e) => {
+      if (e.target === modal) {
+        modal.classList.add('hidden');
+        document.body.style.overflow = 'auto';
+      }
+    });
+
+    // Render Experience
+    const experienceList = document.getElementById('experienceList');
+    experienceList.innerHTML = profileData.experience.map(exp => `
+      <div class="relative pl-6 sm:pl-10 space-y-3">
+        <div class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-[#07090e] border-2 border-cyan-400 flex items-center justify-center">
+          <div class="w-1.5 h-1.5 rounded-full bg-cyan-400"></div>
+        </div>
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <h3 class="text-xl font-bold text-white">${exp.role}</h3>
+          <span class="text-xs font-mono px-3 py-1 rounded-full bg-cyan-950/60 border border-cyan-800/60 text-cyan-300">${exp.period}</span>
+        </div>
+        <div class="text-xs sm:text-sm text-slate-400 font-mono">
+          <strong class="text-slate-200">${exp.company}</strong> • ${exp.type} • ${exp.location}
+        </div>
+        <div class="p-5 rounded-2xl bg-slate-900/50 border border-slate-800">
+          <ul class="space-y-2">
+            ${exp.points.map(pt => `<li class="flex items-start gap-2 text-xs sm:text-sm text-slate-300"><span class="text-cyan-400">•</span><span>${pt}</span></li>`).join('')}
+          </ul>
+        </div>
+      </div>
+    `).join('');
+
+    // Render Skills
+    const skillsGrid = document.getElementById('skillsGrid');
+    const skillCategories = [
+      { title: "Languages", skills: profileData.skills.languages },
+      { title: "Frontend Architecture", skills: profileData.skills.frontend },
+      { title: "Backend & APIs", skills: profileData.skills.backend },
+      { title: "Databases", skills: profileData.skills.databases },
+      { title: "Cloud & DevOps", skills: profileData.skills.cloudDevOps },
+      { title: "Security & Hardening", skills: profileData.skills.security },
+      { title: "Testing & QA", skills: profileData.skills.testingQa },
+      { title: "Tools & Collaboration", skills: profileData.skills.toolsCollaboration },
+      { title: "AI-Assisted Development", skills: profileData.skills.aiAssistedDev }
+    ];
+    skillsGrid.innerHTML = skillCategories.map(cat => `
+      <div class="p-5 rounded-2xl bg-slate-900/50 border border-slate-800 space-y-3 flex flex-col justify-between">
+        <h3 class="font-bold text-white text-base">${cat.title}</h3>
+        <div class="flex flex-wrap gap-1.5 pt-2 border-t border-slate-800">
+          ${cat.skills.map(s => `<span class="text-xs font-mono px-2.5 py-1 rounded bg-slate-800/80 text-cyan-300 border border-slate-700/60">${s}</span>`).join('')}
+        </div>
+      </div>
+    `).join('');
+
+    // Render Certifications
+    const certsGrid = document.getElementById('certsGrid');
+    certsGrid.innerHTML = profileData.certifications.map(c => `
+      <div class="p-4 rounded-xl bg-slate-900/40 border border-slate-800 space-y-1 text-xs">
+        <div class="flex items-center justify-between text-slate-400 font-mono">
+          <span>${c.issuer}</span>
+          <span class="text-cyan-400">${c.year}</span>
+        </div>
+        <h4 class="font-bold text-white text-sm">${c.title}</h4>
+        <p class="text-slate-400">${c.highlight}</p>
+      </div>
+    `).join('');
+
+    // Contact Form
+    document.getElementById('contactForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const name = document.getElementById('contactName').value;
+      const email = document.getElementById('contactEmail').value;
+      const subject = document.getElementById('contactSubject').value;
+      const msg = document.getElementById('contactMessage').value;
+
+      const mailto = `mailto:micheal.toss@gmail.com?subject=${encodeURIComponent(subject + ' - ' + name)}&body=${encodeURIComponent(msg + '\n\nFrom: ' + name + ' (' + email + ')')}`;
+      window.location.href = mailto;
+    });
+
+    // Copy Email button
+    document.getElementById('copyEmailBtn').addEventListener('click', () => {
+      navigator.clipboard.writeText('micheal.toss@gmail.com');
+      const btn = document.getElementById('copyEmailBtn');
+      btn.innerText = 'Copied!';
+      setTimeout(() => btn.innerText = 'Copy', 2000);
+    });
+
+    // Mobile menu toggle
+    const mobileBtn = document.getElementById('mobileMenuBtn');
+    const drawer = document.getElementById('mobileDrawer');
+    mobileBtn.addEventListener('click', () => {
+      drawer.classList.toggle('hidden');
+    });
+
+    // Initial render
+    renderProjects();
+  </script>
+</body>
 </html>
