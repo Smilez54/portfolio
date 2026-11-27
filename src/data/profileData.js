@@ -66,7 +66,7 @@ export const profileData = {
     security: ["OWASP Practices", "SQL Injection Prevention", "XSS & CSRF Mitigation", "API Security & Rate Limiting", "Cloudflare WAF", "SSL/TLS", "Server Hardening"],
     testingQa: ["Pytest", "React Testing Library", "Automated Test Workflows", "Manual QA", "Debugging & Chrome DevTools", "Code Review"],
     toolsCollaboration: ["Git", "GitHub", "Jira", "Trello", "Notion", "Slack", "Figma", "Postman", "VS Code", "JetBrains IDEs", "Chrome DevTools"],
-    aiAssistedDev: ["Claude", "ChatGPT", "GitHub Copilot", "Google AI Studio"]
+    aiAssistedDev: ["Antigravity", "GitHub Copilot", "AWS CodeWhisperer", "Claude", "ChatGPT", "Google AI Studio"]
   },
 
   experience: [
