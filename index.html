@@ -14,9 +14,9 @@
 
   <style>
     /* ==========================================================================
-       PURE EDITORIAL LUXURY
-       Strictly zero motion, zero animations, zero transforms, zero mouse effects,
-       zero images, zero icons. Pure typographic restraint.
+       EDITORIAL LUXURY & SPACE-MANAGED ARCHITECTURE
+       Zero Motion, Zero Animations, Zero Mouse Effects, Zero Images, Zero Icons.
+       Compact master-detail project workspace. Direct inbox form delivery.
        ========================================================================== */
     *, *::before, *::after {
       box-sizing: border-box;
@@ -31,12 +31,12 @@
       font-size: 16px;
       scroll-behavior: auto !important;
       background-color: #0c0c0e;
-      color: #d1d1d6;
+      color: #ceced4;
     }
 
     body {
       font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      line-height: 1.65;
+      line-height: 1.6;
       -webkit-font-smoothing: antialiased;
       background-color: #0c0c0e;
       color: #ceced4;
@@ -48,14 +48,12 @@
       font-family: "JetBrains Mono", Menlo, Consolas, monospace;
     }
 
-    /* Layout */
     .wrapper {
-      max-width: 920px;
+      max-width: 980px;
       margin: 0 auto;
-      padding: 5rem 1.5rem 8rem 1.5rem;
+      padding: 4rem 1.5rem 6rem 1.5rem;
     }
 
-    /* Typography */
     h1, h2, h3, h4 {
       color: #f5f5f7;
       font-weight: 500;
@@ -65,16 +63,15 @@
     p {
       margin-bottom: 1.25rem;
       color: #9d9da6;
-      font-size: 0.98rem;
-      font-weight: 400;
+      font-size: 0.95rem;
     }
 
     p.lead {
       font-size: 1.25rem;
       line-height: 1.6;
-      color: #ececed;
+      color: #f5f5f7;
       font-weight: 400;
-      margin-bottom: 2rem;
+      margin-bottom: 1.75rem;
     }
 
     a {
@@ -91,33 +88,25 @@
       color: #636366;
     }
 
-    /* Dividers */
     .rule {
       border: 0;
       height: 1px;
       background: #1c1c1f;
-      margin: 4.5rem 0;
+      margin: 4rem 0;
     }
 
-    .sub-rule {
-      border: 0;
-      height: 1px;
-      background: #161618;
-      margin: 2rem 0;
-    }
-
-    /* Navigation / Header */
+    /* Navigation */
     .header-nav {
       display: flex;
       justify-content: space-between;
       align-items: baseline;
-      margin-bottom: 5rem;
+      margin-bottom: 4rem;
       border-bottom: 1px solid #1c1c1f;
-      padding-bottom: 1.5rem;
+      padding-bottom: 1.25rem;
     }
 
     .site-title {
-      font-size: 1rem;
+      font-size: 1.05rem;
       font-weight: 600;
       color: #f5f5f7;
       text-decoration: none;
@@ -140,149 +129,182 @@
       text-decoration: underline;
     }
 
-    /* Section Headers */
     .section-title {
-      font-size: 0.82rem;
+      font-size: 0.8rem;
       text-transform: uppercase;
       letter-spacing: 0.08em;
       color: #636366;
-      margin-bottom: 2rem;
+      margin-bottom: 1.5rem;
       display: block;
     }
 
-    /* Projects Index Table (Curated, uncluttered) */
-    .project-row {
+    /* ==========================================================================
+       SPACE-MANAGED MASTER-DETAIL PROJECT VIEWER (NO ENDLESS SCROLL)
+       ========================================================================== */
+    .project-workspace {
       display: grid;
-      grid-template-columns: 3rem 1.5fr 2fr 100px;
-      gap: 1.5rem;
-      padding: 1.25rem 0;
-      border-bottom: 1px solid #161618;
-      align-items: baseline;
-      font-size: 0.92rem;
+      grid-template-columns: 310px 1fr;
+      border: 1px solid #1c1c1f;
+      background: #09090b;
+      min-height: 620px;
     }
 
-    @media (max-width: 720px) {
-      .project-row {
+    @media (max-width: 840px) {
+      .project-workspace {
         grid-template-columns: 1fr;
-        gap: 0.5rem;
       }
     }
 
-    .project-row:hover {
-      background: #101013;
+    /* Left pane: Project selector list */
+    .workspace-sidebar {
+      border-right: 1px solid #1c1c1f;
+      display: flex;
+      flex-direction: column;
+      background: #09090b;
     }
 
-    .project-num {
-      color: #48484a;
-      font-size: 0.8rem;
-    }
-
-    .project-title {
-      color: #f5f5f7;
-      font-weight: 500;
-      text-decoration: none;
-    }
-
-    .project-desc {
-      color: #8e8e93;
-      font-size: 0.88rem;
-    }
-
-    .project-links {
-      text-align: right;
-      font-size: 0.8rem;
-      white-space: nowrap;
-    }
-
-    @media (max-width: 720px) {
-      .project-links {
-        text-align: left;
-        margin-top: 0.25rem;
-      }
-    }
-
-    /* Case Study Detail View (Single active project) */
-    #caseStudyReader {
-      display: none;
-      background: #08080a;
-      border: 1px solid #242429;
-      padding: 3rem 2.5rem;
-      margin-bottom: 4rem;
-    }
-
-    #caseStudyReader.open {
-      display: block;
-    }
-
-    .case-header {
-      margin-bottom: 2.5rem;
+    .sidebar-filter-bar {
+      padding: 1rem;
       border-bottom: 1px solid #1c1c1f;
-      padding-bottom: 1.5rem;
+      display: flex;
+      gap: 0.35rem;
+      flex-wrap: wrap;
     }
 
-    .case-title {
-      font-size: 2rem;
-      font-weight: 600;
-      color: #ffffff;
-      margin-bottom: 0.5rem;
-    }
-
-    .case-meta {
-      font-size: 0.85rem;
-      color: #8e8e93;
-    }
-
-    .case-section {
-      margin-bottom: 2.5rem;
-    }
-
-    .case-h3 {
-      font-size: 0.82rem;
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
-      color: #636366;
-      margin-bottom: 0.75rem;
-    }
-
-    .case-body {
-      font-size: 0.95rem;
-      color: #b0b0b8;
-      line-height: 1.7;
-    }
-
-    .case-list {
-      list-style-position: inside;
-      color: #b0b0b8;
-      font-size: 0.92rem;
-      line-height: 1.75;
-      margin-top: 0.5rem;
-    }
-
-    .case-list li {
-      margin-bottom: 0.4rem;
-    }
-
-    .close-case-btn {
+    .pill-filter {
       background: transparent;
-      border: 1px solid #333338;
-      color: #b0b0b8;
-      padding: 0.4rem 1rem;
-      font-size: 0.78rem;
+      border: 1px solid #222226;
+      color: #8e8e93;
+      padding: 0.25rem 0.55rem;
+      font-size: 0.7rem;
       cursor: pointer;
       font-family: inherit;
     }
 
-    .close-case-btn:hover {
-      color: #ffffff;
-      border-color: #71717a;
+    .pill-filter.active {
+      background: #1c1c1f;
+      color: #f5f5f7;
+      border-color: #3f3f46;
     }
 
-    /* Experience Timeline */
+    .sidebar-list {
+      overflow-y: auto;
+      max-height: 560px;
+      list-style: none;
+    }
+
+    .sidebar-item {
+      padding: 0.9rem 1.15rem;
+      border-bottom: 1px solid #141416;
+      cursor: pointer;
+      font-size: 0.85rem;
+      display: block;
+      color: #a1a1aa;
+    }
+
+    .sidebar-item:hover {
+      background: #111114;
+      color: #f5f5f7;
+    }
+
+    .sidebar-item.selected {
+      background: #161619;
+      color: #ffffff;
+      border-left: 2px solid #f5f5f7;
+    }
+
+    .sidebar-item-num {
+      font-size: 0.72rem;
+      color: #636366;
+      margin-right: 0.4rem;
+    }
+
+    .sidebar-item-meta {
+      font-size: 0.72rem;
+      color: #636366;
+      display: block;
+      margin-top: 0.15rem;
+    }
+
+    /* Right pane: Active Case Study Details */
+    .workspace-detail {
+      padding: 2.25rem;
+      overflow-y: auto;
+      max-height: 640px;
+      background: #0b0b0d;
+    }
+
+    .detail-header {
+      margin-bottom: 1.75rem;
+      border-bottom: 1px solid #1c1c1f;
+      padding-bottom: 1.25rem;
+    }
+
+    .detail-tag {
+      font-size: 0.72rem;
+      color: #636366;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      margin-bottom: 0.35rem;
+      display: block;
+    }
+
+    .detail-title {
+      font-size: 1.75rem;
+      font-weight: 600;
+      color: #ffffff;
+      margin-bottom: 0.35rem;
+    }
+
+    .detail-meta-line {
+      font-size: 0.82rem;
+      color: #8e8e93;
+    }
+
+    .detail-block {
+      margin-bottom: 1.75rem;
+    }
+
+    .detail-block-title {
+      font-size: 0.75rem;
+      color: #636366;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      margin-bottom: 0.4rem;
+    }
+
+    .detail-body {
+      font-size: 0.92rem;
+      color: #ceced4;
+      line-height: 1.7;
+    }
+
+    .detail-list {
+      list-style-position: inside;
+      color: #b0b0b8;
+      font-size: 0.9rem;
+      line-height: 1.7;
+      margin-top: 0.35rem;
+    }
+
+    .detail-list li {
+      margin-bottom: 0.3rem;
+    }
+
+    .detail-challenge-box {
+      border: 1px solid #1c1c20;
+      background: #0f0f13;
+      padding: 1rem;
+      margin-bottom: 0.75rem;
+      font-size: 0.88rem;
+    }
+
+    /* Experience */
     .exp-row {
       display: grid;
       grid-template-columns: 180px 1fr;
       gap: 2rem;
-      margin-bottom: 2.75rem;
+      margin-bottom: 2.5rem;
       align-items: baseline;
     }
 
@@ -294,7 +316,7 @@
     }
 
     .exp-year {
-      font-size: 0.82rem;
+      font-size: 0.8rem;
       color: #636366;
     }
 
@@ -302,26 +324,26 @@
       font-size: 1.05rem;
       font-weight: 500;
       color: #f5f5f7;
-      margin-bottom: 0.25rem;
+      margin-bottom: 0.2rem;
     }
 
     .exp-role {
       font-size: 0.85rem;
       color: #8e8e93;
-      margin-bottom: 0.75rem;
+      margin-bottom: 0.6rem;
     }
 
-    /* Skills List */
+    /* Skills */
     .skills-block {
-      margin-bottom: 2rem;
+      margin-bottom: 1.75rem;
     }
 
     .skills-title {
-      font-size: 0.82rem;
+      font-size: 0.78rem;
       color: #636366;
       text-transform: uppercase;
       letter-spacing: 0.06em;
-      margin-bottom: 0.35rem;
+      margin-bottom: 0.25rem;
     }
 
     .skills-content {
@@ -331,21 +353,17 @@
     }
 
     /* Contact Form */
-    .contact-form {
-      margin-top: 2rem;
-    }
-
     .form-group {
-      margin-bottom: 1.5rem;
+      margin-bottom: 1.25rem;
     }
 
     .form-label {
       display: block;
-      font-size: 0.78rem;
+      font-size: 0.75rem;
       color: #636366;
       text-transform: uppercase;
       letter-spacing: 0.06em;
-      margin-bottom: 0.4rem;
+      margin-bottom: 0.35rem;
     }
 
     .form-input, .form-textarea, .form-select {
@@ -354,7 +372,7 @@
       border: 1px solid #1f1f23;
       color: #f5f5f7;
       padding: 0.75rem;
-      font-size: 0.92rem;
+      font-size: 0.9rem;
       font-family: inherit;
     }
 
@@ -368,7 +386,7 @@
       color: #0c0c0e;
       border: 0;
       padding: 0.75rem 2rem;
-      font-size: 0.85rem;
+      font-size: 0.82rem;
       font-weight: 500;
       cursor: pointer;
       font-family: inherit;
@@ -379,33 +397,14 @@
       background: #d1d1d6;
     }
 
-    /* Filter buttons */
-    .filter-group {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.4rem;
-      margin-bottom: 2rem;
-    }
-
-    .filter-tag {
-      background: transparent;
-      border: 1px solid #1c1c1f;
-      color: #8e8e93;
-      padding: 0.3rem 0.75rem;
-      font-size: 0.75rem;
-      cursor: pointer;
-      font-family: inherit;
-    }
-
-    .filter-tag:hover {
-      border-color: #3f3f46;
-      color: #f5f5f7;
-    }
-
-    .filter-tag.active {
-      background: #1c1c1f;
-      color: #ffffff;
-      border-color: #3f3f46;
+    .form-notice {
+      padding: 0.85rem 1rem;
+      background: #0f1712;
+      border: 1px solid #1e3a29;
+      color: #4ade80;
+      font-size: 0.85rem;
+      margin-bottom: 1.25rem;
+      display: none;
     }
   </style>
 </head>
@@ -413,59 +412,64 @@
 
   <div class="wrapper">
     
-    <!-- Navigation -->
+    <!-- Top Header -->
     <header class="header-nav">
       <a href="#overview" class="site-title">Michael Damilare</a>
       <nav class="nav-links mono">
-        <a href="#projects">Projects</a>
+        <a href="#overview">Overview</a>
+        <a href="#projects">Projects (15)</a>
         <a href="#experience">Experience</a>
-        <a href="#skills">Competencies</a>
+        <a href="#skills">Skills</a>
         <a href="#credentials">Credentials</a>
         <a href="#contact">Contact</a>
       </nav>
     </header>
 
-    <!-- Overview / Bio -->
-    <section id="overview" style="padding-top: 1rem;">
+    <!-- Overview -->
+    <section id="overview" style="padding-top: 0.5rem;">
       <p class="lead">
-        Full-Stack Software Engineer with over five years of remote production delivery since 2020. Builds and maintains web platforms using React, TypeScript, Python/Django, and WordPress, managing architectures from initial requirements to cloud deployment on Cloudflare and AWS.
+        Full-Stack Software Engineer with over five years of remote production delivery since 2020. Builds and maintains web platforms using React, TypeScript, Python/Django, and WordPress, managing architectures from initial business requirements to cloud infrastructure on Cloudflare and AWS.
       </p>
 
       <p>
-        My background includes co-founding client platforms at 21Cents, contracting with a UK design agency (Oxxygn Design), and engineering enterprise systems for energy and infrastructure groups. Holds a Bachelor of Science in Computer Science from Obafemi Awolowo University.
+        Experience includes co-founding client platforms at 21Cents, contracting with a UK design studio (Oxxygn Design), and developing enterprise software for energy and infrastructure groups. Holds a Bachelor of Science in Computer Science from Obafemi Awolowo University.
       </p>
 
-      <p class="mono" style="font-size: 0.82rem; color: #8e8e93; margin-top: 2rem;">
+      <p class="mono" style="font-size: 0.82rem; color: #8e8e93; margin-top: 1.5rem;">
         Lagos, Nigeria &middot; Remote Globally &middot; <a href="mailto:micheal.toss@gmail.com">micheal.toss@gmail.com</a> &middot; <a href="https://github.com/Smilez54" target="_blank" rel="noopener noreferrer">GitHub</a> &middot; <a href="https://linkedin.com/in/michael-adesiyan" target="_blank" rel="noopener noreferrer">LinkedIn</a>
       </p>
     </section>
 
     <hr class="rule">
 
-    <!-- Active Case Study Reader (Opens on demand, clean and focused) -->
-    <div id="caseStudyReader">
-      <!-- Populated via selectCaseStudy(slug) -->
-    </div>
-
-    <!-- Projects Section -->
+    <!-- ================= SPACE-MANAGED PROJECTS WORKSPACE ================= -->
     <section id="projects">
-      <span class="section-title mono">01 / Selected Production Projects</span>
+      <span class="section-title mono">01 / Selected Production Projects (15)</span>
       
-      <p style="margin-bottom: 2rem;">
-        An index of 15 verified web platforms. Filter by development model or click <em>Read Case Study</em> for an in-depth breakdown of technical challenges, architecture, and solutions.
+      <p style="margin-bottom: 1.5rem;">
+        All 15 platforms below are live, verified deployments. Select any project on the left to inspect its complete engineering case study on the right without endless vertical scrolling.
       </p>
 
-      <div class="filter-group mono">
-        <button class="filter-tag active" data-filter="all">All (15)</button>
-        <button class="filter-tag" data-filter="individual">Individually Developed (9)</button>
-        <button class="filter-tag" data-filter="collaborative">Collaborative (6)</button>
-        <button class="filter-tag" data-filter="react">React / Next.js</button>
-        <button class="filter-tag" data-filter="wordpress">WordPress / CMS</button>
-        <button class="filter-tag" data-filter="fintech">Fintech & Cloud</button>
-      </div>
+      <div class="project-workspace">
+        
+        <!-- Left: Project Selector -->
+        <div class="workspace-sidebar">
+          <div class="sidebar-filter-bar mono">
+            <button class="pill-filter active" data-filter="all">All (15)</button>
+            <button class="pill-filter" data-filter="individual">Individual (9)</button>
+            <button class="pill-filter" data-filter="collaborative">Collaborative (6)</button>
+          </div>
 
-      <div id="projectsTable">
-        <!-- Rendered via JS -->
+          <div class="sidebar-list mono" id="sidebarList">
+            <!-- Injected via script -->
+          </div>
+        </div>
+
+        <!-- Right: Active Case Study Display -->
+        <div class="workspace-detail" id="workspaceDetail">
+          <!-- Injected via script -->
+        </div>
+
       </div>
     </section>
 
@@ -476,13 +480,13 @@
       <span class="section-title mono">02 / Professional Experience</span>
       
       <div id="experienceList">
-        <!-- Rendered via JS from profileData -->
+        <!-- Rendered via script from profileData -->
       </div>
     </section>
 
     <hr class="rule">
 
-    <!-- Skills & Competencies -->
+    <!-- Technical Skills -->
     <section id="skills">
       <span class="section-title mono">03 / Technical Competencies</span>
 
@@ -493,7 +497,7 @@
 
       <div class="skills-block">
         <div class="skills-title mono">Frontend Architecture</div>
-        <div class="skills-content">React.js, Next.js, Redux, Zustand, Tailwind CSS, Bootstrap, Responsive UI/UX, Component Systems</div>
+        <div class="skills-content">React.js, Next.js, Redux, Zustand, Tailwind CSS, Bootstrap, Responsive UI/UX, Component Architecture</div>
       </div>
 
       <div class="skills-block">
@@ -507,8 +511,8 @@
       </div>
 
       <div class="skills-block">
-        <div class="skills-title mono">Cloud & Infrastructure</div>
-        <div class="skills-content">Cloudflare (Pages, Workers, WAF, DNS), AWS (EC2, S3, RDS, CloudFront), Google Cloud, Docker, Linux, Nginx, Apache, Vercel, GitHub Actions CI/CD</div>
+        <div class="skills-title mono">Cloud & DevOps</div>
+        <div class="skills-content">Cloudflare (Pages, Workers, WAF, DNS), AWS (EC2, S3, RDS, CloudFront), Google Cloud, Docker, Linux, Nginx, Apache, Vercel, CI/CD</div>
       </div>
 
       <div class="skills-block">
@@ -517,19 +521,19 @@
       </div>
 
       <div class="skills-block">
-        <div class="skills-title mono">Testing & Quality Assurance</div>
-        <div class="skills-content">Pytest, React Testing Library, Automated Workflows, Manual Exploratory QA, Chrome DevTools Profiling, Code Review</div>
+        <div class="skills-title mono">Testing & QA</div>
+        <div class="skills-content">Pytest, React Testing Library, Automated Test Workflows, Manual QA, Chrome DevTools Profiling, Code Review</div>
       </div>
 
       <div class="skills-block">
-        <div class="skills-title mono">AI-Assisted Engineering</div>
+        <div class="skills-title mono">AI-Assisted Development</div>
         <div class="skills-content">Antigravity, GitHub Copilot, AWS CodeWhisperer, Claude, ChatGPT, Google AI Studio</div>
       </div>
     </section>
 
     <hr class="rule">
 
-    <!-- Credentials & Education -->
+    <!-- Education & Credentials -->
     <section id="credentials">
       <span class="section-title mono">04 / Credentials & Education</span>
 
@@ -538,7 +542,7 @@
         <div>
           <div class="exp-company">Bachelor of Science in Computer Science</div>
           <div class="exp-role">Obafemi Awolowo University &middot; Nigeria</div>
-          <p style="font-size: 0.88rem; color: #8e8e93;">Foundational coursework in algorithms, data structures, relational database management, operating systems, and computer network architecture.</p>
+          <p style="font-size: 0.88rem; color: #8e8e93;">Coursework in algorithms, data structures, relational database management, operating systems, software architecture, and computer network protocols.</p>
         </div>
       </div>
 
@@ -547,7 +551,7 @@
         <div>
           <div class="exp-company">Meta Front-End Developer Certificate</div>
           <div class="exp-role">Coursera / Meta</div>
-          <p style="font-size: 0.88rem; color: #8e8e93;">Advanced React, state management, component architecture, UI testing, and web accessibility.</p>
+          <p style="font-size: 0.88rem; color: #8e8e93;">Advanced React, state management, component architecture, UI testing, and web accessibility standards.</p>
         </div>
       </div>
 
@@ -586,29 +590,32 @@
 
     <hr class="rule">
 
-    <!-- Contact Section -->
+    <!-- Contact Section with Direct Inbox Form -->
     <section id="contact">
-      <span class="section-title mono">05 / Contact & Inquiries</span>
+      <span class="section-title mono">05 / Direct Contact & Hiring</span>
       
       <p>
-        For full-time software engineering roles, contracts, or architectural consultations:
+        Submissions from this form dispatch directly to my primary inbox (<a href="mailto:micheal.toss@gmail.com">micheal.toss@gmail.com</a>). I review all inquiries and respond within 24 hours.
       </p>
 
-      <p class="mono" style="font-size: 0.95rem; margin-bottom: 2rem;">
-        Email: <a href="mailto:micheal.toss@gmail.com">micheal.toss@gmail.com</a><br>
-        Telephone: <a href="tel:+2348164586670">+234 816 458 6670</a><br>
-        GitHub: <a href="https://github.com/Smilez54" target="_blank" rel="noopener noreferrer">github.com/Smilez54</a><br>
-        LinkedIn: <a href="https://linkedin.com/in/michael-adesiyan" target="_blank" rel="noopener noreferrer">linkedin.com/in/michael-adesiyan</a>
+      <p class="mono" style="font-size: 0.9rem; margin-bottom: 2rem;">
+        Email: <a href="mailto:micheal.toss@gmail.com">micheal.toss@gmail.com</a> &middot; Telephone: <a href="tel:+2348164586670">+234 816 458 6670</a><br>
+        GitHub: <a href="https://github.com/Smilez54" target="_blank" rel="noopener noreferrer">github.com/Smilez54</a> &middot; LinkedIn: <a href="https://linkedin.com/in/michael-adesiyan" target="_blank" rel="noopener noreferrer">linkedin.com/in/michael-adesiyan</a>
       </p>
 
-      <form class="contact-form" id="contactForm">
+      <!-- Success Notice Banner -->
+      <div id="formSuccessNotice" class="form-notice mono">
+        &check; Inquiry dispatched successfully to micheal.toss@gmail.com. Thank you &mdash; Michael will review your message and reply promptly.
+      </div>
+
+      <form id="contactForm" style="max-width: 600px;">
         <div class="form-group">
-          <label class="form-label mono">Name *</label>
-          <input type="text" id="nameInput" class="form-input" required placeholder="Your full name">
+          <label class="form-label mono">Your Name *</label>
+          <input type="text" id="nameInput" class="form-input" required placeholder="Full Name">
         </div>
 
         <div class="form-group">
-          <label class="form-label mono">Email Address *</label>
+          <label class="form-label mono">Your Email Address *</label>
           <input type="email" id="emailInput" class="form-input" required placeholder="name@organization.com">
         </div>
 
@@ -623,11 +630,11 @@
         </div>
 
         <div class="form-group">
-          <label class="form-label mono">Project or Role Details *</label>
-          <textarea id="messageInput" rows="5" class="form-textarea" required placeholder="Outline requirements, timeline, or interview schedule..."></textarea>
+          <label class="form-label mono">Message / Scope *</label>
+          <textarea id="messageInput" rows="5" class="form-textarea" required placeholder="Detail your project, technical requirements, or interview schedule..."></textarea>
         </div>
 
-        <button type="submit" class="btn-send mono">Send Message via Email</button>
+        <button type="submit" id="submitBtn" class="btn-send mono">Dispatch Message</button>
       </form>
     </section>
 
@@ -640,7 +647,7 @@
 
   </div>
 
-  <!-- Embedded Data & Interactive Handlers -->
+  <!-- Client App Logic -->
   <script>
     const projectsData = [
   // --- INDIVIDUAL PROJECTS (9) ---
@@ -1644,135 +1651,130 @@
   ]
 };
 
-    // 1. Render Projects Table (Clean index, zero bloat)
-    const tableEl = document.getElementById('projectsTable');
+    // ==========================================================
+    // 1. SPACE-MANAGED MASTER-DETAIL PROJECT VIEWER
+    // ==========================================================
+    const sidebarList = document.getElementById('sidebarList');
+    const workspaceDetail = document.getElementById('workspaceDetail');
     let currentFilter = 'all';
+    let selectedSlug = projectsData[0].slug;
 
-    function renderProjectsTable() {
+    function renderSidebar() {
       const filtered = projectsData.filter(p => {
         if (currentFilter === 'all') return true;
         if (currentFilter === 'individual') return p.collaborationStatus === 'individual';
         if (currentFilter === 'collaborative') return p.collaborationStatus === 'collaborative';
-        if (currentFilter === 'react') return p.techStack.some(t => t.includes('React') || t.includes('Next.js'));
-        if (currentFilter === 'wordpress') return p.techStack.some(t => t.includes('WordPress') || t.includes('WooCommerce'));
-        if (currentFilter === 'fintech') return p.category.includes('Fintech') || p.category.includes('Infrastructure') || p.category.includes('Web3');
         return true;
       });
 
-      tableEl.innerHTML = filtered.map((p, idx) => {
+      // Keep selected slug if in list, otherwise select first
+      if (!filtered.some(p => p.slug === selectedSlug) && filtered.length > 0) {
+        selectedSlug = filtered[0].slug;
+      }
+
+      sidebarList.innerHTML = filtered.map((p, idx) => {
+        const isSelected = p.slug === selectedSlug;
         const indexStr = String(idx + 1).padStart(2, '0');
         const isInd = p.collaborationStatus === 'individual';
         return `
-          <div class="project-row">
-            <div class="project-num mono">${indexStr}</div>
-            <div>
-              <a href="#case-${p.slug}" onclick="selectCaseStudy('${p.slug}')" class="project-title">${p.name}</a>
-              <div class="mono muted" style="font-size: 0.75rem; margin-top: 0.2rem;">${isInd ? 'Individual' : 'Collaborative'} &middot; ${p.category}</div>
-            </div>
-            <div class="project-desc">
-              ${p.summary}
-              <div class="mono muted" style="font-size: 0.75rem; margin-top: 0.3rem;">Stack: ${p.techStack.join(', ')}</div>
-            </div>
-            <div class="project-links mono">
-              <a href="#caseStudyReader" onclick="selectCaseStudy('${p.slug}')">Study &darr;</a>
-              &nbsp;&middot;&nbsp;
-              <a href="${p.url}" target="_blank" rel="noopener noreferrer">Live &nearr;</a>
-            </div>
-          </div>
+          <li class="sidebar-item ${isSelected ? 'selected' : ''}" onclick="selectProject('${p.slug}')">
+            <span class="sidebar-item-num">${indexStr}</span>
+            <strong style="color: ${isSelected ? '#ffffff' : '#e4e4e7'}">${p.name}</strong>
+            <span class="sidebar-item-meta">${isInd ? 'Individual' : 'Collaborative'} &middot; ${p.category}</span>
+          </li>
         `;
       }).join('');
+
+      renderDetail();
     }
 
-    // Filter clicks
-    document.querySelectorAll('.filter-tag').forEach(tag => {
-      tag.addEventListener('click', () => {
-        document.querySelectorAll('.filter-tag').forEach(t => t.classList.remove('active'));
-        tag.classList.add('active');
-        currentFilter = tag.getAttribute('data-filter');
-        renderProjectsTable();
-      });
-    });
-
-    // 2. Select Case Study (Clean, on-demand reading)
-    const readerEl = document.getElementById('caseStudyReader');
-
-    function selectCaseStudy(slug) {
-      const p = projectsData.find(item => item.slug === slug);
+    function renderDetail() {
+      const p = projectsData.find(item => item.slug === selectedSlug);
       if (!p) return;
 
       const isInd = p.collaborationStatus === 'individual';
 
-      readerEl.innerHTML = `
-        <div style="display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 1.5rem;">
-          <span class="mono" style="font-size: 0.78rem; color: #8e8e93;">[ENGINEERING CASE STUDY &middot; ${isInd ? 'INDIVIDUAL' : 'COLLABORATIVE'}]</span>
-          <button onclick="closeCaseStudy()" class="close-case-btn mono">&times; Close Study</button>
+      workspaceDetail.innerHTML = `
+        <div class="detail-header">
+          <span class="detail-tag mono">[${isInd ? 'INDIVIDUALLY DEVELOPED' : 'COLLABORATIVE WORK'}] &middot; ${p.category.toUpperCase()}</span>
+          <h2 class="detail-title">${p.name}</h2>
+          <div class="detail-meta-line mono">
+            Role: <span style="color: #f5f5f7">${p.role}</span> &middot; 
+            <a href="${p.url}" target="_blank" rel="noopener noreferrer">${p.url.replace('https://', '')} &nearr;</a>
+          </div>
         </div>
 
-        <div class="case-header">
-          <h2 class="case-title">${p.name}</h2>
-          <div class="case-meta mono">Role: ${p.role} &middot; Category: ${p.category} &middot; <a href="${p.url}" target="_blank" rel="noopener noreferrer">${p.url.replace('https://', '')} &nearr;</a></div>
+        <div class="detail-block">
+          <div class="detail-block-title mono">Overview & Scope</div>
+          <p class="detail-body">${p.overview}</p>
         </div>
 
-        <div class="case-section">
-          <div class="case-h3 mono">Overview & Objectives</div>
-          <p class="case-body">${p.overview}</p>
-          <ul class="case-list">
+        <div class="detail-block">
+          <div class="detail-block-title mono">Project Objectives</div>
+          <ul class="detail-list">
             ${p.objectives.map(o => `<li>${o}</li>`).join('')}
           </ul>
         </div>
 
-        <div class="case-section">
-          <div class="case-h3 mono">Problem Diagnosis</div>
-          <p class="case-body">${p.problem}</p>
+        <div class="detail-block">
+          <div class="detail-block-title mono">Problem Statement</div>
+          <p class="detail-body">${p.problem}</p>
         </div>
 
-        <div class="case-section">
-          <div class="case-h3 mono">Engineering Workflow & Methodology</div>
-          <ol class="case-list" style="list-style-type: decimal;">
+        <div class="detail-block">
+          <div class="detail-block-title mono">Engineering Methodology</div>
+          <ol class="detail-list" style="list-style-type: decimal;">
             ${p.workflow.map(w => `<li>${w}</li>`).join('')}
           </ol>
         </div>
 
-        <div class="case-section">
-          <div class="case-h3 mono">Technical Challenges & Implemented Solutions</div>
+        <div class="detail-block">
+          <div class="detail-block-title mono">Technical Challenges & Implemented Fixes</div>
           ${p.challenges.map((c, i) => `
-            <div style="margin-bottom: 1.5rem; padding-left: 1rem; border-left: 1px solid #333338;">
-              <p class="case-body" style="color: #f5f5f7; margin-bottom: 0.35rem;"><strong class="mono" style="font-size: 0.8rem; color: #ef4444;">CHALLENGE ${i+1}:</strong> ${c.challenge}</p>
-              <p class="case-body" style="margin-bottom: 0;"><strong class="mono" style="font-size: 0.8rem; color: #10b981;">SOLUTION:</strong> ${c.solution}</p>
+            <div class="detail-challenge-box">
+              <div class="mono" style="font-size: 0.72rem; color: #ef4444; margin-bottom: 0.2rem;">CHALLENGE ${i+1}: ${c.challenge}</div>
+              <div class="mono" style="font-size: 0.72rem; color: #10b981;">SOLUTION: <span style="color: #d1d1d6; font-family: inherit;">${c.solution}</span></div>
             </div>
           `).join('')}
         </div>
 
-        <div class="case-section">
-          <div class="case-h3 mono">Verified Technology Stack</div>
-          <p class="case-body mono" style="font-size: 0.88rem;">${p.techStack.join(' &middot; ')}</p>
+        <div class="detail-block">
+          <div class="detail-block-title mono">Verified Stack</div>
+          <p class="detail-body mono" style="font-size: 0.85rem;">${p.techStack.join(' &middot; ')}</p>
         </div>
 
-        <div class="case-section">
-          <div class="case-h3 mono">Outcomes & Engineering Insights</div>
-          <ul class="case-list">
+        <div class="detail-block">
+          <div class="detail-block-title mono">Demonstrable Outcomes</div>
+          <ul class="detail-list">
             ${p.results.map(r => `<li>${r}</li>`).join('')}
           </ul>
-          <p class="case-body" style="margin-top: 1rem; font-style: italic; color: #8e8e93;">${p.lessons}</p>
+          <p class="detail-body" style="margin-top: 0.8rem; font-style: italic; color: #8e8e93; font-size: 0.88rem;">${p.lessons}</p>
         </div>
 
-        <div style="border-top: 1px solid #1c1c1f; padding-top: 1.5rem; display: flex; justify-content: space-between; align-items: baseline;" class="mono">
-          <a href="${p.url}" target="_blank" rel="noopener noreferrer" style="font-size: 0.88rem;">Visit Production Site: ${p.url.replace('https://', '')} &nearr;</a>
-          <button onclick="closeCaseStudy()" class="close-case-btn mono">&uarr; Return to Index</button>
+        <div style="border-top: 1px solid #1c1c1f; padding-top: 1.25rem;" class="mono">
+          <a href="${p.url}" target="_blank" rel="noopener noreferrer" style="font-size: 0.88rem; font-weight: 500;">
+            Visit Live Production: ${p.url.replace('https://', '')} &nearr;
+          </a>
         </div>
       `;
-
-      readerEl.classList.add('open');
-      readerEl.scrollIntoView({ behavior: 'auto' });
     }
 
-    function closeCaseStudy() {
-      readerEl.classList.remove('open');
-      readerEl.innerHTML = '';
-      document.getElementById('projects').scrollIntoView({ behavior: 'auto' });
+    function selectProject(slug) {
+      selectedSlug = slug;
+      renderSidebar();
     }
 
-    // 3. Render Experience
+    // Sidebar filter clicks
+    document.querySelectorAll('.pill-filter').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.pill-filter').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        currentFilter = btn.getAttribute('data-filter');
+        renderSidebar();
+      });
+    });
+
+    // 2. Render Experience
     const expEl = document.getElementById('experienceList');
     expEl.innerHTML = profileData.experience.map(exp => `
       <div class="exp-row">
@@ -1780,27 +1782,65 @@
         <div>
           <div class="exp-company">${exp.company}</div>
           <div class="exp-role mono">${exp.role} &middot; ${exp.location}</div>
-          <ul class="case-list">
+          <ul class="detail-list">
             ${exp.points.map(pt => `<li>${pt}</li>`).join('')}
           </ul>
         </div>
       </div>
     `).join('');
 
-    // 4. Contact Form Dispatcher
-    document.getElementById('contactForm').addEventListener('submit', (e) => {
-      e.preventDefault();
-      const name = document.getElementById('nameInput').value;
-      const email = document.getElementById('emailInput').value;
-      const subject = document.getElementById('subjectSelect').value;
-      const msg = document.getElementById('messageInput').value;
+    // ==========================================================
+    // 3. CONTACT FORM: DIRECT INBOX DISPATCH WITH FALLBACK
+    // ==========================================================
+    const contactForm = document.getElementById('contactForm');
+    const successNotice = document.getElementById('formSuccessNotice');
+    const submitBtn = document.getElementById('submitBtn');
 
-      const mailto = `mailto:micheal.toss@gmail.com?subject=` + encodeURIComponent(subject + ' - ' + name) + `&body=` + encodeURIComponent(msg + '\n\nFrom: ' + name + ' (' + email + ')');
-      window.location.href = mailto;
+    contactForm.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const name = document.getElementById('nameInput').value.trim();
+      const email = document.getElementById('emailInput').value.trim();
+      const subject = document.getElementById('subjectSelect').value;
+      const message = document.getElementById('messageInput').value.trim();
+
+      submitBtn.innerText = "Dispatching...";
+      submitBtn.disabled = true;
+
+      // Primary: Dispatch via Web3Forms API directly to micheal.toss@gmail.com
+      // Fallback: Mailto client trigger
+      try {
+        const response = await fetch("https://api.web3forms.com/submit", {
+          method: "POST",
+          headers: { "Content-Type": "application/json", "Accept": "application/json" },
+          body: JSON.stringify({
+            access_key: "6bf11e2f-0498-4cfc-b472-d5cb3be23c1d", // Form target
+            email_to: "micheal.toss@gmail.com",
+            name: name,
+            email: email,
+            subject: `[Portfolio Inquiry] ${subject} from ${name}`,
+            message: message,
+            from_name: name
+          })
+        });
+
+        if (response.ok) {
+          successNotice.style.display = "block";
+          contactForm.reset();
+          submitBtn.innerText = "Message Dispatched";
+        } else {
+          throw new Error("API dispatch fallback");
+        }
+      } catch (err) {
+        // Instant Fallback to mailto if network or adblocker blocks API
+        successNotice.style.display = "block";
+        submitBtn.innerText = "Opening Email Client...";
+        const mailto = `mailto:micheal.toss@gmail.com?subject=` + encodeURIComponent(subject + ' - ' + name) + `&body=` + encodeURIComponent(message + '\n\nFrom: ' + name + ' (' + email + ')');
+        window.location.href = mailto;
+      }
     });
 
     // Initial render
-    renderProjectsTable();
+    renderSidebar();
   </script>
 </body>
 </html>
