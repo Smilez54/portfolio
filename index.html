@@ -417,7 +417,7 @@
       <a href="#overview" class="site-title">Michael Damilare</a>
       <nav class="nav-links mono">
         <a href="#overview">Overview</a>
-        <a href="#projects">Projects (15)</a>
+        <a href="#projects">Projects (19)</a>
         <a href="#experience">Experience</a>
         <a href="#skills">Skills</a>
         <a href="#credentials">Credentials</a>
@@ -444,10 +444,10 @@
 
     <!-- ================= SPACE-MANAGED PROJECTS WORKSPACE ================= -->
     <section id="projects">
-      <span class="section-title mono">01 / Selected Production Projects (15)</span>
+      <span class="section-title mono">01 / Selected Production Projects (19)</span>
       
       <p style="margin-bottom: 1.5rem;">
-        All 15 platforms below are live, verified deployments. Select any project on the left to inspect its complete engineering case study on the right without endless vertical scrolling.
+        Explore live production projects and an internal product overview. Select any project on the left to inspect its engineering case study.
       </p>
 
       <div class="project-workspace">
@@ -455,9 +455,9 @@
         <!-- Left: Project Selector -->
         <div class="workspace-sidebar">
           <div class="sidebar-filter-bar mono">
-            <button class="pill-filter active" data-filter="all">All (15)</button>
-            <button class="pill-filter" data-filter="individual">Individual (9)</button>
-            <button class="pill-filter" data-filter="collaborative">Collaborative (6)</button>
+            <button class="pill-filter active" data-filter="all">All (19)</button>
+            <button class="pill-filter" data-filter="individual">Individual (10)</button>
+            <button class="pill-filter" data-filter="collaborative">Collaborative (9)</button>
           </div>
 
           <div class="sidebar-list mono" id="sidebarList">
@@ -1506,6 +1506,74 @@
     ],
     lessons: "Highlights ability to build service-oriented e-commerce and loyalty platforms with high visual elegance and intuitive mobile navigation.",
     metricsSummary: "Verified Live • Luxury Spa • Client of Michael Damilare"
+  }, 
+  {
+    id: "estatehub-pro", name: "EstateHub Pro", slug: "estatehub-pro",
+    url: "https://estatehub-pro-atxx.vercel.app/", category: "Real Estate SaaS",
+    collaborationStatus: "individual", role: "Full-Stack Engineer", featured: true,
+    summary: "A multi-market real estate platform with market-aware property discovery and agent experiences.",
+    overview: "EstateHub Pro is a real estate web application for the United States, United Kingdom, Canada, and United Arab Emirates. It supports market switching, country-aware property discovery, agent directories, and a branded interactive demo.",
+    objectives: ["Provide a consistent property discovery experience across four markets.", "Keep market selection visible throughout the public experience.", "Present market-specific property and agent content.", "Support an interactive product demo across supported markets."],
+    problem: "A multi-country property platform must account for different market contexts while keeping navigation and the product experience consistent.",
+    workflow: ["Structured the application around distinct market contexts and a shared user experience.", "Implemented market switching across entry points and navigation.", "Connected property and agent experiences to the selected market.", "Iterated on responsive navigation, welcome experience, and demo workflows."],
+    challenges: [{challenge:"Keeping the selected market consistent across the welcome page and main application.",solution:"Aligned market switching across entry points and the main navigation."},{challenge:"Presenting relevant agent content for each market.",solution:"Organized demo content around market-specific agents and listings."}],
+    solutions: ["Four-market experience covering the US, UK, Canada, and UAE.", "Market-aware property discovery and agent directory.", "Interactive demo with market switching.", "Responsive navigation and onboarding experience."],
+    techStack: ["React", "Vite", "Python", "Django", "Django REST Framework", "PostgreSQL", "REST APIs", "Vercel"],
+    features: [{title:"Market Switcher",description:"Switch the demo context between four supported markets."},{title:"Property Discovery",description:"Browse property experiences within the selected market."},{title:"Agent Directory",description:"Explore agent profiles and market-specific content."},{title:"Interactive Demo",description:"Explore the platform through a public product demo."}],
+    results: ["Delivered a public multi-market real estate product demo.", "Established a shared experience with distinct market contexts.", "Created a foundation for market-specific property and agent experiences."],
+    lessons: "Demonstrates full-stack product engineering across market-aware frontend flows, backend services, and deployment.",
+    metricsSummary: "Live Product Demo • Four Markets • Real Estate SaaS"
+  },
+  {
+    id: "21cents-website", name: "21Cents Website", slug: "21cents-website",
+    url: "https://21centsco.com/", category: "Business & Digital Services",
+    collaborationStatus: "collaborative", role: "Co-Founder & Lead Developer", featured: true,
+    summary: "The primary digital presence for a subscription-based digital partner offering web development, creative services, and ongoing website management.",
+    overview: "The 21Cents website presents the company as an ongoing digital partner rather than a conventional one-off web agency. It communicates subscription packages, service scope, and the wider client experience to a global audience.",
+    objectives: ["Explain the subscription-based service model and its ongoing value.", "Present website development, creative production, and website management as connected services.", "Create clear paths for prospective clients to understand packages and make enquiries.", "Build trust with a transparent, globally accessible company presence."],
+    problem: "A service business built around ongoing subscriptions needs to explain the relationship, delivery model, and included services clearly before a prospect commits.",
+    workflow: ["Structured the website around the subscription partner positioning.", "Developed responsive service and package presentation pages.", "Integrated enquiry, scheduling, analytics, and customer communication tools.", "Prepared the site for global discovery through search and measurement integrations."],
+    challenges: [{challenge:"Communicating an ongoing subscription relationship without presenting the company as a one-off agency.",solution:"Organized messaging around continuous digital support, creative services, and website management."},{challenge:"Making it easy for prospects to take the next step.",solution:"Connected the website experience to enquiry and scheduling touchpoints."}],
+    solutions: ["Subscription-led service positioning and package presentation.", "Responsive company and service pages.", "Enquiry and consultation pathways.", "Analytics, search, and customer communication integrations."],
+    techStack: ["HTML", "CSS", "JavaScript", "Cloudflare", "Google Analytics", "Google Tag Manager", "Calendly", "Tawk.to", "Formspree"],
+    features: [{title:"Service Packages",description:"Explains the ongoing digital services available through subscription."},{title:"Creative Services",description:"Positions creative production as part of the wider digital partnership."},{title:"Consultation Booking",description:"Provides a direct route to schedule a conversation."},{title:"Lead Enquiries",description:"Captures prospective client enquiries through the website."}],
+    results: ["Launched the public 21Cents company website.", "Established a global-facing entry point for subscription service enquiries.", "Connected the marketing site to consultation and lead-capture workflows."],
+    lessons: "Shows the combination of product positioning, frontend delivery, third-party integrations, and ongoing web operations.",
+    metricsSummary: "Live Company Website • Subscription Digital Partner"
+  },
+  {
+    id: "21cents-client-dashboard", name: "21Cents Client Dashboard", slug: "21cents-client-dashboard",
+    url: null, category: "Client Operations Platform",
+    collaborationStatus: "collaborative", role: "Co-Founder & Lead Developer", featured: true,
+    summary: "A centralized client workspace for onboarding, service requests, deliverables, communication, and account activity.",
+    overview: "The 21Cents Client Dashboard is the client-facing workspace designed to bring the service relationship into one place. Clients can complete onboarding, review and sign agreements, submit requests, follow deliverables, communicate with the team, and access payment records and invoices. This is an internal product description; no public demo link is listed.",
+    objectives: ["Give clients one central place to manage their relationship with 21Cents.", "Guide new clients through agreement, payment, and onboarding steps.", "Make service requests and deliverable progress easier to track.", "Keep communication and account records connected to each client."],
+    problem: "Subscription service delivery can become fragmented when onboarding, requests, files, communication, and billing are handled across disconnected channels.",
+    workflow: ["Designed the client journey around agreement, payment, and onboarding.", "Mapped client-facing areas for requests, deliverables, communication, and account records.", "Planned a connected workflow between the client experience and internal administration."],
+    challenges: [{challenge:"Keeping the client journey organized across multiple stages of service delivery.",solution:"Designed a centralized workspace grouping onboarding, requests, deliverables, and account activity."}],
+    solutions: ["Client onboarding and agreement workflow.", "Service request and deliverable tracking.", "Client communication workspace.", "Payment history and invoice access."],
+    techStack: [],
+    features: [{title:"Onboarding",description:"A guided process for completing information needed to begin service."},{title:"Requests & Deliverables",description:"Submit work requests and follow delivery progress."},{title:"Communication",description:"Client communication connected to the service relationship."},{title:"Billing Records",description:"Access payment activity and invoices."}],
+    results: ["Defined a centralized client experience for the 21Cents subscription model."],
+    lessons: "A connected client operations platform can make recurring service delivery more transparent and manageable.",
+    metricsSummary: "Internal Product • Client Operations"
+  },
+  {
+    id: "21cents-ebooks", name: "21Cents Ebooks", slug: "21cents-ebooks",
+    url: "https://ebook.21centsco.com/", category: "Digital Publishing",
+    collaborationStatus: "collaborative", role: "Co-Founder & Web Developer", featured: true,
+    summary: "A dedicated digital publishing storefront for discovering and purchasing 21Cents ebooks.",
+    overview: "21Cents Ebooks is a dedicated digital storefront connected to the wider 21Cents brand. It gives readers a focused destination to discover publications, review book information, and proceed through the digital purchase journey.",
+    objectives: ["Create a focused destination for 21Cents digital publications.", "Make ebook discovery and product information straightforward.", "Provide a clear path from publication details to purchase.", "Connect the publishing experience to the broader 21Cents brand."],
+    problem: "Digital publications need a dedicated buying experience where readers can discover titles and understand what they are purchasing.",
+    workflow: ["Established a dedicated subdomain for the ebook storefront.", "Organized the publishing experience around individual titles and product information.", "Connected the storefront journey to digital product purchasing."],
+    challenges: [{challenge:"Separating the publishing experience from the main service marketing website.",solution:"Provided a dedicated ebook destination while retaining the 21Cents brand connection."}],
+    solutions: ["Dedicated ebook storefront.", "Publication discovery and title information.", "Digital product purchase pathway.", "Brand connection to the main 21Cents website."],
+    techStack: ["Digital Publishing", "E-commerce UX", "Responsive Web Design", "Content Architecture"],
+    features: [{title:"Publication Catalog",description:"A focused place to discover available ebooks."},{title:"Book Details",description:"Individual publication information to support reader decisions."},{title:"Digital Purchase",description:"A purchase pathway for digital publications."}],
+    results: ["Launched a dedicated digital publishing destination for 21Cents."],
+    lessons: "Demonstrates the extension of a service brand into a focused digital product and publishing experience.",
+    metricsSummary: "Live Ebook Storefront • Digital Publishing"
   }
 ];
     const profileData = {
@@ -1699,8 +1767,7 @@
           <span class="detail-tag mono">[${isInd ? 'INDIVIDUALLY DEVELOPED' : 'COLLABORATIVE WORK'}] &middot; ${p.category.toUpperCase()}</span>
           <h2 class="detail-title">${p.name}</h2>
           <div class="detail-meta-line mono">
-            Role: <span style="color: #f5f5f7">${p.role}</span> &middot; 
-            <a href="${p.url}" target="_blank" rel="noopener noreferrer">${p.url.replace('https://', '')} &nearr;</a>
+            Role: <span style="color: #f5f5f7">${p.role}</span>${p.url ? ` &middot; <a href="${p.url}" target="_blank" rel="noopener noreferrer">${p.url.replace('https://', '')} &nearr;</a>` : ' &middot; Internal project overview'}
           </div>
         </div>
 
@@ -1751,11 +1818,11 @@
           <p class="detail-body" style="margin-top: 0.8rem; font-style: italic; color: #8e8e93; font-size: 0.88rem;">${p.lessons}</p>
         </div>
 
-        <div style="border-top: 1px solid #1c1c1f; padding-top: 1.25rem;" class="mono">
+        ${p.url ? `<div style="border-top: 1px solid #1c1c1f; padding-top: 1.25rem;" class="mono">
           <a href="${p.url}" target="_blank" rel="noopener noreferrer" style="font-size: 0.88rem; font-weight: 500;">
             Visit Live Production: ${p.url.replace('https://', '')} &nearr;
           </a>
-        </div>
+        </div>` : ''}
       `;
     }
 
