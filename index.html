@@ -3,648 +3,90 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Michael Damilare &mdash; Software Engineer</title>
-  
-  <meta name="description" content="Portfolio and engineering case studies of Michael Damilare. Full-Stack Software Engineer specializing in React, TypeScript, Python/Django, and WordPress.">
-  <meta name="author" content="Michael Damilare">
+  <title>Michael Damilare Adesiyan | Full-Stack Software Engineer</title>
+  <meta name="description" content="Michael Damilare Adesiyan is a full-stack software engineer building web applications and digital products with Python, Django, React, and TypeScript.">
+  <meta name="author" content="Michael Damilare Adesiyan">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#090a0b">
+  <link rel="canonical" href="https://portfolio.21cents.workers.dev/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Michael Damilare Adesiyan | Full-Stack Software Engineer">
+  <meta property="og:description" content="Full-stack software engineer building web applications and digital products with Python, Django, React, and TypeScript.">
+  <meta property="og:url" content="https://portfolio.21cents.workers.dev/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Michael Damilare Adesiyan | Full-Stack Software Engineer">
+  <meta name="twitter:description" content="Full-stack software engineer building web applications and digital products with Python, Django, React, and TypeScript.">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Michael Damilare Adesiyan","jobTitle":"Full-Stack Software Engineer","email":"mailto:micheal.toss@gmail.com","url":"https://portfolio.21cents.workers.dev/","sameAs":["https://github.com/Smilez54","https://linkedin.com/in/michael-adesiyan"],"knowsAbout":["Python","Django","React","TypeScript","REST APIs","Web Development"]}</script>
   
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 
   <style>
-    /* ==========================================================================
-       EDITORIAL LUXURY & SPACE-MANAGED ARCHITECTURE
-       Zero Motion, Zero Animations, Zero Mouse Effects, Zero Images, Zero Icons.
-       Compact master-detail project workspace. Direct inbox form delivery.
-       ========================================================================== */
-    *, *::before, *::after {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-      transition: none !important;
-      animation: none !important;
-      transform: none !important;
-    }
-
-    html {
-      font-size: 16px;
-      scroll-behavior: auto !important;
-      background-color: #0c0c0e;
-      color: #ceced4;
-    }
-
-    body {
-      font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      line-height: 1.6;
-      -webkit-font-smoothing: antialiased;
-      background-color: #0c0c0e;
-      color: #ceced4;
-      padding: 0;
-      margin: 0;
-    }
-
-    .mono {
-      font-family: "JetBrains Mono", Menlo, Consolas, monospace;
-    }
-
-    .wrapper {
-      max-width: 980px;
-      margin: 0 auto;
-      padding: 4rem 1.5rem 6rem 1.5rem;
-    }
-
-    h1, h2, h3, h4 {
-      color: #f5f5f7;
-      font-weight: 500;
-      letter-spacing: -0.015em;
-    }
-
-    p {
-      margin-bottom: 1.25rem;
-      color: #9d9da6;
-      font-size: 0.95rem;
-    }
-
-    p.lead {
-      font-size: 1.25rem;
-      line-height: 1.6;
-      color: #f5f5f7;
-      font-weight: 400;
-      margin-bottom: 1.75rem;
-    }
-
-    a {
-      color: #f5f5f7;
-      text-decoration: underline;
-      text-underline-offset: 3px;
-    }
-
-    a:hover {
-      color: #8e8e93;
-    }
-
-    .muted {
-      color: #636366;
-    }
-
-    .rule {
-      border: 0;
-      height: 1px;
-      background: #1c1c1f;
-      margin: 4rem 0;
-    }
-
-    /* Navigation */
-    .header-nav {
-      display: flex;
-      justify-content: space-between;
-      align-items: baseline;
-      margin-bottom: 4rem;
-      border-bottom: 1px solid #1c1c1f;
-      padding-bottom: 1.25rem;
-    }
-
-    .site-title {
-      font-size: 1.05rem;
-      font-weight: 600;
-      color: #f5f5f7;
-      text-decoration: none;
-      letter-spacing: 0.02em;
-    }
-
-    .nav-links {
-      display: flex;
-      gap: 1.5rem;
-      font-size: 0.8rem;
-    }
-
-    .nav-links a {
-      color: #8e8e93;
-      text-decoration: none;
-    }
-
-    .nav-links a:hover {
-      color: #f5f5f7;
-      text-decoration: underline;
-    }
-
-    .section-title {
-      font-size: 0.8rem;
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
-      color: #636366;
-      margin-bottom: 1.5rem;
-      display: block;
-    }
-
-    /* ==========================================================================
-       SPACE-MANAGED MASTER-DETAIL PROJECT VIEWER (NO ENDLESS SCROLL)
-       ========================================================================== */
-    .project-workspace {
-      display: grid;
-      grid-template-columns: 310px 1fr;
-      border: 1px solid #1c1c1f;
-      background: #09090b;
-      min-height: 620px;
-    }
-
-    @media (max-width: 840px) {
-      .project-workspace {
-        grid-template-columns: 1fr;
-      }
-    }
-
-    /* Left pane: Project selector list */
-    .workspace-sidebar {
-      border-right: 1px solid #1c1c1f;
-      display: flex;
-      flex-direction: column;
-      background: #09090b;
-    }
-
-    .sidebar-filter-bar {
-      padding: 1rem;
-      border-bottom: 1px solid #1c1c1f;
-      display: flex;
-      gap: 0.35rem;
-      flex-wrap: wrap;
-    }
-
-    .pill-filter {
-      background: transparent;
-      border: 1px solid #222226;
-      color: #8e8e93;
-      padding: 0.25rem 0.55rem;
-      font-size: 0.7rem;
-      cursor: pointer;
-      font-family: inherit;
-    }
-
-    .pill-filter.active {
-      background: #1c1c1f;
-      color: #f5f5f7;
-      border-color: #3f3f46;
-    }
-
-    .sidebar-list {
-      overflow-y: auto;
-      max-height: 560px;
-      list-style: none;
-    }
-
-    .sidebar-item {
-      padding: 0.9rem 1.15rem;
-      border-bottom: 1px solid #141416;
-      cursor: pointer;
-      font-size: 0.85rem;
-      display: block;
-      color: #a1a1aa;
-    }
-
-    .sidebar-item:hover {
-      background: #111114;
-      color: #f5f5f7;
-    }
-
-    .sidebar-item.selected {
-      background: #161619;
-      color: #ffffff;
-      border-left: 2px solid #f5f5f7;
-    }
-
-    .sidebar-item-num {
-      font-size: 0.72rem;
-      color: #636366;
-      margin-right: 0.4rem;
-    }
-
-    .sidebar-item-meta {
-      font-size: 0.72rem;
-      color: #636366;
-      display: block;
-      margin-top: 0.15rem;
-    }
-
-    /* Right pane: Active Case Study Details */
-    .workspace-detail {
-      padding: 2.25rem;
-      overflow-y: auto;
-      max-height: 640px;
-      background: #0b0b0d;
-    }
-
-    .detail-header {
-      margin-bottom: 1.75rem;
-      border-bottom: 1px solid #1c1c1f;
-      padding-bottom: 1.25rem;
-    }
-
-    .detail-tag {
-      font-size: 0.72rem;
-      color: #636366;
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
-      margin-bottom: 0.35rem;
-      display: block;
-    }
-
-    .detail-title {
-      font-size: 1.75rem;
-      font-weight: 600;
-      color: #ffffff;
-      margin-bottom: 0.35rem;
-    }
-
-    .detail-meta-line {
-      font-size: 0.82rem;
-      color: #8e8e93;
-    }
-
-    .detail-block {
-      margin-bottom: 1.75rem;
-    }
-
-    .detail-block-title {
-      font-size: 0.75rem;
-      color: #636366;
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
-      margin-bottom: 0.4rem;
-    }
-
-    .detail-body {
-      font-size: 0.92rem;
-      color: #ceced4;
-      line-height: 1.7;
-    }
-
-    .detail-list {
-      list-style-position: inside;
-      color: #b0b0b8;
-      font-size: 0.9rem;
-      line-height: 1.7;
-      margin-top: 0.35rem;
-    }
-
-    .detail-list li {
-      margin-bottom: 0.3rem;
-    }
-
-    .detail-challenge-box {
-      border: 1px solid #1c1c20;
-      background: #0f0f13;
-      padding: 1rem;
-      margin-bottom: 0.75rem;
-      font-size: 0.88rem;
-    }
-
-    /* Experience */
-    .exp-row {
-      display: grid;
-      grid-template-columns: 180px 1fr;
-      gap: 2rem;
-      margin-bottom: 2.5rem;
-      align-items: baseline;
-    }
-
-    @media (max-width: 650px) {
-      .exp-row {
-        grid-template-columns: 1fr;
-        gap: 0.5rem;
-      }
-    }
-
-    .exp-year {
-      font-size: 0.8rem;
-      color: #636366;
-    }
-
-    .exp-company {
-      font-size: 1.05rem;
-      font-weight: 500;
-      color: #f5f5f7;
-      margin-bottom: 0.2rem;
-    }
-
-    .exp-role {
-      font-size: 0.85rem;
-      color: #8e8e93;
-      margin-bottom: 0.6rem;
-    }
-
-    /* Skills */
-    .skills-block {
-      margin-bottom: 1.75rem;
-    }
-
-    .skills-title {
-      font-size: 0.78rem;
-      color: #636366;
-      text-transform: uppercase;
-      letter-spacing: 0.06em;
-      margin-bottom: 0.25rem;
-    }
-
-    .skills-content {
-      font-size: 0.92rem;
-      color: #ceced4;
-      line-height: 1.6;
-    }
-
-    /* Contact Form */
-    .form-group {
-      margin-bottom: 1.25rem;
-    }
-
-    .form-label {
-      display: block;
-      font-size: 0.75rem;
-      color: #636366;
-      text-transform: uppercase;
-      letter-spacing: 0.06em;
-      margin-bottom: 0.35rem;
-    }
-
-    .form-input, .form-textarea, .form-select {
-      width: 100%;
-      background: #09090b;
-      border: 1px solid #1f1f23;
-      color: #f5f5f7;
-      padding: 0.75rem;
-      font-size: 0.9rem;
-      font-family: inherit;
-    }
-
-    .form-input:focus, .form-textarea:focus, .form-select:focus {
-      outline: none;
-      border-color: #52525b;
-    }
-
-    .btn-send {
-      background: #f5f5f7;
-      color: #0c0c0e;
-      border: 0;
-      padding: 0.75rem 2rem;
-      font-size: 0.82rem;
-      font-weight: 500;
-      cursor: pointer;
-      font-family: inherit;
-      letter-spacing: 0.02em;
-    }
-
-    .btn-send:hover {
-      background: #d1d1d6;
-    }
-
-    .form-notice {
-      padding: 0.85rem 1rem;
-      background: #0f1712;
-      border: 1px solid #1e3a29;
-      color: #4ade80;
-      font-size: 0.85rem;
-      margin-bottom: 1.25rem;
-      display: none;
-    }
-  </style>
+:root{color-scheme:dark;--bg:#090a0b;--panel:#111516;--ink:#f4f4ef;--muted:#a3aaa8;--quiet:#727b78;--line:rgba(235,242,237,.12);--accent:#c7f36b;--max:1200px}
+*,*::before,*::after{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px;background:var(--bg)}body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,Arial,sans-serif;line-height:1.65;-webkit-font-smoothing:antialiased}a{color:inherit;text-decoration:none}a:hover{color:var(--accent)}button,input,textarea,select{font:inherit}.mono,.section-kicker,.eyebrow,.nav-links,.project-index,.meta-label{font-family:"JetBrains Mono",monospace}
+.skip-link{position:absolute;left:16px;top:-60px;padding:12px 16px;background:var(--accent);color:#10120d;z-index:1000}.skip-link:focus{top:12px}
+.site-header{position:sticky;top:0;z-index:50;background:rgba(9,10,11,.84);backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}.header-inner{max-width:var(--max);margin:auto;padding:0 32px;height:76px;display:flex;align-items:center;justify-content:space-between}.brand{font-weight:700;letter-spacing:-.045em;font-size:1.12rem}.brand span{color:var(--accent)}.nav-links{display:flex;align-items:center;gap:27px;font-size:.68rem;text-transform:uppercase;letter-spacing:.12em;color:#b7bfba}.nav-links a{transition:color .2s}.nav-cta{border:1px solid rgba(199,243,107,.55);padding:10px 14px;color:var(--accent)!important}.menu-toggle{display:none;background:none;border:1px solid var(--line);color:var(--ink);padding:9px 12px}
+.page-shell{max-width:var(--max);margin:0 auto;padding:0 32px}.hero{min-height:660px;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(260px,.7fr);gap:64px;align-items:center;padding:86px 0 100px}.eyebrow{font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--accent);display:flex;align-items:center;gap:12px;margin:0 0 28px}.eyebrow:before{content:"";width:28px;height:1px;background:var(--accent)}h1{font-size:clamp(3.5rem,8vw,7.7rem);line-height:.94;letter-spacing:-.085em;font-weight:500;max-width:850px;margin:0 0 30px}h1 em{font-style:normal;color:var(--accent)}.hero-copy{font-size:clamp(1rem,1.5vw,1.2rem);line-height:1.8;color:#b4bcb7;max-width:650px;margin:0 0 32px}.hero-actions{display:flex;gap:12px;flex-wrap:wrap}.button{display:inline-flex;align-items:center;gap:12px;padding:14px 19px;border:1px solid var(--line);font-size:.78rem;font-weight:600;transition:transform .2s,border-color .2s}.button:hover{transform:translateY(-2px);border-color:var(--accent)}.button-primary{background:var(--accent);color:#10120d;border-color:var(--accent)}.button-primary:hover{background:#d8ff8b;color:#10120d}
+.hero-aside{border:1px solid var(--line);background:linear-gradient(145deg,#151a18,#0e1011);padding:28px;position:relative}.hero-aside:after{content:"";position:absolute;width:90px;height:90px;border-top:1px solid var(--accent);border-right:1px solid var(--accent);right:-1px;top:-1px}.availability{display:flex;align-items:center;gap:10px;color:#dce4dc;font-size:.78rem;margin-bottom:34px}.availability:before{content:"";width:8px;height:8px;border-radius:50%;background:var(--accent);box-shadow:0 0 16px rgba(199,243,107,.65)}.aside-label{font:.65rem "JetBrains Mono",monospace;color:var(--quiet);text-transform:uppercase;letter-spacing:.15em;margin:0 0 8px}.aside-value{font-size:1.02rem;color:var(--ink);margin:0 0 25px}.aside-value:last-child{margin-bottom:0}.hero-foot{grid-column:1/-1;display:flex;justify-content:space-between;border-top:1px solid var(--line);padding-top:22px;color:var(--quiet);font:.66rem "JetBrains Mono",monospace;letter-spacing:.1em;text-transform:uppercase}.hero-foot span:last-child{color:var(--accent)}
+.section{padding:100px 0;border-top:1px solid var(--line)}.section-heading{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:42px}.section-kicker{color:var(--accent);font-size:.68rem;letter-spacing:.15em;text-transform:uppercase;margin:0 0 12px}h2{font-size:clamp(2.2rem,5vw,4.3rem);line-height:1;letter-spacing:-.07em;font-weight:500;margin:0}.section-intro{max-width:390px;color:var(--muted);font-size:.92rem;margin:0}
+.project-workspace{display:grid;grid-template-columns:320px minmax(0,1fr);border:1px solid var(--line);background:var(--panel);min-height:650px}.workspace-sidebar{border-right:1px solid var(--line);display:flex;flex-direction:column;min-width:0}.sidebar-filter-bar{display:flex;flex-wrap:wrap;gap:7px;padding:17px;border-bottom:1px solid var(--line)}.pill-filter{background:transparent;border:1px solid var(--line);color:var(--muted);padding:8px 10px;font:.62rem "JetBrains Mono",monospace;cursor:pointer}.pill-filter.active,.pill-filter:hover{background:var(--accent);border-color:var(--accent);color:#10120d}.sidebar-list{list-style:none;padding:0;margin:0;max-height:650px;overflow:auto}.sidebar-item{padding:17px 18px;border-bottom:1px solid rgba(235,242,237,.07);cursor:pointer;color:#d5dcd7;font-size:.83rem;transition:background .2s}.sidebar-item:hover,.sidebar-item.selected{background:#1a201b;color:#fff}.sidebar-item.selected{border-left:3px solid var(--accent);padding-left:15px}.sidebar-item-num{color:var(--accent);font:.65rem "JetBrains Mono",monospace;margin-right:8px}.sidebar-item-meta{display:block;color:var(--quiet);font-size:.68rem;margin:6px 0 0 25px}.workspace-detail{padding:clamp(24px,4vw,48px);min-width:0}.detail-header{border-bottom:1px solid var(--line);padding-bottom:24px;margin-bottom:30px}.detail-tag,.detail-block-title{font:.65rem "JetBrains Mono",monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--accent)}.detail-title{font-size:clamp(2rem,4vw,3.1rem);letter-spacing:-.06em;line-height:1.05;margin:13px 0}.detail-meta-line{font-size:.75rem;color:var(--muted);line-height:1.8}.detail-meta-line a{text-decoration:underline;text-underline-offset:4px}.detail-block{margin:0 0 30px}.detail-block-title{margin-bottom:10px;color:var(--quiet)}.detail-body{font-size:.9rem;line-height:1.85;color:#d0d7d2}.detail-list{padding-left:19px;color:#b9c2bc;font-size:.85rem;line-height:1.85;margin:8px 0}.detail-list li{padding-left:4px;margin-bottom:5px}.detail-challenge-box{padding:16px;border:1px solid var(--line);background:#0d1010;margin:10px 0;font-size:.82rem;line-height:1.7}.detail-challenge-box .mono{font-size:.66rem!important;letter-spacing:.06em}.detail-challenge-box .mono:first-child{color:#f0b08f!important}.detail-challenge-box .mono:nth-child(2){color:var(--accent)!important}.detail-challenge-box span{color:#d0d7d2!important}
+.exp-row{display:grid;grid-template-columns:200px 1fr;gap:38px;padding:30px 0;border-top:1px solid var(--line);margin:0}.exp-year{font:.7rem "JetBrains Mono",monospace;color:var(--accent);line-height:1.8}.exp-company{font-size:1.3rem;font-weight:600;letter-spacing:-.035em;margin-bottom:4px}.exp-role{font:.7rem "JetBrains Mono",monospace;color:var(--quiet);margin-bottom:16px}.muted{color:var(--quiet)}
+.skills-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-top:1px solid var(--line);border-left:1px solid var(--line)}.skills-block{padding:25px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);margin:0;min-height:130px}.skills-title{font:.67rem "JetBrains Mono",monospace;text-transform:uppercase;letter-spacing:.13em;color:var(--accent);margin-bottom:12px}.skills-content{font-size:.9rem;color:#c3cbc5;line-height:1.8}
+.contact-layout{display:grid;grid-template-columns:.85fr 1.15fr;gap:70px}.contact-copy{color:var(--muted);max-width:420px}.contact-links{display:grid;gap:13px;margin-top:28px;font-size:.85rem}.contact-links a{width:fit-content;border-bottom:1px solid var(--line);padding-bottom:5px}#contactForm{max-width:none!important;display:grid;grid-template-columns:1fr 1fr;gap:17px}.form-group{margin:0;min-width:0}.form-group:nth-child(3),.form-group:nth-child(4){grid-column:1/-1}.form-label{display:block;font:.65rem "JetBrains Mono",monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--quiet);margin-bottom:9px}.form-input,.form-textarea,.form-select{width:100%;background:#101314;border:1px solid var(--line);color:var(--ink);padding:14px;font-size:.85rem;min-height:48px;border-radius:0}.form-input:focus,.form-textarea:focus,.form-select:focus{outline:1px solid var(--accent);border-color:var(--accent)}.form-textarea{resize:vertical}.btn-send{grid-column:1/-1;background:var(--accent);color:#10120d;border:0;padding:15px 20px;font-size:.75rem;font-weight:700;cursor:pointer;width:fit-content;min-width:190px}.btn-send:disabled{opacity:.6;cursor:wait}.form-notice{display:none;padding:14px;border:1px solid rgba(199,243,107,.35);color:var(--accent);margin:0 0 20px;font-size:.8rem}.site-footer{border-top:1px solid var(--line);padding:28px 0 42px;display:flex;justify-content:space-between;gap:20px;color:var(--quiet);font:.65rem "JetBrains Mono",monospace;text-transform:uppercase;letter-spacing:.08em}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}}
+@media(max-width:850px){.hero{grid-template-columns:1fr;gap:36px;min-height:0;padding-top:80px}.hero-aside{max-width:520px}.hero-foot{margin-top:10px}.project-workspace{grid-template-columns:1fr}.workspace-sidebar{border-right:0;border-bottom:1px solid var(--line)}.sidebar-list{max-height:290px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.sidebar-item{border-right:1px solid rgba(235,242,237,.07)}.workspace-detail{max-height:none}.contact-layout{grid-template-columns:1fr;gap:38px}}
+@media(max-width:640px){.header-inner{height:68px;padding:0 20px}.page-shell{padding:0 20px}.menu-toggle{display:block}.nav-links{display:none;position:absolute;left:0;right:0;top:68px;background:#0c0e0f;border-bottom:1px solid var(--line);padding:20px;flex-direction:column;align-items:stretch;gap:0}.nav-links.is-open{display:flex}.nav-links a{padding:13px 4px;border-bottom:1px solid var(--line)}.nav-cta{margin-top:12px;text-align:center}.hero{padding-top:70px;padding-bottom:70px;gap:28px}.hero-foot{align-items:flex-start;flex-direction:column;gap:8px}h1{font-size:clamp(3.2rem,16vw,5.5rem)}.section{padding:72px 0}.section-heading{display:block}.section-intro{margin-top:18px}.sidebar-list{grid-template-columns:1fr;max-height:260px}.workspace-detail{padding:23px 18px}.exp-row{grid-template-columns:1fr;gap:10px;padding:24px 0}.skills-grid{grid-template-columns:1fr}.skills-block{min-height:0;padding:20px}.contact-layout{gap:28px}#contactForm{grid-template-columns:1fr}.form-group:nth-child(n){grid-column:1}.btn-send{grid-column:1}.site-footer{flex-direction:column;gap:9px}}
+</style>
 </head>
-<body>
-
-  <div class="wrapper">
-    
-    <!-- Top Header -->
-    <header class="header-nav">
-      <a href="#overview" class="site-title">Michael Damilare</a>
-      <nav class="nav-links mono">
-        <a href="#overview">Overview</a>
-        <a href="#projects">Projects (19)</a>
-        <a href="#experience">Experience</a>
-        <a href="#skills">Skills</a>
-        <a href="#credentials">Credentials</a>
-        <a href="#contact">Contact</a>
-      </nav>
-    </header>
-
-    <!-- Overview -->
-    <section id="overview" style="padding-top: 0.5rem;">
-      <p class="lead">
-        Full-Stack Software Engineer with over five years of remote production delivery since 2020. Builds and maintains web platforms using React, TypeScript, Python/Django, and WordPress, managing architectures from initial business requirements to cloud infrastructure on Cloudflare and AWS.
-      </p>
-
-      <p>
-        Experience includes co-founding client platforms at 21Cents, contracting with a UK design studio (Oxxygn Design), and developing enterprise software for energy and infrastructure groups.
-      </p>
-
-      <p class="mono" style="font-size: 0.82rem; color: #8e8e93; margin-top: 1.5rem;">
-        Lagos, Nigeria &middot; Remote Globally &middot; <a href="mailto:micheal.toss@gmail.com">micheal.toss@gmail.com</a> &middot; <a href="https://github.com/Smilez54" target="_blank" rel="noopener noreferrer">GitHub</a> &middot; <a href="https://linkedin.com/in/michael-adesiyan" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-      </p>
-    </section>
-
-    <hr class="rule">
-
-    <!-- ================= SPACE-MANAGED PROJECTS WORKSPACE ================= -->
-    <section id="projects">
-      <span class="section-title mono">01 / Selected Production Projects (19)</span>
-      
-      <p style="margin-bottom: 1.5rem;">
-        Explore live production projects and an internal product overview. Select any project on the left to inspect its engineering case study.
-      </p>
-
-      <div class="project-workspace">
-        
-        <!-- Left: Project Selector -->
-        <div class="workspace-sidebar">
-          <div class="sidebar-filter-bar mono">
-            <button class="pill-filter active" data-filter="all">All (19)</button>
-            <button class="pill-filter" data-filter="individual">Individual (10)</button>
-            <button class="pill-filter" data-filter="collaborative">Collaborative (9)</button>
-          </div>
-
-          <div class="sidebar-list mono" id="sidebarList">
-            <!-- Injected via script -->
-          </div>
-        </div>
-
-        <!-- Right: Active Case Study Display -->
-        <div class="workspace-detail" id="workspaceDetail">
-          <!-- Injected via script -->
-        </div>
-
-      </div>
-    </section>
-
-    <hr class="rule">
-
-    <!-- Work Experience -->
-    <section id="experience">
-      <span class="section-title mono">02 / Professional Experience</span>
-      
-      <div id="experienceList">
-        <!-- Rendered via script from profileData -->
-      </div>
-    </section>
-
-    <hr class="rule">
-
-    <!-- Technical Skills -->
-    <section id="skills">
-      <span class="section-title mono">03 / Technical Competencies</span>
-
-      <div class="skills-block">
-        <div class="skills-title mono">Languages</div>
-        <div class="skills-content">Python, JavaScript (ES6+), TypeScript, PHP, SQL, HTML5, CSS3</div>
-      </div>
-
-      <div class="skills-block">
-        <div class="skills-title mono">Frontend Architecture</div>
-        <div class="skills-content">React.js, Next.js, Redux, Zustand, Tailwind CSS, Bootstrap, Responsive UI/UX, Component Architecture</div>
-      </div>
-
-      <div class="skills-block">
-        <div class="skills-title mono">Backend & APIs</div>
-        <div class="skills-content">Django, Django REST Framework (DRF), PHP, RESTful APIs, Token Authentication, Third-Party Integrations</div>
-      </div>
-
-      <div class="skills-block">
-        <div class="skills-title mono">Databases</div>
-        <div class="skills-content">MySQL, Firebase, Supabase, Relational Database Modeling, Query Optimization</div>
-      </div>
-
-      <div class="skills-block">
-        <div class="skills-title mono">Cloud & DevOps</div>
-        <div class="skills-content">Cloudflare (Pages, Workers, WAF, DNS), AWS (EC2, S3, RDS, CloudFront), Google Cloud, Docker, Linux, Nginx, Apache, Vercel, CI/CD</div>
-      </div>
-
-      <div class="skills-block">
-        <div class="skills-title mono">Security & Hardening</div>
-        <div class="skills-content">OWASP Standards, SQL Injection Mitigation, CSRF & XSS Prevention, API Rate Limiting, SSL/TLS, Cloudflare WAF</div>
-      </div>
-
-      <div class="skills-block">
-        <div class="skills-title mono">Testing & QA</div>
-        <div class="skills-content">Pytest, React Testing Library, Automated Test Workflows, Manual QA, Chrome DevTools Profiling, Code Review</div>
-      </div>
-
-      <div class="skills-block">
-        <div class="skills-title mono">AI-Assisted Development</div>
-        <div class="skills-content">Antigravity, GitHub Copilot, AWS CodeWhisperer, Claude, ChatGPT, Google AI Studio</div>
-      </div>
-    </section>
-
-    <hr class="rule">
-
-    <!-- Education & Credentials -->
-    <section id="credentials">
-      <span class="section-title mono">04 / Credentials & Education</span>
-
-      <div class="exp-row">
-        <div class="exp-year mono">2024</div>
-        <div>
-          <div class="exp-company">Economics Education</div>
-          <div class="exp-role">Graduated 2024</div>
-        </div>
-      </div>
-
-      <div class="exp-row">
-        <div class="exp-year mono">2024</div>
-        <div>
-          <div class="exp-company">Meta Front-End Developer Certificate</div>
-          <div class="exp-role">Coursera / Meta</div>
-          <p style="font-size: 0.88rem; color: #8e8e93;">Advanced React, state management, component architecture, UI testing, and web accessibility standards.</p>
-        </div>
-      </div>
-
-      <div class="exp-row">
-        <div class="exp-year mono">2023</div>
-        <div>
-          <div class="exp-company">React &ndash; The Complete Guide</div>
-          <div class="exp-role">Udemy &middot; Hooks, React Router, Redux</div>
-        </div>
-      </div>
-
-      <div class="exp-row">
-        <div class="exp-year mono">2022</div>
-        <div>
-          <div class="exp-company">JavaScript Algorithms and Data Structures</div>
-          <div class="exp-role">freeCodeCamp</div>
-        </div>
-      </div>
-
-      <div class="exp-row">
-        <div class="exp-year mono">2021</div>
-        <div>
-          <div class="exp-company">Python for Everybody Specialization</div>
-          <div class="exp-role">University of Michigan (Coursera)</div>
-        </div>
-      </div>
-
-      <div class="exp-row">
-        <div class="exp-year mono">2020</div>
-        <div>
-          <div class="exp-company">Responsive Web Design</div>
-          <div class="exp-role">freeCodeCamp</div>
-        </div>
-      </div>
-    </section>
-
-    <hr class="rule">
-
-    <!-- Contact Section with Direct Inbox Form -->
-    <section id="contact">
-      <span class="section-title mono">05 / Direct Contact & Hiring</span>
-      
-      <p>
-        Submissions from this form dispatch directly to my primary inbox (<a href="mailto:micheal.toss@gmail.com">micheal.toss@gmail.com</a>). I review all inquiries and respond within 24 hours.
-      </p>
-
-      <p class="mono" style="font-size: 0.9rem; margin-bottom: 2rem;">
-        Email: <a href="mailto:micheal.toss@gmail.com">micheal.toss@gmail.com</a> &middot; Telephone: <a href="tel:+2348164586670">+234 816 458 6670</a><br>
-        GitHub: <a href="https://github.com/Smilez54" target="_blank" rel="noopener noreferrer">github.com/Smilez54</a> &middot; LinkedIn: <a href="https://linkedin.com/in/michael-adesiyan" target="_blank" rel="noopener noreferrer">linkedin.com/in/michael-adesiyan</a>
-      </p>
-
-      <!-- Success Notice Banner -->
-      <div id="formSuccessNotice" class="form-notice mono">
-        &check; Inquiry dispatched successfully to micheal.toss@gmail.com. Thank you &mdash; Michael will review your message and reply promptly.
-      </div>
-
-      <form id="contactForm" style="max-width: 600px;">
-        <div class="form-group">
-          <label class="form-label mono">Your Name *</label>
-          <input type="text" id="nameInput" class="form-input" required placeholder="Full Name">
-        </div>
-
-        <div class="form-group">
-          <label class="form-label mono">Your Email Address *</label>
-          <input type="email" id="emailInput" class="form-input" required placeholder="name@organization.com">
-        </div>
-
-        <div class="form-group">
-          <label class="form-label mono">Inquiry Nature</label>
-          <select id="subjectSelect" class="form-select mono">
-            <option value="Full-Time Engineering Role">Full-Time Engineering Role</option>
-            <option value="React / Frontend Contract">React / Frontend Contract</option>
-            <option value="Full-Stack Web Development">Full-Stack Web Development</option>
-            <option value="Technical Consultation">Technical Consultation</option>
-          </select>
-        </div>
-
-        <div class="form-group">
-          <label class="form-label mono">Message / Scope *</label>
-          <textarea id="messageInput" rows="5" class="form-textarea" required placeholder="Detail your project, technical requirements, or interview schedule..."></textarea>
-        </div>
-
-        <button type="submit" id="submitBtn" class="btn-send mono">Dispatch Message</button>
-      </form>
-    </section>
-
-    <hr class="rule">
-
-    <footer style="font-size: 0.8rem; color: #636366; display: flex; justify-content: space-between;">
-      <div>Michael Damilare &middot; 2026</div>
-      <div class="mono">Economics Education &middot; 2024</div>
-    </footer>
-
-  </div>
+<body> 
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header"><div class="header-inner">
+<a class="brand" href="#overview" aria-label="Michael Damilare home">MD<span>.</span></a>
+<button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="primaryNav">Menu</button>
+<nav class="nav-links" id="primaryNav" aria-label="Primary navigation"><a href="#projects">Work</a><a href="#experience">Experience</a><a href="#skills">Expertise</a><a href="#credentials">Education</a><a class="nav-cta" href="#contact">Let's talk ↗</a></nav>
+</div></header>
+<main id="main" class="page-shell">
+<section id="overview" class="hero">
+<div><p class="eyebrow">Full-Stack Software Engineer · Lagos, Nigeria</p><h1>I build digital products that <em>move</em> businesses forward.</h1>
+<p class="hero-copy">I’m Michael Damilare Adesiyan — a full-stack software engineer working across product interfaces, backend systems, APIs, and cloud infrastructure. I turn complex requirements into dependable, useful web experiences.</p>
+<div class="hero-actions"><a class="button button-primary" href="#projects">Explore selected work <span aria-hidden="true">↘</span></a><a class="button" href="mailto:micheal.toss@gmail.com">Get in touch <span aria-hidden="true">↗</span></a></div></div>
+<aside class="hero-aside" aria-label="Professional details"><div class="availability">Open to remote opportunities and selected projects</div>
+<p class="aside-label">Core focus</p><p class="aside-value">Product engineering · Full-stack development</p><p class="aside-label">Technology</p><p class="aside-value">Python / Django · React · TypeScript</p><p class="aside-label">Working globally</p><p class="aside-value">Remote teams · International clients</p><p class="aside-label">Connect</p><p class="aside-value"><a href="https://linkedin.com/in/michael-adesiyan" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a> · <a href="https://github.com/Smilez54" target="_blank" rel="noopener noreferrer">GitHub ↗</a></p></aside>
+<div class="hero-foot"><span>From idea to production</span><span>Thoughtful engineering. Practical outcomes.</span></div>
+</section>
+<section id="projects" class="section"><div class="section-heading"><div><p class="section-kicker">01 / Selected work</p><h2>Projects with purpose.</h2></div><p class="section-intro">A selection of products, platforms, and digital experiences I’ve helped bring to life. Choose a project to explore the problem, approach, and implementation.</p></div>
+<div class="project-workspace"><aside class="workspace-sidebar" aria-label="Project browser"><div class="sidebar-filter-bar">
+<button class="pill-filter active" data-filter="all" type="button">All (19)</button><button class="pill-filter" data-filter="individual" type="button">Individual (10)</button><button class="pill-filter" data-filter="collaborative" type="button">Collaborative (9)</button></div>
+<ul class="sidebar-list" id="sidebarList" aria-label="Projects"></ul></aside><article class="workspace-detail" id="workspaceDetail" aria-live="polite" aria-label="Selected project details"></article></div></section>
+<section id="experience" class="section"><div class="section-heading"><div><p class="section-kicker">02 / Experience</p><h2>Building across teams.</h2></div><p class="section-intro">Professional experience spanning co-founded products, independent client delivery, and remote engineering teams.</p></div><div id="experienceList"></div></section>
+<section id="skills" class="section"><div class="section-heading"><div><p class="section-kicker">03 / Technical expertise</p><h2>Tools I build with.</h2></div><p class="section-intro">A practical engineering toolkit for designing, shipping, securing, and maintaining production applications.</p></div>
+<div class="skills-grid">
+<div class="skills-block"><div class="skills-title">Languages</div><div class="skills-content">Python, JavaScript (ES6+), TypeScript, PHP, SQL, HTML5, CSS3</div></div>
+<div class="skills-block"><div class="skills-title">Frontend engineering</div><div class="skills-content">React.js, Next.js, Redux, Zustand, Tailwind CSS, Bootstrap, responsive UI, component architecture</div></div>
+<div class="skills-block"><div class="skills-title">Backend & APIs</div><div class="skills-content">Django, Django REST Framework, PHP, REST APIs, authentication, third-party integrations</div></div>
+<div class="skills-block"><div class="skills-title">Data & storage</div><div class="skills-content">MySQL, Firebase, Supabase, relational database design, query optimization</div></div>
+<div class="skills-block"><div class="skills-title">Cloud & delivery</div><div class="skills-content">Cloudflare, AWS, Google Cloud, Docker, Linux, Nginx, Apache, Vercel, GitHub Actions, CI/CD</div></div>
+<div class="skills-block"><div class="skills-title">Quality & security</div><div class="skills-content">Pytest, React Testing Library, OWASP practices, API security, XSS/CSRF mitigation, SSL/TLS, code review</div></div>
+<div class="skills-block"><div class="skills-title">Collaboration</div><div class="skills-content">Git, GitHub, Jira, Trello, Notion, Slack, Figma, Postman, VS Code</div></div>
+<div class="skills-block"><div class="skills-title">AI-assisted development</div><div class="skills-content">GitHub Copilot, Claude, ChatGPT, AWS CodeWhisperer, Google AI Studio</div></div></div></section>
+<section id="credentials" class="section"><div class="section-heading"><div><p class="section-kicker">04 / Education</p><h2>Learning by design.</h2></div><p class="section-intro">Formal education and continued technical learning.</p></div>
+<div class="exp-row"><div class="exp-year">2024 · GRADUATED</div><div><div class="exp-company">Economics Education</div><div class="exp-role">Nigeria</div></div></div>
+<div class="exp-row"><div class="exp-year">2024</div><div><div class="exp-company">Meta Front-End Developer Certificate</div><div class="exp-role">Coursera / Meta</div><p class="detail-body">Advanced React, state management, component architecture, UI testing, and web accessibility.</p></div></div>
+<div class="exp-row"><div class="exp-year">2023</div><div><div class="exp-company">React — The Complete Guide</div><div class="exp-role">Udemy · Hooks, React Router, Redux</div></div></div>
+<div class="exp-row"><div class="exp-year">2022</div><div><div class="exp-company">JavaScript Algorithms and Data Structures</div><div class="exp-role">freeCodeCamp</div></div></div>
+<div class="exp-row"><div class="exp-year">2021</div><div><div class="exp-company">Python for Everybody Specialization</div><div class="exp-role">University of Michigan · Coursera</div></div></div>
+<div class="exp-row"><div class="exp-year">2020</div><div><div class="exp-company">Responsive Web Design</div><div class="exp-role">freeCodeCamp</div></div></div></section>
+<section id="contact" class="section"><div class="section-heading"><div><p class="section-kicker">05 / Contact</p><h2>Have something in mind?</h2></div><p class="section-intro">For engineering roles, product collaborations, or a project that needs a thoughtful technical partner.</p></div>
+<div class="contact-layout"><div><p class="contact-copy">Tell me what you’re building, what needs to work better, or where you think I could contribute. I’m happy to start with a conversation.</p>
+<div class="contact-links"><a href="mailto:micheal.toss@gmail.com">micheal.toss@gmail.com ↗</a><a href="https://linkedin.com/in/michael-adesiyan" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><a href="https://github.com/Smilez54" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a href="tel:+2348164586670">+234 816 458 6670</a></div></div>
+<div><div id="formSuccessNotice" class="form-notice mono" role="status" aria-live="polite">Message sent successfully. Thank you — I’ll be in touch.</div>
+<form id="contactForm"><div class="form-group"><label class="form-label" for="nameInput">Your name *</label><input type="text" id="nameInput" class="form-input" autocomplete="name" required placeholder="Full name"></div>
+<div class="form-group"><label class="form-label" for="emailInput">Email address *</label><input type="email" id="emailInput" class="form-input" autocomplete="email" required placeholder="you@company.com"></div>
+<div class="form-group"><label class="form-label" for="subjectSelect">What’s this about?</label><select id="subjectSelect" class="form-select"><option value="Full-Time Engineering Role">Full-time engineering role</option><option value="React / Frontend Contract">Frontend contract</option><option value="Full-Stack Web Development">Full-stack development</option><option value="Technical Consultation">Technical consultation</option></select></div>
+<div class="form-group"><label class="form-label" for="messageInput">Message *</label><textarea id="messageInput" rows="5" class="form-textarea" required placeholder="A little context about the opportunity or project..."></textarea></div><button type="submit" id="submitBtn" class="btn-send">Send message ↗</button></form></div></div></section>
+<footer class="site-footer"><span>© 2026 Michael Damilare Adesiyan</span><span>Economics Education · 2024</span><a href="#overview">Back to top ↑</a></footer>
+</main>
 
   <!-- Client App Logic -->
   <script>
@@ -1905,6 +1347,18 @@
       }
     });
 
+    const menuToggle = document.getElementById('menuToggle');
+    const primaryNav = document.getElementById('primaryNav');
+    menuToggle.addEventListener('click', () => {
+      const isOpen = primaryNav.classList.toggle('is-open');
+      menuToggle.setAttribute('aria-expanded', String(isOpen));
+      menuToggle.textContent = isOpen ? 'Close' : 'Menu';
+    });
+    primaryNav.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
+      primaryNav.classList.remove('is-open');
+      menuToggle.setAttribute('aria-expanded', 'false');
+      menuToggle.textContent = 'Menu';
+    }));
     // Initial render
     renderSidebar();
   </script>
