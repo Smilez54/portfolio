@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title">
+<title id="title">Michael Damilare monogram</title>
+<rect width="512" height="512" rx="112" fill="#0b0e0d"/>
+<path d="M112 366V146h62l82 119 82-119h62v220h-66V250l-78 111-78-111v116z" fill="#f4f4ef"/>
+<path d="M338 366l74-220h-66l-57 171 49 49z" fill="#c7f36b"/>
+<path d="M112 398h288" stroke="#c7f36b" stroke-width="12" stroke-linecap="round" opacity=".9"/>
+</svg>
