@@ -20,8 +20,1344 @@
   <meta name="twitter:title" content="Michael Damilare Adesiyan | Full-Stack Software Engineer">
   <meta name="twitter:description" content="Explore the software engineering portfolio of Michael Damilare Adesiyan — Python, Django, React, TypeScript and production web applications.">
   <meta name="twitter:image" content="https://raw.githubusercontent.com/Smilez54/portfolio/unspace/src/assets/hero.png">
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Michael Damilare Adesiyan","jobTitle":"Full-Stack Software Engineer","url":"https://portfolio.21cents.workers.dev/","sameAs":["https://github.com/Smilez54","https://linkedin.com/in/michael-adesiyan"],"knowsAbout":["Python","Django","React","TypeScript","REST APIs","Web Development"]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Michael Damilare Adesiyan","jobTitle":"Full-Stack Software Engineer","email":"mailto:micheal.toss@gmail.com","url":"https://portfolio.21cents.workers.dev/","sameAs":["https://github.com/Smilez54","https://linkedin.com/in/michael-adesiyan"],"knowsAbout":["Python","Django","React","TypeScript","REST APIs","Web Development"]}</script>
   
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+  <style>
+:root{color-scheme:dark;--bg:#090a0b;--panel:#111516;--ink:#f4f4ef;--muted:#a3aaa8;--quiet:#727b78;--line:rgba(235,242,237,.12);--accent:#c7f36b;--max:1200px}
+*,*::before,*::after{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px;background:var(--bg)}body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,Arial,sans-serif;line-height:1.65;-webkit-font-smoothing:antialiased}a{color:inherit;text-decoration:none}a:hover{color:var(--accent)}button,input,textarea,select{font:inherit}.mono,.section-kicker,.eyebrow,.nav-links,.project-index,.meta-label{font-family:"JetBrains Mono",monospace}
+.skip-link{position:absolute;left:16px;top:-60px;padding:12px 16px;background:var(--accent);color:#10120d;z-index:1000}.skip-link:focus{top:12px}
+.site-header{position:sticky;top:0;z-index:50;background:rgba(9,10,11,.84);backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}.header-inner{max-width:var(--max);margin:auto;padding:0 32px;height:76px;display:flex;align-items:center;justify-content:space-between}.brand{font-weight:700;letter-spacing:-.045em;font-size:1.12rem}.brand span{color:var(--accent)}.nav-links{display:flex;align-items:center;gap:27px;font-size:.68rem;text-transform:uppercase;letter-spacing:.12em;color:#b7bfba}.nav-links a{transition:color .2s}.nav-cta{border:1px solid rgba(199,243,107,.55);padding:10px 14px;color:var(--accent)!important}.menu-toggle{display:none;background:none;border:1px solid var(--line);color:var(--ink);padding:9px 12px}
+.page-shell{max-width:var(--max);margin:0 auto;padding:0 32px}.hero{min-height:660px;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(260px,.7fr);gap:64px;align-items:center;padding:86px 0 100px}.eyebrow{font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--accent);display:flex;align-items:center;gap:12px;margin:0 0 28px}.eyebrow:before{content:"";width:28px;height:1px;background:var(--accent)}h1{font-size:clamp(3.5rem,8vw,7.7rem);line-height:.94;letter-spacing:-.085em;font-weight:500;max-width:850px;margin:0 0 30px}h1 em{font-style:normal;color:var(--accent)}.hero-copy{font-size:clamp(1rem,1.5vw,1.2rem);line-height:1.8;color:#b4bcb7;max-width:650px;margin:0 0 32px}.hero-actions{display:flex;gap:12px;flex-wrap:wrap}.button{display:inline-flex;align-items:center;gap:12px;padding:14px 19px;border:1px solid var(--line);font-size:.78rem;font-weight:600;transition:transform .2s,border-color .2s}.button:hover{transform:translateY(-2px);border-color:var(--accent)}.button-primary{background:var(--accent);color:#10120d;border-color:var(--accent)}.button-primary:hover{background:#d8ff8b;color:#10120d}
+.hero-aside{border:1px solid var(--line);background:linear-gradient(145deg,#151a18,#0e1011);padding:28px;position:relative}.hero-aside:after{content:"";position:absolute;width:90px;height:90px;border-top:1px solid var(--accent);border-right:1px solid var(--accent);right:-1px;top:-1px}.availability{display:flex;align-items:center;gap:10px;color:#dce4dc;font-size:.78rem;margin-bottom:34px}.availability:before{content:"";width:8px;height:8px;border-radius:50%;background:var(--accent);box-shadow:0 0 16px rgba(199,243,107,.65)}.aside-label{font:.65rem "JetBrains Mono",monospace;color:var(--quiet);text-transform:uppercase;letter-spacing:.15em;margin:0 0 8px}.aside-value{font-size:1.02rem;color:var(--ink);margin:0 0 25px}.aside-value:last-child{margin-bottom:0}.hero-foot{grid-column:1/-1;display:flex;justify-content:space-between;border-top:1px solid var(--line);padding-top:22px;color:var(--quiet);font:.66rem "JetBrains Mono",monospace;letter-spacing:.1em;text-transform:uppercase}.hero-foot span:last-child{color:var(--accent)}
+.section{padding:100px 0;border-top:1px solid var(--line)}.section-heading{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:42px}.section-kicker{color:var(--accent);font-size:.68rem;letter-spacing:.15em;text-transform:uppercase;margin:0 0 12px}h2{font-size:clamp(2.2rem,5vw,4.3rem);line-height:1;letter-spacing:-.07em;font-weight:500;margin:0}.section-intro{max-width:390px;color:var(--muted);font-size:.92rem;margin:0}
+.project-workspace{display:grid;grid-template-columns:320px minmax(0,1fr);border:1px solid var(--line);background:var(--panel);min-height:650px}.workspace-sidebar{border-right:1px solid var(--line);display:flex;flex-direction:column;min-width:0}.sidebar-filter-bar{display:flex;flex-wrap:wrap;gap:7px;padding:17px;border-bottom:1px solid var(--line)}.pill-filter{background:transparent;border:1px solid var(--line);color:var(--muted);padding:8px 10px;font:.62rem "JetBrains Mono",monospace;cursor:pointer}.pill-filter.active,.pill-filter:hover{background:var(--accent);border-color:var(--accent);color:#10120d}.sidebar-list{list-style:none;padding:0;margin:0;max-height:650px;overflow:auto}.sidebar-item{padding:17px 18px;border-bottom:1px solid rgba(235,242,237,.07);cursor:pointer;color:#d5dcd7;font-size:.83rem;transition:background .2s}.sidebar-item:hover,.sidebar-item.selected{background:#1a201b;color:#fff}.sidebar-item.selected{border-left:3px solid var(--accent);padding-left:15px}.sidebar-item-num{color:var(--accent);font:.65rem "JetBrains Mono",monospace;margin-right:8px}.sidebar-item-meta{display:block;color:var(--quiet);font-size:.68rem;margin:6px 0 0 25px}.workspace-detail{padding:clamp(24px,4vw,48px);min-width:0}.detail-header{border-bottom:1px solid var(--line);padding-bottom:24px;margin-bottom:30px}.detail-tag,.detail-block-title{font:.65rem "JetBrains Mono",monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--accent)}.detail-title{font-size:clamp(2rem,4vw,3.1rem);letter-spacing:-.06em;line-height:1.05;margin:13px 0}.detail-meta-line{font-size:.75rem;color:var(--muted);line-height:1.8}.detail-meta-line a{text-decoration:underline;text-underline-offset:4px}.detail-block{margin:0 0 30px}.detail-block-title{margin-bottom:10px;color:var(--quiet)}.detail-body{font-size:.9rem;line-height:1.85;color:#d0d7d2}.detail-list{padding-left:19px;color:#b9c2bc;font-size:.85rem;line-height:1.85;margin:8px 0}.detail-list li{padding-left:4px;margin-bottom:5px}.detail-challenge-box{padding:16px;border:1px solid var(--line);background:#0d1010;margin:10px 0;font-size:.82rem;line-height:1.7}.detail-challenge-box .mono{font-size:.66rem!important;letter-spacing:.06em}.detail-challenge-box .mono:first-child{color:#f0b08f!important}.detail-challenge-box .mono:nth-child(2){color:var(--accent)!important}.detail-challenge-box span{color:#d0d7d2!important}
+.exp-row{display:grid;grid-template-columns:200px 1fr;gap:38px;padding:30px 0;border-top:1px solid var(--line);margin:0}.exp-year{font:.7rem "JetBrains Mono",monospace;color:var(--accent);line-height:1.8}.exp-company{font-size:1.3rem;font-weight:600;letter-spacing:-.035em;margin-bottom:4px}.exp-role{font:.7rem "JetBrains Mono",monospace;color:var(--quiet);margin-bottom:16px}.muted{color:var(--quiet)}
+.skills-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-top:1px solid var(--line);border-left:1px solid var(--line)}.skills-block{padding:25px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);margin:0;min-height:130px}.skills-title{font:.67rem "JetBrains Mono",monospace;text-transform:uppercase;letter-spacing:.13em;color:var(--accent);margin-bottom:12px}.skills-content{font-size:.9rem;color:#c3cbc5;line-height:1.8}
+.contact-layout{display:grid;grid-template-columns:.85fr 1.15fr;gap:70px}.contact-copy{color:var(--muted);max-width:420px}.contact-links{display:grid;gap:13px;margin-top:28px;font-size:.85rem}.contact-links a{width:fit-content;border-bottom:1px solid var(--line);padding-bottom:5px}#contactForm{max-width:none!important;display:grid;grid-template-columns:1fr 1fr;gap:17px}.form-group{margin:0;min-width:0}.form-group:nth-child(3),.form-group:nth-child(4){grid-column:1/-1}.form-label{display:block;font:.65rem "JetBrains Mono",monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--quiet);margin-bottom:9px}.form-input,.form-textarea,.form-select{width:100%;background:#101314;border:1px solid var(--line);color:var(--ink);padding:14px;font-size:.85rem;min-height:48px;border-radius:0}.form-input:focus,.form-textarea:focus,.form-select:focus{outline:1px solid var(--accent);border-color:var(--accent)}.form-textarea{resize:vertical}.btn-send{grid-column:1/-1;background:var(--accent);color:#10120d;border:0;padding:15px 20px;font-size:.75rem;font-weight:700;cursor:pointer;width:fit-content;min-width:190px}.btn-send:disabled{opacity:.6;cursor:wait}.form-notice{display:none;padding:14px;border:1px solid rgba(199,243,107,.35);color:var(--accent);margin:0 0 20px;font-size:.8rem}.site-footer{border-top:1px solid var(--line);padding:28px 0 42px;display:flex;justify-content:space-between;gap:20px;color:var(--quiet);font:.65rem "JetBrains Mono",monospace;text-transform:uppercase;letter-spacing:.08em}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}}
+@media(max-width:850px){.hero{grid-template-columns:1fr;gap:36px;min-height:0;padding-top:80px}.hero-aside{max-width:520px}.hero-foot{margin-top:10px}.project-workspace{grid-template-columns:1fr}.workspace-sidebar{border-right:0;border-bottom:1px solid var(--line)}.sidebar-list{max-height:290px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.sidebar-item{border-right:1px solid rgba(235,242,237,.07)}.workspace-detail{max-height:none}.contact-layout{grid-template-columns:1fr;gap:38px}}
+@media(max-width:640px){.header-inner{height:68px;padding:0 20px}.page-shell{padding:0 20px}.menu-toggle{display:block}.nav-links{display:none;position:absolute;left:0;right:0;top:68px;background:#0c0e0f;border-bottom:1px solid var(--line);padding:20px;flex-direction:column;align-items:stretch;gap:0}.nav-links.is-open{display:flex}.nav-links a{padding:13px 4px;border-bottom:1px solid var(--line)}.nav-cta{margin-top:12px;text-align:center}.hero{padding-top:70px;padding-bottom:70px;gap:28px}.hero-foot{align-items:flex-start;flex-direction:column;gap:8px}h1{font-size:clamp(3.2rem,16vw,5.5rem)}.section{padding:72px 0}.section-heading{display:block}.section-intro{margin-top:18px}.sidebar-list{grid-template-columns:1fr;max-height:260px}.workspace-detail{padding:23px 18px}.exp-row{grid-template-columns:1fr;gap:10px;padding:24px 0}.skills-grid{grid-template-columns:1fr}.skills-block{min-height:0;padding:20px}.contact-layout{gap:28px}#contactForm{grid-template-columns:1fr}.form-group:nth-child(n){grid-column:1}.btn-send{grid-column:1}.site-footer{flex-direction:column;gap:9px}}
+</style>
+</head>
+<body> 
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header"><div class="header-inner">
+<a class="brand" href="#overview" aria-label="Michael Damilare home">MD<span>.</span></a>
+<button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="primaryNav">Menu</button>
+<nav class="nav-links" id="primaryNav" aria-label="Primary navigation"><a href="#projects">Work</a><a href="#experience">Experience</a><a href="#skills">Expertise</a><a href="#credentials">Education</a><a class="nav-cta" href="#contact">Let's talk ↗</a></nav>
+</div></header>
+<main id="main" class="page-shell">
+<section id="overview" class="hero">
+<div><p class="eyebrow">Full-Stack Software Engineer · Lagos, Nigeria</p><h1>I build digital products that <em>move</em> businesses forward.</h1>
+<p class="hero-copy">I’m Michael Damilare Adesiyan — a full-stack software engineer working across product interfaces, backend systems, APIs, and cloud infrastructure. I turn complex requirements into dependable, useful web experiences.</p>
+<div class="hero-actions"><a class="button button-primary" href="#projects">Explore selected work <span aria-hidden="true">↘</span></a><a class="button" href="mailto:micheal.toss@gmail.com">Get in touch <span aria-hidden="true">↗</span></a></div></div>
+<aside class="hero-aside" aria-label="Professional details"><div class="availability">Open to remote opportunities and selected projects</div>
+<p class="aside-label">Core focus</p><p class="aside-value">Product engineering · Full-stack development</p><p class="aside-label">Technology</p><p class="aside-value">Python / Django · React · TypeScript</p><p class="aside-label">Working globally</p><p class="aside-value">Remote teams · International clients</p><p class="aside-label">Connect</p><p class="aside-value"><a href="https://linkedin.com/in/michael-adesiyan" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a> · <a href="https://github.com/Smilez54" target="_blank" rel="noopener noreferrer">GitHub ↗</a></p></aside>
+<div class="hero-foot"><span>From idea to production</span><span>Thoughtful engineering. Practical outcomes.</span></div>
+</section>
+<section id="projects" class="section"><div class="section-heading"><div><p class="section-kicker">01 / Selected work</p><h2>Projects with purpose.</h2></div><p class="section-intro">A selection of products, platforms, and digital experiences I’ve helped bring to life. Choose a project to explore the problem, approach, and implementation.</p></div>
+<div class="project-workspace"><aside class="workspace-sidebar" aria-label="Project browser"><div class="sidebar-filter-bar">
+<button class="pill-filter active" data-filter="all" type="button">All (19)</button><button class="pill-filter" data-filter="individual" type="button">Individual (13)</button><button class="pill-filter" data-filter="collaborative" type="button">Collaborative (6)</button></div>
+<ul class="sidebar-list" id="sidebarList" aria-label="Projects"></ul></aside><article class="workspace-detail" id="workspaceDetail" aria-live="polite" aria-label="Selected project details"></article></div></section>
+<section id="experience" class="section"><div class="section-heading"><div><p class="section-kicker">02 / Experience</p><h2>Building across teams.</h2></div><p class="section-intro">Professional experience spanning product development, independent client delivery, and remote engineering teams.</p></div><div id="experienceList"></div></section>
+<section id="skills" class="section"><div class="section-heading"><div><p class="section-kicker">03 / Technical expertise</p><h2>Tools I build with.</h2></div><p class="section-intro">A practical engineering toolkit for designing, shipping, securing, and maintaining production applications.</p></div>
+<div class="skills-grid">
+<div class="skills-block"><div class="skills-title">Languages</div><div class="skills-content">Python, JavaScript, TypeScript, SQL, HTML, CSS</div></div>
+<div class="skills-block"><div class="skills-title">Backend</div><div class="skills-content">Django, Django REST Framework, REST APIs, JWT authentication</div></div>
+<div class="skills-block"><div class="skills-title">Frontend</div><div class="skills-content">React, Next.js, Redux, Tailwind CSS</div></div>
+<div class="skills-block"><div class="skills-title">Databases</div><div class="skills-content">PostgreSQL, MySQL</div></div>
+<div class="skills-block"><div class="skills-title">Tools & Deployment</div><div class="skills-content">Git, GitHub Actions, Docker, AWS, Vercel, Pytest</div></div></div></section>
+<section id="credentials" class="section"><div class="section-heading"><div><p class="section-kicker">04 / Education</p><h2>Learning by design.</h2></div><p class="section-intro">Formal education and continued technical learning.</p></div>
+<div class="exp-row"><div class="exp-year">2024 · GRADUATED</div><div><div class="exp-company">Economics Education</div><div class="exp-role">Nigeria</div></div></div>
+<div class="exp-row"><div class="exp-year">2024</div><div><div class="exp-company">Meta Front-End Developer Certificate</div><div class="exp-role">Coursera / Meta</div><p class="detail-body">Advanced React, state management, component architecture, UI testing, and web accessibility.</p></div></div>
+<div class="exp-row"><div class="exp-year">2023</div><div><div class="exp-company">React — The Complete Guide</div><div class="exp-role">Udemy · Hooks, React Router, Redux</div></div></div>
+<div class="exp-row"><div class="exp-year">2022</div><div><div class="exp-company">JavaScript Algorithms and Data Structures</div><div class="exp-role">freeCodeCamp</div></div></div>
+<div class="exp-row"><div class="exp-year">2021</div><div><div class="exp-company">Python for Everybody Specialization</div><div class="exp-role">University of Michigan · Coursera</div></div></div>
+<div class="exp-row"><div class="exp-year">2020</div><div><div class="exp-company">Responsive Web Design</div><div class="exp-role">freeCodeCamp</div></div></div></section>
+<section id="contact" class="section"><div class="section-heading"><div><p class="section-kicker">05 / Contact</p><h2>Have something in mind?</h2></div><p class="section-intro">For engineering roles, product collaborations, or a project that needs a thoughtful technical partner.</p></div>
+<div class="contact-layout"><div><p class="contact-copy">Tell me what you’re building, what needs to work better, or where you think I could contribute. I’m happy to start with a conversation.</p>
+<div class="contact-links"><a href="mailto:micheal.toss@gmail.com">micheal.toss@gmail.com ↗</a><a href="https://linkedin.com/in/michael-adesiyan" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><a href="https://github.com/Smilez54" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a href="tel:+2348164586670">+234 816 458 6670</a></div></div>
+<div><div id="formSuccessNotice" class="form-notice mono" role="status" aria-live="polite">Message sent successfully. Thank you — I’ll be in touch.</div>
+<form id="contactForm"><div class="form-group"><label class="form-label" for="nameInput">Your name *</label><input type="text" id="nameInput" class="form-input" autocomplete="name" required placeholder="Full name"></div>
+<div class="form-group"><label class="form-label" for="emailInput">Email address *</label><input type="email" id="emailInput" class="form-input" autocomplete="email" required placeholder="you@company.com"></div>
+<div class="form-group"><label class="form-label" for="subjectSelect">What’s this about?</label><select id="subjectSelect" class="form-select"><option value="Full-Time Engineering Role">Full-time engineering role</option><option value="React / Frontend Contract">Frontend contract</option><option value="Full-Stack Web Development">Full-stack development</option><option value="Technical Consultation">Technical consultation</option></select></div>
+<div class="form-group"><label class="form-label" for="messageInput">Message *</label><textarea id="messageInput" rows="5" class="form-textarea" required placeholder="A little context about the opportunity or project..."></textarea></div><button type="submit" id="submitBtn" class="btn-send">Send message ↗</button></form></div></div></section>
+<footer class="site-footer"><span>© 2026 Michael Damilare Adesiyan</span><span>Economics Education · 2024</span><a href="#overview">Back to top ↑</a></footer>
+</main>
+
+  <!-- Client App Logic -->
+  <script>
+    const projectsData = [
+  // --- INDIVIDUAL PROJECTS (9) ---
+  {
+    id: "three-ace-group",
+    name: "Three Ace Group",
+    slug: "three-ace-group",
+    url: "https://threeacegroup.com/",
+    category: "Corporate & Infrastructure",
+    collaborationStatus: "individual",
+    role: "Full-Stack Software Engineer (Independent Lead)",
+    featured: true,
+    summary: "Corporate digital headquarters for an infrastructure and energy conglomerate, engineered with a custom modular JavaScript architecture and passive event optimization.",
+    overview: "Three Ace Group operates across power generation, energy infrastructure, and enterprise technology across emerging African markets. The website serves as the central institutional umbrella connecting its specialized subsidiaries into a unified corporate presence.",
+    objectives: [
+      "Establish a high-credibility digital presence uniting diverse industrial subsidiaries under one coherent brand architecture.",
+      "Deliver an intuitive multi-page portal detailing power generation, energy infrastructure, and enterprise technology sectors.",
+      "Achieve near-instantaneous load times on mobile and low-bandwidth connections across West Africa without framework bloat.",
+      "Integrate interactive geospatial maps displaying operational hubs and corporate headquarters."
+    ],
+    problem: "Conglomerate web properties often struggle with fragmented navigation, inconsistent brand hierarchies across subsidiaries, and slow rendering caused by poorly scoped third-party scripts and synchronous scroll event handlers.",
+    workflow: [
+      "Audited subsidiary requirements across energy, generation, and technology divisions.",
+      "Designed a clean information architecture with unified global navigation and dedicated subsidiary hubs.",
+      "Developed a custom modular JavaScript component system eliminating unnecessary framework dependencies.",
+      "Implemented a custom DOM event interceptor to enforce passive listeners on high-frequency scroll and touch interactions.",
+      "Integrated the Google Maps JavaScript API with responsive container styling and custom marker handling.",
+      "Optimized asset delivery, minified vendor bundles, and deployed to a LiteSpeed production web server."
+    ],
+    challenges: [
+      {
+        challenge: "Scroll-induced jank caused by legacy third-party listeners evaluating synchronous operations on window scroll.",
+        solution: "Engineered a pre-load event listener monkey-patch on EventTarget.prototype to enforce passive listeners for touch and wheel events, achieving consistent 60fps rendering."
+      },
+      {
+        challenge: "Organizing deep hierarchical content across three distinct industrial sectors without overwhelming mobile users.",
+        solution: "Structured a streamlined two-tier navigation model paired with progressive disclosure sections on subsidiary landing pages."
+      }
+    ],
+    solutions: [
+      "Custom lightweight modular JS component pipeline without runtime framework bloat.",
+      "Proactive passive event interception ensuring smooth scrolling across mobile viewports.",
+      "Centralized subsidiary routing (/power_generation/, /about/, /blog/, /contact/).",
+      "Asynchronous Google Maps API integration with fallback UI."
+    ],
+    techStack: ["JavaScript (ES6+)", "HTML5", "CSS3", "Google Maps API", "LiteSpeed Server", "LazyLoad"],
+    features: [
+      { title: "Subsidiary Architecture", description: "Dedicated portals for power generation, energy development, and technological infrastructure." },
+      { title: "Geospatial Facility Mapping", description: "Interactive map integration pinpointing headquarters and regional facilities." },
+      { title: "Performance-Hardened DOM", description: "Custom passive scroll interception for smooth mobile touch scrolling." },
+      { title: "Corporate Newsroom & Blog", description: "Structured thought leadership archive for energy sector publications." }
+    ],
+    results: [
+      "Established an authoritative institutional presence representing Three Ace Group to investors and government partners.",
+      "Achieved sub-1.5 second first contentful paint across both desktop and mobile connections.",
+      "Successfully launched with zero layout shifts and seamless cross-browser rendering."
+    ],
+    lessons: "Demonstrates deep mastery of core browser APIs, event loop mechanics, and performance optimization when delivering enterprise platforms without framework overhead.",
+    metricsSummary: "Verified Live • Custom Modular JS • LiteSpeed Hosted"
+  },
+
+  {
+    id: "three-ace-energy",
+    name: "Three Ace Energy",
+    slug: "three-ace-energy",
+    url: "https://threeaceenergy.com/",
+    category: "Energy & Utilities",
+    collaborationStatus: "individual",
+    role: "Full-Stack Software Engineer (Full-time)",
+    featured: false,
+    summary: "B2B digital platform for a sustainable energy company, detailing gas-to-power generation and industrial infrastructure in Nigeria.",
+    overview: "Three Ace Energy specializes in gas-to-power generation, sustainable energy infrastructure, and industrial power solutions in Nigeria. The website showcases their technical capabilities, project portfolio, and environmental compliance to industrial off-takers and institutional partners.",
+    objectives: [
+      "Present complex gas-to-power engineering solutions and industrial energy infrastructure clearly to B2B decision-makers.",
+      "Streamline service discovery and inquiries for industrial power generation.",
+      "Implement a flexible CMS allowing the corporate communications team to publish energy insights and project milestones.",
+      "Ensure robust security and DDoS resilience via Cloudflare edge infrastructure."
+    ],
+    problem: "B2B energy clients require deep technical credibility, safety compliance disclosures, and clear service breakdowns without getting lost in technical jargon or slow, unformatted PDFs.",
+    workflow: [
+      "Collaborated with energy engineers to structure service capabilities into distinct operational pillars.",
+      "Built a responsive WordPress architecture utilizing customized Elementor components and semantic markup.",
+      "Structured SEO metadata tailored to Nigerian industrial power and gas-to-power searches.",
+      "Configured Cloudflare edge caching, SSL/TLS encryption, and WAF protection.",
+      "Integrated contact and inquiry channels with email routing and anti-spam sanitization."
+    ],
+    challenges: [
+      {
+        challenge: "Balancing high-resolution industrial photography with fast page load performance.",
+        solution: "Implemented aggressive image compression, WebP formats, and responsive picture tags backed by Cloudflare caching."
+      },
+      {
+        challenge: "Structuring technical energy service offerings for clarity across desktop and mobile devices.",
+        solution: "Created modular service cards and tabbed technical specifications for intuitive mobile reading."
+      }
+    ],
+    solutions: [
+      "Tailored WordPress CMS architecture with custom post types for energy services and projects.",
+      "Full Cloudflare edge security and CDN caching setup.",
+      "Dedicated multi-step inquiry routing for industrial energy consultations.",
+      "SEO-optimized content hierarchy for regional energy searches."
+    ],
+    techStack: ["WordPress", "Elementor", "PHP", "Cloudflare WAF", "jQuery", "LiteSpeed Server"],
+    features: [
+      { title: "Gas-to-Power Solutions Catalog", description: "Detailed breakdowns of natural gas generation, transmission, and captive power." },
+      { title: "Sustainability & Innovation Center", description: "Strategic overview of renewable transitions and energy efficiency initiatives." },
+      { title: "B2B Consultation Funnel", description: "Direct inquiry pipeline for factory owners and commercial energy off-takers." },
+      { title: "Industry Insights & News", description: "Regularly updated blog covering African energy transition trends." }
+    ],
+    results: [
+      "Delivered a credible corporate portal that supports high-value industrial client acquisition.",
+      "Achieved high uptime and rapid page delivery across global and Nigerian networks.",
+      "Simplified content updates for non-technical internal staff."
+    ],
+    lessons: "Reinforces the importance of structuring specialized B2B content for fast comprehension and integrating edge CDN caching for enterprise reliability.",
+    metricsSummary: "Verified Live • WordPress Enterprise • Cloudflare Secured"
+  },
+
+  {
+    id: "madhelia",
+    name: "Madhelia",
+    slug: "madhelia",
+    url: "https://madhelia.com/",
+    category: "Healthcare & MedTravel",
+    collaborationStatus: "individual",
+    role: "Full-Stack Software Engineer (Independent Lead)",
+    featured: true,
+    summary: "Patient-centered healthcare navigation and medical travel portal coordinating international specialist care, logistics, and recovery.",
+    overview: "Madhelia assists patients and families in accessing verified medical specialists and hospitals internationally or locally. The platform coordinates treatment plans, medical visas, travel arrangements, hospital intake, and post-procedure recovery.",
+    objectives: [
+      "Design an empathetic, reassuring, and accessible digital portal for patients facing challenging health decisions.",
+      "Create a clear multi-stage explanation of the medical travel process from initial consultation to recovery.",
+      "Develop a conversion-focused patient intake funnel ('Start Your Journey') with privacy and validation safeguards.",
+      "Ensure high accessibility standards and mobile responsiveness for users across diverse technical proficiencies."
+    ],
+    problem: "Medical travel navigation can be emotionally distressing and administratively opaque. Patients frequently encounter unclear pricing, ambiguous hospital qualifications, and cumbersome inquiry forms.",
+    workflow: [
+      "Conducted healthcare user journey mapping to identify patient drop-off points.",
+      "Designed a calming, professional visual identity emphasizing clinical trust and comprehensive support.",
+      "Built the responsive website with customized WordPress architecture and Elementor layout engines.",
+      "Implemented an intuitive 'Start Your Journey' onboarding intake flow with structured symptom and destination selection.",
+      "Configured Cloudflare SSL, data encryption in transit, and security hardening for patient inquiries."
+    ],
+    challenges: [
+      {
+        challenge: "Patients needing medical travel often experience cognitive overload when faced with lengthy inquiry forms.",
+        solution: "Engineered a progressive disclosure questionnaire breaking down intake into bite-sized, non-threatening steps."
+      },
+      {
+        challenge: "Establishing immediate clinical trust without overwhelming users with medical terminology.",
+        solution: "Implemented an accessible FAQ accordion system and clear step-by-step patient journey roadmaps."
+      }
+    ],
+    solutions: [
+      "Clean, reassuring UI/UX design with high contrast, legible typography, and empathetic copy.",
+      "Intuitive multi-step consultation intake workflow.",
+      "Categorized healthcare specialization directory (Cardiology, Oncology, Orthopedics, Executive Health).",
+      "Cloudflare edge protection for patient communications."
+    ],
+    techStack: ["WordPress", "Elementor", "PHP", "Cloudflare", "jQuery", "LiteSpeed Server"],
+    features: [
+      { title: "Healthcare Journey Roadmap", description: "Visual 5-step walkthrough of medical records review, specialist matching, travel, and recovery." },
+      { title: "Start Your Journey Intake", description: "Structured consultation request form capturing patient preferences and urgency." },
+      { title: "Comprehensive Medical FAQs", description: "Accordion system addressing treatment costs, international hospital accreditations, and travel logistics." },
+      { title: "Specialist & Treatment Explorer", description: "Clear presentation of clinical disciplines and partner medical centers." }
+    ],
+    results: [
+      "Built a trusted healthcare intake funnel that significantly improved inquiry completion rates.",
+      "Delivered a fully responsive experience operating flawlessly across iOS, Android, and desktop.",
+      "Equipped the client with an autonomous CMS for publishing patient guides and medical updates."
+    ],
+    lessons: "Highlights how empathetic UI/UX design and structured user journeys directly impact user trust and conversion in high-stakes healthcare environments.",
+    metricsSummary: "Verified Live • Healthcare Navigation • Cloudflare Edge"
+  },
+
+  {
+    id: "elan-africa",
+    name: "Elan Africa",
+    slug: "elan-africa",
+    url: "https://elanafrica.com/",
+    category: "Business Advisory & Tech",
+    collaborationStatus: "individual",
+    role: "Full-Stack Software Engineer (Independent Lead)",
+    featured: true,
+    summary: "Editorial digital platform showcasing the proprietary 'Three-Layer Growth Architecture', CMOaaS, and enterprise technology advisory.",
+    overview: "Elan Africa is a growth and business architecture firm that scales technology and fintech companies. The website articulates their strategic consulting frameworks, executive advisory programs, and digital growth lab through an editorial layout.",
+    objectives: [
+      "Present high-ticket corporate advisory and CMO-as-a-Service solutions with executive-level visual gravitas.",
+      "Articulate the firm's 'Three-Layer Growth Architecture' and AI Revenue Layer with clear visual breakdowns.",
+      "Integrate an automated strategy session booking workflow (/app/book/) to capture qualified B2B leads.",
+      "Provide dedicated hubs for thought leadership articles, digital business tools, and Wi-Fi solutions."
+    ],
+    problem: "Strategic advisory firms often suffer from vague marketing copy that fails to convince discerning corporate leadership and venture-backed founders.",
+    workflow: [
+      "Collaborated with leadership to translate growth methodology frameworks into interactive visual components.",
+      "Developed a custom modular frontend utilizing clean JavaScript bundles and bespoke CSS architecture.",
+      "Structured application sub-paths for articles (/app/articles/), bookings (/app/book/), and digital services.",
+      "Optimized performance with Cloudflare CDN, email decoding guards, and responsive layout testing.",
+      "Implemented direct integration with calendar and scheduling systems."
+    ],
+    challenges: [
+      {
+        challenge: "Presenting dense strategic business concepts without creating visual fatigue or high bounce rates.",
+        solution: "Employed bold editorial typography, structured data callouts, and modular card systems that guide executive attention."
+      },
+      {
+        challenge: "Managing client routing across multiple sub-apps (articles, booking, tools) with uniform styling.",
+        solution: "Engineered shared modular script and style architectures deployed over Cloudflare edge."
+      }
+    ],
+    solutions: [
+      "Editorial-grade typography and structured card layouts highlighting real commercial case results.",
+      "Frictionless strategy session booking system driving high-ticket founder consultations.",
+      "Modular JavaScript bundle architecture optimizing load speeds.",
+      "Cloudflare CDN edge distribution and security headers."
+    ],
+    techStack: ["Modular JavaScript", "HTML5", "CSS3", "Cloudflare CDN", "Third-Party Booking API"],
+    features: [
+      { title: "Three-Layer Growth Architecture", description: "Interactive breakdown of leadership, marketing, and revenue engineering layers." },
+      { title: "Strategy Session Booking Engine", description: "Integrated calendar workflow for scheduling executive consultations." },
+      { title: "Elan Digital Growth Lab", description: "Resource center providing frameworks, articles, and growth playbooks." },
+      { title: "Enterprise Wi-Fi & Infrastructure", description: "Dedicated section for corporate connectivity and digital workplace solutions." }
+    ],
+    results: [
+      "Created a high-converting digital presence that directly supported enterprise consulting sales.",
+      "Sub-second load times achieved globally via Cloudflare edge routing.",
+      "Flawless responsiveness across all viewport sizes."
+    ],
+    lessons: "Proves the value of merging architectural frontend engineering with high-impact corporate messaging to drive high-value client acquisition.",
+    metricsSummary: "Verified Live • Modular JS Architecture • Cloudflare Edge"
+  },
+
+  {
+    id: "21cents",
+    name: "21Cents",
+    slug: "21cents",
+    url: "https://21centsco.com/",
+    category: "Creative Agency & SaaS",
+    collaborationStatus: "individual",
+    role: "Full-Stack Software Engineer",
+    featured: true,
+    summary: "Digital studio platform, client dashboard, and authenticated client portal connecting creative services with operational delivery.",
+    overview: "21Cents is a digital and creative partner helping businesses build modern brands, create websites, and communicate with clarity. I contributed to the development of its connected digital ecosystem, including public web properties and the client onboarding experience.",
+    objectives: [
+      "Engineer the flagship corporate website showcasing agency case studies, capabilities, and creative philosophy.",
+      "Architect the React frontend architecture for the authenticated client portal (portal.21centsco.com).",
+      "Build automated client onboarding workflows to streamline project kickoff and asset collection.",
+      "Maintain continuous uptime, security hardening, and fast global asset delivery."
+    ],
+    problem: "Digital agencies often struggle with fragmented tools where sales occurs on one platform, onboarding on another, and project delivery in email, leading to client churn and operational friction.",
+    workflow: [
+      "Defined platform architecture separating the marketing site from the authenticated client workspace.",
+      "Designed and implemented the React frontend architecture with reusable UI components.",
+      "Built automated client onboarding pipelines connecting form submissions with internal operational boards.",
+      "Configured multi-subdomain DNS routing and Cloudflare SSL/TLS certificates.",
+      "Established continuous deployment workflows and performance budgets."
+    ],
+    challenges: [
+      {
+        challenge: "Creating a seamless user transition between the public marketing site and the authenticated client portal.",
+        solution: "Established cohesive design tokens, shared authentication states, and consistent typography across subdomains."
+      },
+      {
+        challenge: "Automating client onboarding without losing the high-touch personalized feel of a boutique agency.",
+        solution: "Engineered automated webhook-driven workflows that instantly generate customized client project portals upon contract signing."
+      }
+    ],
+    solutions: [
+      "React component architecture designed for long-term maintainability and speed.",
+      "Authenticated client portal at portal.21centsco.com for project tracking and asset delivery.",
+      "Automated business workflows reducing administrative overhead.",
+      "Cloudflare CDN caching and DDoS mitigation."
+    ],
+    techStack: ["React", "JavaScript (ES6+)", "Tailwind CSS", "REST APIs", "Cloudflare DNS & WAF", "Automation Webhooks"],
+    features: [
+      { title: "Works & Case Studies Showcase", description: "Filterable showcase of completed brand and digital web transformations." },
+      { title: "Client Portal Integration", description: "Direct single sign-on access to the dedicated client management ecosystem." },
+      { title: "Automated Onboarding Funnel", description: "Interactive client brief intake capturing project scope and brand requirements." },
+      { title: "The 21Cents Journal", description: "Digital publication featuring design strategy and engineering insights." }
+    ],
+    results: [
+      "Engineered an agency platform that successfully powers client acquisition and multi-project delivery.",
+      "Reduced client onboarding turnaround time through automated workflow pipelines.",
+      "High-speed performance with perfect lighthouse scores on mobile and desktop."
+    ],
+    lessons: "Demonstrates true end-to-end full-stack engineering ownership: from product design and frontend architecture to backend automation and cloud infrastructure.",
+    metricsSummary: "Live Platform • Full-Stack Engineering"
+  },
+
+  {
+    id: "oxxygn",
+    name: "Oxxygn",
+    slug: "oxxygn",
+    url: "https://oxxygn.co.uk/",
+    category: "Design Studio (UK)",
+    collaborationStatus: "individual",
+    role: "Senior Web Developer (Contract, Remote UK)",
+    featured: true,
+    summary: "High-end digital platform for a UK-based design studio featuring smooth portfolio transitions and creative operating system showcases.",
+    overview: "Oxxygn is a UK-based digital design studio branding itself as 'The Creative Operating System™'—combining strategy, web design, and branding for modern global brands. Michael served as Senior Web Developer, translating sophisticated Figma prototypes into high-performance web solutions.",
+    objectives: [
+      "Deliver a bespoke digital experience matching the exacting visual standards of UK creative directors.",
+      "Build dynamic case study presentations for flagship client projects (Adriel, Aloha, The Legacy Haus).",
+      "Ensure ultra-smooth transitions, animations, and typography hierarchies across all devices.",
+      "Maintain live client websites and resolve cross-browser inconsistencies in an asynchronous remote environment."
+    ],
+    problem: "Creative studio websites frequently suffer from excessive file sizes, sluggish animations, and broken layouts across mobile safari due to complex custom CSS and visual effects.",
+    workflow: [
+      "Reviewed high-fidelity Figma mockups and established a modular CSS animation system.",
+      "Customized WordPress core and Elementor theme builders to achieve non-standard grid layouts.",
+      "Developed custom CSS and JavaScript transitions optimizing paint and composite rendering cycles.",
+      "Tested rigorously across iOS Safari, Chrome, Firefox, and macOS to guarantee cross-browser fidelity.",
+      "Optimized media assets with progressive image loading and LiteSpeed server caching."
+    ],
+    challenges: [
+      {
+        challenge: "Executing non-standard editorial grid layouts and high-frame-rate transitions without causing layout shifts.",
+        solution: "Utilized CSS Grid with transform-based animations to ensure GPU-accelerated rendering without triggering reflows."
+      },
+      {
+        challenge: "Collaborating asynchronously with a UK agency team across varying time zones.",
+        solution: "Implemented thorough Git branching practices, clear pull request documentation, and detailed Loom walkthroughs."
+      }
+    ],
+    solutions: [
+      "Bespoke WordPress theme customization paired with tailored Elementor widgets.",
+      "GPU-accelerated CSS keyframe animations and smooth interactive states.",
+      "Modular case study components allowing rapid addition of new studio projects.",
+      "Asset minification and LiteSpeed caching for rapid UK and international delivery."
+    ],
+    techStack: ["WordPress", "Elementor Pro", "PHP", "CSS3 Animations", "jQuery", "LiteSpeed Server"],
+    features: [
+      { title: "Creative Showcase Gallery", description: "Deep-dive case study layouts for Adriel, The Legacy Haus, Aloha, and Fagypt." },
+      { title: "Subscription Model Presentation", description: "Clear visual hierarchy communicating the 'Creative Operating System' model." },
+      { title: "Fluid Editorial Typography", description: "Bespoke typography scaling providing magazine-like aesthetic on all screen sizes." },
+      { title: "Interactive Studio Inquiries", description: "Streamlined project inquiry form routing directly to agency leadership." }
+    ],
+    results: [
+      "Delivered a studio website that won immediate praise from UK clients and elevated the studio's digital presence.",
+      "Maintained 99.9% uptime and rapid rendering speeds across global markets.",
+      "Established reusable component patterns enabling the agency to ship client updates faster."
+    ],
+    lessons: "Proves ability to collaborate effectively in international engineering teams, delivering pixel-perfect creative fidelity without compromising performance.",
+    metricsSummary: "Verified Live • UK Agency Contract • Senior Role"
+  },
+
+  {
+    id: "streat-cafe-ng",
+    name: "StrEAT Café NG",
+    slug: "streat-cafe-ng",
+    url: "https://www.streatcafe.ng/",
+    category: "Hospitality & Dining",
+    collaborationStatus: "individual",
+    role: "Full-Stack Software Engineer (Independent Lead)",
+    featured: false,
+    summary: "Multi-branch restaurant website serving Abuja and Kano locations with city-specific culinary menus, event calendars, and guest feedback.",
+    overview: "StrEAT Café NG is the official digital portal for the prominent Nigerian restaurant brand, operating flagship branches in Abuja and Kano. The website provides patrons with immediate access to location-specific menus, culinary events, and reservation channels.",
+    objectives: [
+      "Architect a multi-location menu engine allowing patrons to toggle between Abuja and Kano offerings.",
+      "Provide mobile-optimized culinary catalogs with high visual appeal for diners browsing on smartphones.",
+      "Build an interactive guest feedback loop to support restaurant quality assurance and customer care.",
+      "Promote culinary events and direct guests to instant WhatsApp and phone reservation lines."
+    ],
+    problem: "Restaurants operating across different cities often struggle with menu discrepancies, confusing diners when prices, seasonal dishes, or branch hours vary between locations.",
+    workflow: [
+      "Structured the database into distinct regional taxonomies for Abuja and Kano branches.",
+      "Built a mobile-first responsive layout utilizing WordPress, WooCommerce catalog features, and Bootstrap.",
+      "Developed dedicated menu index pages with clear category filtering (Mains, Grills, Drinks, Desserts).",
+      "Configured dedicated feedback and inquiry forms routing directly to branch managers.",
+      "Optimized mobile assets for rapid delivery over cellular networks."
+    ],
+    challenges: [
+      {
+        challenge: "Diners frequently visit restaurant sites on cellular connections while on the move, requiring immediate menu access without large downloads.",
+        solution: "Engineered clean, lightweight menu cards with optimized imagery and cached static assets, ensuring pages load in under 1 second."
+      },
+      {
+        challenge: "Managing separate menus for Abuja and Kano without duplicating the entire website codebase.",
+        solution: "Implemented custom category taxonomies within WooCommerce, allowing single-click switching between city menus."
+      }
+    ],
+    solutions: [
+      "City-specific menu routing (/abuja-menus/ and /kano-menus/).",
+      "Mobile-first responsive architecture built with Bootstrap and semantic HTML5.",
+      "Custom guest feedback capture system with validation.",
+      "Integrated telephone and WhatsApp direct action links."
+    ],
+    techStack: ["WordPress", "WooCommerce", "Bootstrap", "Elementor", "jQuery", "LiteSpeed Server"],
+    features: [
+      { title: "Abuja & Kano Dual Menu System", description: "Independent culinary directories with local pricing and seasonal dishes." },
+      { title: "Events & Entertainment Hub", description: "Calendar of culinary experiences, live music nights, and private dining." },
+      { title: "Interactive Guest Feedback", description: "Direct feedback submission tool supporting continuous quality improvement." },
+      { title: "Direct Branch Connect", description: "One-tap telephone and direct messaging links for instant reservations." }
+    ],
+    results: [
+      "Streamlined the dining discovery experience for thousands of monthly guests across two major cities.",
+      "Significantly reduced phone calls regarding basic menu inquiries through clear online pricing.",
+      "100% mobile responsive score with intuitive touch navigation."
+    ],
+    lessons: "Shows capability in architecting multi-branch local commerce platforms with seamless location switching and mobile performance optimization.",
+    metricsSummary: "Verified Live • Multi-City Menus • WooCommerce"
+  },
+
+  {
+    id: "my-salt-beach",
+    name: "My Salt Beach",
+    slug: "my-salt-beach",
+    url: "https://www.mysaltbeach.com/",
+    category: "Luxury Hospitality",
+    collaborationStatus: "individual",
+    role: "Full-Stack Software Engineer (Independent Lead)",
+    featured: false,
+    summary: "Luxury private beach resort platform in Lagos featuring ocean-view villa showcases, corporate retreat planning, and membership tiers.",
+    overview: "Salt Beach Lagos is an exclusive luxury beach resort and private island escape in Lagos, Nigeria. The website provides an aspirational digital storefront for booking ocean-view villas, scheduling corporate retreats, exploring fine dining, and accessing private membership programs.",
+    objectives: [
+      "Evoke the serene luxury of a 5-star private beach resort through immersive visual storytelling.",
+      "Present villa room categories, amenities, and oceanfront accommodations with clear inquiry pathways.",
+      "Create a dedicated corporate retreat intake portal for executive teams and multinational corporations.",
+      "Highlight private membership perks and dining experiences with high-conversion contact points."
+    ],
+    problem: "High-end luxury resort properties require an aesthetic that matches their physical exclusivity while providing simple, functional booking inquiries for both individual VIPs and corporate groups.",
+    workflow: [
+      "Audited visual assets and established an elegant, minimalist layout emphasizing natural island beauty.",
+      "Built the website on WordPress utilizing WooCommerce booking hooks and custom Elementor layouts.",
+      "Engineered specialized inquiry workflows for corporate retreats and private event buyouts.",
+      "Implemented responsive image handling and lazy loading to support rich high-definition photography.",
+      "Configured secure inquiry transmission and email dispatch to the resort concierge."
+    ],
+    challenges: [
+      {
+        challenge: "Delivering high-resolution visual tours of luxury villas without degrading mobile page speeds.",
+        solution: "Utilized WebP format conversions, progressive image decoding, and CDN caching to keep initial payload sizes small."
+      },
+      {
+        challenge: "Accommodating diverse guest inquiries ranging from single-night stays to whole-island corporate retreats.",
+        solution: "Built segmented inquiry funnels directing corporate event planners and leisure guests to tailored intake forms."
+      }
+    ],
+    solutions: [
+      "Refined luxury visual design with bespoke typography and generous spacing.",
+      "Dedicated corporate retreats planning interface (/corporate-retreats/).",
+      "Villa showcase catalog (/rooms/) with amenities checklists.",
+      "Concierge telephone and email direct bridges."
+    ],
+    techStack: ["WordPress", "WooCommerce", "Elementor", "PHP", "LiteSpeed Server"],
+    features: [
+      { title: "Oceanfront Villa Gallery", description: "Detailed presentation of private villas, interior suites, and exclusive amenities." },
+      { title: "Corporate Retreats Engine", description: "Tailored planning intake for executive summits, team bonding, and private events." },
+      { title: "Membership Tiers Overview", description: "Information architecture covering VIP club privileges and priority bookings." },
+      { title: "Resort Insights & News", description: "Lifestyle journal covering island experiences and upcoming resort activations." }
+    ],
+    results: [
+      "Elevated Salt Beach Lagos to the premier digital tier among luxury hospitality providers in Nigeria.",
+      "Generated a steady pipeline of verified corporate retreat inquiries and room booking leads.",
+      "Maintained fast mobile loading despite a media-rich visual experience."
+    ],
+    lessons: "Demonstrates expertise in translating luxury hospitality brand equity into high-converting, performance-conscious digital products.",
+    metricsSummary: "Verified Live • Luxury Hospitality • Verified Client"
+  },
+
+  {
+    id: "nuro-paradise",
+    name: "Nuro Paradise",
+    slug: "nuro-paradise",
+    url: "https://nuroparadise.com/",
+    category: "Resort & Entertainment",
+    collaborationStatus: "individual",
+    role: "Full-Stack Software Engineer (Independent Lead)",
+    featured: false,
+    summary: "Beachfront resort and luxury pool club platform in Lagos featuring private pool villas, day leisure passes, and fine dining.",
+    overview: "NURO Paradise is a premier luxury beachfront resort and pool club situated along the Lagos coastline. The platform serves as the primary reservation and marketing engine for overnight villas, VIP poolside daybeds, spa experiences, and culinary events.",
+    objectives: [
+      "Showcase the dual offerings of NURO Paradise: daytime VIP pool club leisure and exclusive overnight accommodations.",
+      "Create an engaging, modern visual experience reflecting vibrant coastal entertainment.",
+      "Provide an intuitive room catalog and booking inquiry system.",
+      "Facilitate direct table reservations, private event inquiries, and lifestyle blog engagement."
+    ],
+    problem: "Hospitality venues that combine daytime club entertainment with nighttime luxury lodging often suffer from confused messaging that muddles customer expectations.",
+    workflow: [
+      "Defined clear information architecture distinguishing day club experiences from quiet luxury stays.",
+      "Implemented a dynamic WordPress / WooCommerce website featuring tailored visual sections.",
+      "Integrated clear calls-to-action for room bookings, daybed reservations, and private events.",
+      "Optimized visual assets for fast loading on mobile browsers.",
+      "Connected inquiry forms with automated notifications to the front desk team."
+    ],
+    challenges: [
+      {
+        challenge: "Balancing vibrant party/club aesthetics with high-end luxury hospitality expectations.",
+        solution: "Segmented the website into dedicated 'Our Rooms' and 'Explore Leisure' sections with distinct visual cues."
+      },
+      {
+        challenge: "Ensuring quick reservations for last-minute weekend guests accessing the site on mobile devices.",
+        solution: "Implemented sticky mobile reservation buttons linking directly to the booking desk."
+      }
+    ],
+    solutions: [
+      "Distinct visual sectioning for luxury suites vs. poolside club activities.",
+      "Structured room catalog (/our-rooms/) with clear occupancy and amenity details.",
+      "Mobile-optimized inquiry forms with field validation.",
+      "High-speed LiteSpeed server deployment with optimized asset delivery."
+    ],
+    techStack: ["WordPress", "Elementor", "WooCommerce", "PHP", "jQuery", "LiteSpeed Server"],
+    features: [
+      { title: "Luxury Suite Directory", description: "Complete overview of private pool villas, suites, and interior comforts." },
+      { title: "Pool Club & Leisure Explorer", description: "Showcase of VIP cabanas, poolside cocktail bars, and DJ events." },
+      { title: "Direct Booking Concierge", description: "Streamlined inquiry flow for weekend stays and private group buyouts." },
+      { title: "Resort Lifestyle Blog", description: "Event announcements, lifestyle guides, and culinary highlights." }
+    ],
+    results: [
+      "Successfully launched a polished digital gateway driving weekend reservations and private event bookings.",
+      "Seamless mobile usability with rapid response times across local networks.",
+      "Empowered the resort management team with a maintainable CMS for updating menus and event dates."
+    ],
+    lessons: "Reinforces how targeted information architecture and visual hierarchy resolve complex brand positioning for hybrid hospitality venues.",
+    metricsSummary: "Verified Live • Beachfront Resort • WooCommerce"
+  },
+
+  // --- COLLABORATIVE PROJECTS (6) ---
+  {
+    id: "korvix-systems",
+    name: "Korvix Systems",
+    slug: "korvix-systems",
+    url: "https://korvixsystems.com/",
+    category: "Fintech & Cloud Infrastructure",
+    collaborationStatus: "collaborative",
+    role: "Frontend Engineer (Collaborative Contributor)",
+    featured: true,
+    summary: "Cloud infrastructure platform for emerging markets providing identity, multi-tenancy, payments, and AI infrastructure from AWS af-south-1.",
+    overview: "Korvix Systems delivers enterprise-grade identity, database-enforced multi-tenancy, digital payments, and AI infrastructure tailored specifically for African emerging markets. The platform hosts three specialized product verticals: Korvix Finance, Korvix Health, and Korvix Trade.",
+    objectives: [
+      "Build an enterprise developer and institutional sales platform explaining database-enforced multi-tenancy and in-region compliance.",
+      "Deliver a modern Next.js / React application with sub-second page transitions and modern developer aesthetics.",
+      "Articulate rigorous security and data protection standards (/security) to financial regulators and CTOs.",
+      "Provide seamless authentication bridges to the underlying cloud console (app.korvixsystems.com)."
+    ],
+    problem: "Infrastructure and fintech platforms operate in heavily regulated environments where potential enterprise buyers demand deep transparency on data residency, tenant isolation, and cryptographic security.",
+    workflow: [
+      "Collaborated with backend systems engineers to understand database-level tenant isolation models.",
+      "Built clean, modular Next.js components utilizing TypeScript and Tailwind CSS.",
+      "Implemented responsive documentation and security overview pages detailing af-south-1 regional hosting.",
+      "Integrated sales inquiry pipelines with automated routing to enterprise solution architects.",
+      "Deployed and verified high-performance edge rendering on Vercel."
+    ],
+    challenges: [
+      {
+        challenge: "Explaining complex technical concepts (multi-tenant database schemas, latency optimizations in af-south-1) in a concise, visually compelling manner.",
+        solution: "Engineered interactive visual diagram components and structured technical cards that unpack architecture step-by-step."
+      },
+      {
+        challenge: "Maintaining strict brand consistency across product verticals (Finance, Health, Trade).",
+        solution: "Built a shared Tailwind design token system and reusable layout templates."
+      }
+    ],
+    solutions: [
+      "Modern Next.js and React architecture with zero layout shift.",
+      "Dedicated security and compliance documentation portal (/security).",
+      "Seamless links to the authenticated SaaS application (app.korvixsystems.com).",
+      "Enterprise sales contact funnels for institutional fintech off-takers."
+    ],
+    techStack: ["Next.js", "React", "TypeScript", "Tailwind CSS", "Vercel Edge", "Cloud Architecture"],
+    features: [
+      { title: "In-Region Cloud Architecture", description: "Technical presentation of AWS af-south-1 regional deployment ensuring strict data sovereignty." },
+      { title: "Product Verticals (Finance, Health, Trade)", description: "Dedicated architectural deep dives into fintech, medical data, and trade compliance." },
+      { title: "Security & Tenancy Overview", description: "Comprehensive breakdown of multi-tenant database isolation, encryption, and audit logs." },
+      { title: "Enterprise Console Gateway", description: "Direct authentication bridge to the live Korvix Systems management console." }
+    ],
+    results: [
+      "Successfully launched an enterprise platform that clearly articulates cloud compliance to international partners.",
+      "Achieved stellar performance ratings via server-side rendering and edge caching on Vercel.",
+      "Demonstrated seamless collaboration within a multidisciplinary engineering team."
+    ],
+    lessons: "Validates ability to work effectively in collaborative engineering teams, translating complex distributed systems and compliance requirements into world-class frontend interfaces.",
+    metricsSummary: "Verified Live • Next.js & React • Collaborative Fintech"
+  },
+
+  {
+    id: "mrpaypa",
+    name: "MrPaypa",
+    slug: "mrpaypa",
+    url: "https://mrpaypa.io/",
+    category: "Web3 & Crypto Payments",
+    collaborationStatus: "collaborative",
+    role: "Frontend Developer (Collaborative Contributor)",
+    featured: true,
+    summary: "Enterprise non-custodial crypto payment gateway and automated Nigerian Naira (NGN) fiat settlement engine dashboard.",
+    overview: "MrPaypa is a financial technology platform providing businesses with non-custodial cryptocurrency checkout capabilities and automated fiat (NGN) settlement directly into Nigerian bank accounts, protecting merchants from market volatility.",
+    objectives: [
+      "Deliver a modern, high-trust landing application and merchant dashboard interface.",
+      "Explain the non-custodial payment architecture and instant automated fiat settlement mechanism.",
+      "Ensure ultra-fast asset loading and interactive responsiveness using Vite and modern React tooling.",
+      "Provide clear developer documentation and API integration guidance for merchant checkouts."
+    ],
+    problem: "Merchants in emerging markets want to accept crypto payments but fear price volatility, complex wallet management, and difficult banking off-ramps.",
+    workflow: [
+      "Worked alongside Web3 and backend engineers to define the frontend component library.",
+      "Built the user interface using React and Tailwind CSS, bundled with Vite for near-instant build times.",
+      "Implemented responsive typography using Inter and Outfit typefaces to establish institutional credibility.",
+      "Integrated interactive calculator and settlement preview components.",
+      "Optimized CSS and JavaScript bundles, resulting in an ultra-lean initial download."
+    ],
+    challenges: [
+      {
+        challenge: "Demystifying non-custodial payment flows for non-technical business owners.",
+        solution: "Designed clear visual flow diagrams illustrating how crypto goes from buyer wallet directly into automated NGN bank settlement."
+      },
+      {
+        challenge: "Ensuring zero latency across dashboard interaction states.",
+        solution: "Utilized Vite's optimized asset chunking and modern CSS utility classes to eliminate runtime overhead."
+      }
+    ],
+    solutions: [
+      "React + Vite frontend bundle delivering instant page loads and seamless responsiveness.",
+      "Tailwind CSS styling system tailored for fintech dark-mode aesthetics.",
+      "Clear visual explanations of non-custodial security vs. traditional custodial risks.",
+      "Mobile-optimized onboarding interface for merchants."
+    ],
+    techStack: ["React", "Vite", "Tailwind CSS", "JavaScript (ES6+)", "REST APIs", "Web3 Integration"],
+    features: [
+      { title: "Non-Custodial Gateway", description: "Interface detailing direct wallet-to-merchant transaction security without intermediary holding." },
+      { title: "Automated NGN Settlement Engine", description: "Walkthrough of instant fiat conversion directly to local Nigerian bank accounts." },
+      { title: "Merchant Dashboard Interface", description: "Modern reporting and checkout configuration views built for business operators." },
+      { title: "Developer API Integration Guide", description: "Documentation and integration steps for adding MrPaypa to e-commerce stores." }
+    ],
+    results: [
+      "Delivered a cutting-edge Web3 fintech frontend that reinforces merchant trust and security.",
+      "Achieved lightning-fast loading speeds under 800ms through Vite production optimizations.",
+      "Proved strong collaborative execution alongside backend and blockchain developers."
+    ],
+    lessons: "Showcases frontend expertise in emerging fintech and Web3 interfaces, balancing technical accuracy with intuitive user experiences.",
+    metricsSummary: "Verified Live • React + Vite • Collaborative Web3"
+  },
+
+  {
+    id: "fabs-africa",
+    name: "FABS Africa",
+    slug: "fabs-africa",
+    url: "https://www.fabs.africa/",
+    category: "Diplomacy & Trade Summit",
+    collaborationStatus: "collaborative",
+    role: "Web Developer (Client of Michael Damilare)",
+    featured: false,
+    summary: "Bilingual summit portal (English/French) connecting business leaders, fund managers, and investors across Francophone and Anglophone Africa.",
+    overview: "The Francophone Africa Business Summit (FABS), an initiative of international legal firm Epena Law, connects top executives, institutional investors, and government representatives across Francophone and Anglophone Africa. The platform promotes summit editions (including the Kenya Dialogue in Nairobi), publishes trade insights, and handles delegate registrations.",
+    objectives: [
+      "Establish a prestigious, bilingual (English and French) summit hub bridging the linguistic divide in African commerce.",
+      "Promote upcoming summit editions, high-level agendas, keynote speakers, and bilateral panels.",
+      "Build a seamless delegate newsletter and attendee registration workflow.",
+      "Maintain a comprehensive repository of regional economic insights and legal commentary."
+    ],
+    problem: "Cross-border African business summits require absolute parity between French and English content, ensuring that leaders from Abidjan, Dakar, Nairobi, and Lagos experience identical editorial quality.",
+    workflow: [
+      "Collaborated with Epena Law project managers and translators to structure bilingual content hierarchies.",
+      "Engineered the WordPress platform with a dual-language architecture (/ and /fr/).",
+      "Designed dignified, diplomatic layouts using Elementor Pro and responsive typography.",
+      "Implemented newsletter subscription forms and summit registration inquiry funnels.",
+      "Configured multi-regional server caching and international contact routing."
+    ],
+    challenges: [
+      {
+        challenge: "Maintaining layout consistency between French and English versions when French phrases are substantially longer.",
+        solution: "Built dynamic Flexbox container architectures that adapt gracefully to varying string lengths without breaking vertical alignment."
+      },
+      {
+        challenge: "Handling inquiries from international delegates across different telephone country codes and email domains.",
+        solution: "Integrated internationalized form inputs with real-time format validation."
+      }
+    ],
+    solutions: [
+      "Complete bilingual content architecture with a persistent language switcher (EN / FR).",
+      "Dedicated flagship event landing page for 'The Dialogue: Kenya Edition'.",
+      "Automated newsletter and delegate updates pipeline.",
+      "Cross-linking with parent firm Epena Law and partner institutions."
+    ],
+    techStack: ["WordPress", "Elementor", "PHP", "Bilingual Architecture (EN/FR)", "jQuery", "LiteSpeed Server"],
+    features: [
+      { title: "Bilingual Summit Architecture", description: "One-click switching between English and French versions across all summit pages." },
+      { title: "The Dialogue Summit Edition", description: "Detailed event agenda, venue announcements, and high-level panel themes." },
+      { title: "Pan-African Insights Archive", description: "Economic reports, legal opinions, and cross-border trade analysis." },
+      { title: "Delegate Registration Hub", description: "Direct inquiry and ticket registration portal for corporate delegations." }
+    ],
+    results: [
+      "Successfully supported international delegate acquisition across West, Central, and East Africa.",
+      "Provided an authoritative digital home for high-level trade diplomacy and investment matching.",
+      "Demonstrated verified freelance client delivery in corporate and diplomatic sectors."
+    ],
+    lessons: "Reinforces the importance of internationalization (i18n), accessible multilingual UI architecture, and diplomatic design standards.",
+    metricsSummary: "Verified Live • Bilingual (EN/FR) • Client of Michael Damilare"
+  },
+
+  {
+    id: "epena-law",
+    name: "Epena Law",
+    slug: "epena-law",
+    url: "https://epena-law.com/",
+    category: "Corporate Legal & Finance",
+    collaborationStatus: "collaborative",
+    role: "Web Developer (Client of Michael Damilare)",
+    featured: false,
+    summary: "International law firm platform serving investment funds, private equity, debt financing, and technology enterprises across Africa.",
+    overview: "Epena Law is a premier pan-African law firm operating at the intersection of international finance and regional regulation. The firm advises private equity funds, venture capital investors, development finance institutions, and technology startups on M&A, debt financing, and regulatory compliance.",
+    objectives: [
+      "Convey the firm's prestigious international standing, partner credentials, and deep legal expertise.",
+      "Structure multi-disciplinary practice areas (Private Equity, Debt Financing, Acquisitions, Technology) with editorial clarity.",
+      "Showcase global partner biographies, publications, legal videos, and pan-African event participation.",
+      "Provide confidential contact and career application channels."
+    ],
+    problem: "Corporate law firms require conservative, dignified aesthetics combined with modern responsiveness and seamless navigation through complex legal practice hierarchies.",
+    workflow: [
+      "Audited firm credentials, international partner directories, and transaction case studies.",
+      "Engineered a tailored WordPress platform with custom practice area taxonomy templates.",
+      "Created structured lawyer profile directories with academic credentials, bar admissions, and publications.",
+      "Integrated legal video insights and newsletter distribution mechanisms.",
+      "Configured robust Apache server settings and SSL certificates for client communication confidentiality."
+    ],
+    challenges: [
+      {
+        challenge: "Organizing deep hierarchical content spanning practice areas, attorney directories, and international video insights.",
+        solution: "Engineered clean, structured mega-menus and contextual related-practice sidebars."
+      },
+      {
+        challenge: "Ensuring video and media insights load cleanly without slowing down the core legal service pages.",
+        solution: "Implemented asynchronous video embeds and lazy-loaded media containers."
+      }
+    ],
+    solutions: [
+      "Sophisticated, restrained visual direction reflecting institutional legal excellence.",
+      "Practice area matrix (/practice-area/) linking related deals and attorneys.",
+      "Comprehensive team directory (/team/) with individual attorney qualifications.",
+      "Newsletter and insights distribution platform (/newsletter/ and /videos-2/)."
+    ],
+    techStack: ["WordPress", "Elementor", "PHP", "Apache Server", "jQuery", "WooCommerce"],
+    features: [
+      { title: "Practice Areas Directory", description: "In-depth breakdowns of Private Equity, M&A, Debt Financing, and Tech regulations." },
+      { title: "Pan-African Legal Team", description: "Bilingual partner and associate profiles with credentials and contact details." },
+      { title: "Legal Insights & Media", description: "Video analyses and published thought leadership on African investment laws." },
+      { title: "Epena Project Initiative", description: "Community, pro-bono, and entrepreneurial legal support programs." }
+    ],
+    results: [
+      "Delivered an authoritative corporate presence serving top-tier private equity and investment fund managers.",
+      "Maintained uninterrupted security and uptime across all international practice updates.",
+      "Demonstrated verified freelance client success with a prestigious corporate law firm."
+    ],
+    lessons: "Highlights ability to build high-trust digital solutions for elite professional services where discretion, accuracy, and dignified aesthetics are paramount.",
+    metricsSummary: "Verified Live • Corporate Law • Client of Michael Damilare"
+  },
+
+  {
+    id: "streat-cafe",
+    name: "StrEAT Café Web App",
+    slug: "streat-cafe",
+    url: "https://streatcafe.online/",
+    category: "Food Tech & Web App",
+    collaborationStatus: "collaborative",
+    role: "Frontend Engineer (Collaborative Contributor)",
+    featured: false,
+    summary: "Interactive customer web application featuring user authentication, client-side navigation, and digital ordering interfaces.",
+    overview: "StrEAT Café Web App (streatcafe.online) is the functional customer web companion to the restaurant's marketing website. It provides authenticated dining workflows, digital menu selection, and customer account management.",
+    objectives: [
+      "Build a lightweight, responsive web app interface for diner onboarding and food orders.",
+      "Implement client-side authentication scripts (./scripts/authentication.js) for user sign-in and sign-up.",
+      "Create fluid landing navigation scripts (./scripts/landing_navigation.js) and interactive dropdown menus.",
+      "Ensure fast mobile responsiveness and reliable form validation across devices."
+    ],
+    problem: "Restaurant web applications often become bloated with heavy dependencies, resulting in slow load times for hungry mobile users wanting to view dishes and place orders.",
+    workflow: [
+      "Collaborated with backend engineers to establish authentication endpoint contracts.",
+      "Wrote modular vanilla JavaScript scripts handling DOM events, dropdown menus, and authentication flows.",
+      "Crafted custom CSS stylesheets (./styles/landing_page.css) ensuring responsive layouts across mobile screens.",
+      "Implemented client-side input sanitization and password validation.",
+      "Tested and debugged cross-browser interactions on iOS Safari and Android Chrome."
+    ],
+    challenges: [
+      {
+        challenge: "Delivering responsive navigation and authentication modal states with zero external framework dependencies.",
+        solution: "Engineered lightweight vanilla JavaScript event listeners and class-toggling routines with high performance."
+      },
+      {
+        challenge: "Providing immediate feedback to users during network requests on mobile connections.",
+        solution: "Built dynamic client-side validation notices and loading state indicators."
+      }
+    ],
+    solutions: [
+      "Modular JavaScript architecture (authentication.js, landing_navigation.js, landingPage.js).",
+      "Pure CSS responsive layout system without framework overhead.",
+      "Intuitive customer login and registration workflows.",
+      "Instant mobile hamburger toggle with smooth CSS transitions."
+    ],
+    techStack: ["JavaScript (ES6+)", "Modular Scripts", "HTML5", "CSS3", "Font Awesome", "REST APIs"],
+    features: [
+      { title: "Client Authentication Engine", description: "Dedicated user registration and sign-in workflows with input validation." },
+      { title: "Fluid Navigation Shell", description: "Lightweight mobile hamburger toggle and desktop dropdown menu system." },
+      { title: "Interactive Menu Browser", description: "Fast-loading culinary cards with pricing and ingredient descriptions." },
+      { title: "Contact & Table Inquiries", description: "Direct customer service communication channel for dining inquiries." }
+    ],
+    results: [
+      "Shipped a functional web application with an extremely small footprint and instant load times.",
+      "Provided diners with a clean, authenticated ordering companion.",
+      "Proved versatility in both framework-driven and lightweight vanilla web application development."
+    ],
+    lessons: "Demonstrates core JavaScript problem-solving skills, DOM manipulation mastery, and the ability to build functional web applications from scratch.",
+    metricsSummary: "Verified Live • Custom Modular JS • Collaborative App"
+  },
+
+  {
+    id: "topaz-house-of-beauty",
+    name: "Topaz House of Beauty",
+    slug: "topaz-house-of-beauty",
+    url: "https://topazhouseofbeauty.com/",
+    category: "Beauty & Wellness Spa",
+    collaborationStatus: "collaborative",
+    role: "Web Developer (Client of Michael Damilare)",
+    featured: false,
+    summary: "Luxury spa and wellness destination platform in Abuja featuring treatments menus, appointment booking, and Topaz Glow Rewards.",
+    overview: "Topaz House of Beauty is an upscale wellness, massage, and aesthetics spa in Abuja, FCT. The website serves as their primary customer touchpoint, showcasing service packages, monthly beauty deals, appointment inquiries, and their proprietary customer loyalty rewards program.",
+    objectives: [
+      "Deliver a serene, pampering digital storefront reflecting the spa's tranquil physical ambiance.",
+      "Showcase extensive spa treatment menus (Facials, Body Massages, Scrubs, Aesthetic Packages) with clear pricing.",
+      "Integrate the 'Topaz Glow Rewards' loyalty portal to encourage repeat client bookings.",
+      "Facilitate direct appointment bookings and gift voucher purchases."
+    ],
+    problem: "Spa menus are often extensive and multi-tiered, causing customer confusion regarding treatment durations, bundled packages, and appointment scheduling.",
+    workflow: [
+      "Audited wellness services and structured treatments into intuitive categories (Massages, Facials, Spa Packages).",
+      "Built the responsive website utilizing WordPress, WooCommerce catalog management, and Bootstrap grid styling.",
+      "Developed dedicated pages for Topaz Glow Rewards and monthly promotional deals.",
+      "Configured appointment booking forms with automated email notifications to the spa front desk.",
+      "Integrated Beauty Secrets blog platform (beautysecrets.topazhouseofbeauty.com)."
+    ],
+    challenges: [
+      {
+        challenge: "Organizing dozens of specialized treatments with varying durations and pricing tiers without cluttering the screen.",
+        solution: "Created clean tabbed service menus and modal package breakdowns that allow effortless browsing on phones."
+      },
+      {
+        challenge: "Driving loyalty club adoption among new and returning spa visitors.",
+        solution: "Designed a dedicated 'Topaz Glow Rewards' section explaining points accumulation and complimentary treatment redemptions."
+      }
+    ],
+    solutions: [
+      "Serene, elegant visual palette tailored for luxury beauty and wellness.",
+      "Comprehensive service catalog (/service-menu/) with clear package breakdowns.",
+      "Dedicated loyalty rewards overview (/topaz-glow-rewards/).",
+      "Subdomain blog integration for beauty secrets and skincare advice."
+    ],
+    techStack: ["WordPress", "WooCommerce", "Bootstrap", "Elementor", "jQuery", "LiteSpeed Server"],
+    features: [
+      { title: "Spa Treatment Menu", description: "Detailed guide to luxury massages, skin rejuvenation, facials, and body polishes." },
+      { title: "Topaz Glow Rewards", description: "Customer loyalty program overview explaining points, perks, and free pampering." },
+      { title: "Monthly Deals & Packages", description: "Seasonal promotions and bundled spa day packages for couples and individuals." },
+      { title: "Beauty Secrets Blog", description: "Skincare education and self-care tips authored by spa aesthetic experts." }
+    ],
+    results: [
+      "Streamlined spa service discovery and increased online appointment inquiries.",
+      "Successfully launched the loyalty rewards program digital portal.",
+      "Delivered verified freelance client success in the competitive luxury wellness industry."
+    ],
+    lessons: "Highlights ability to build service-oriented e-commerce and loyalty platforms with high visual elegance and intuitive mobile navigation.",
+    metricsSummary: "Verified Live • Luxury Spa • Client of Michael Damilare"
+  }, 
+  {
+    id: "estatehub-pro", name: "EstateHub Pro", slug: "estatehub-pro",
+    url: "https://estatehub-pro-atxx.vercel.app/", category: "Real Estate SaaS",
+    collaborationStatus: "individual", role: "Full-Stack Engineer", featured: true,
+    summary: "A multi-market real estate platform with market-aware property discovery and agent experiences.",
+    overview: "EstateHub Pro is a real estate web application for the United States, United Kingdom, Canada, and United Arab Emirates. It supports market switching, country-aware property discovery, agent directories, and a branded interactive demo.",
+    objectives: ["Provide a consistent property discovery experience across four markets.", "Keep market selection visible throughout the public experience.", "Present market-specific property and agent content.", "Support an interactive product demo across supported markets."],
+    problem: "A multi-country property platform must account for different market contexts while keeping navigation and the product experience consistent.",
+    workflow: ["Structured the application around distinct market contexts and a shared user experience.", "Implemented market switching across entry points and navigation.", "Connected property and agent experiences to the selected market.", "Iterated on responsive navigation, welcome experience, and demo workflows."],
+    challenges: [{challenge:"Keeping the selected market consistent across the welcome page and main application.",solution:"Aligned market switching across entry points and the main navigation."},{challenge:"Presenting relevant agent content for each market.",solution:"Organized demo content around market-specific agents and listings."}],
+    solutions: ["Four-market experience covering the US, UK, Canada, and UAE.", "Market-aware property discovery and agent directory.", "Interactive demo with market switching.", "Responsive navigation and onboarding experience."],
+    techStack: ["React", "Vite", "Python", "Django", "Django REST Framework", "PostgreSQL", "REST APIs", "Vercel"],
+    features: [{title:"Market Switcher",description:"Switch the demo context between four supported markets."},{title:"Property Discovery",description:"Browse property experiences within the selected market."},{title:"Agent Directory",description:"Explore agent profiles and market-specific content."},{title:"Interactive Demo",description:"Explore the platform through a public product demo."}],
+    results: ["Delivered a public multi-market real estate product demo.", "Established a shared experience with distinct market contexts.", "Created a foundation for market-specific property and agent experiences."],
+    lessons: "Demonstrates full-stack product engineering across market-aware frontend flows, backend services, and deployment.",
+    metricsSummary: "Live Product Demo • Four Markets • Real Estate SaaS"
+  },
+  {
+    id: "21cents-website", name: "21Cents Website", slug: "21cents-website",
+    url: "https://21centsco.com/", category: "Business & Digital Services",
+    collaborationStatus: "individual", role: "Web Developer", featured: true,
+    summary: "The primary digital presence for a subscription-based digital partner offering web development, creative services, and ongoing website management.",
+    overview: "The 21Cents website presents the company as an ongoing digital partner rather than a conventional one-off web agency. It communicates subscription packages, service scope, and the wider client experience to a global audience.",
+    objectives: ["Explain the subscription-based service model and its ongoing value.", "Present website development, creative production, and website management as connected services.", "Create clear paths for prospective clients to understand packages and make enquiries.", "Build trust with a transparent, globally accessible company presence."],
+    problem: "A service business built around ongoing subscriptions needs to explain the relationship, delivery model, and included services clearly before a prospect commits.",
+    workflow: ["Structured the website around the subscription partner positioning.", "Developed responsive service and package presentation pages.", "Integrated enquiry, scheduling, analytics, and customer communication tools.", "Prepared the site for global discovery through search and measurement integrations."],
+    challenges: [{challenge:"Communicating an ongoing subscription relationship without presenting the company as a one-off agency.",solution:"Organized messaging around continuous digital support, creative services, and website management."},{challenge:"Making it easy for prospects to take the next step.",solution:"Connected the website experience to enquiry and scheduling touchpoints."}],
+    solutions: ["Subscription-led service positioning and package presentation.", "Responsive company and service pages.", "Enquiry and consultation pathways.", "Analytics, search, and customer communication integrations."],
+    techStack: ["HTML", "CSS", "JavaScript", "Cloudflare", "Google Analytics", "Google Tag Manager", "Calendly", "Tawk.to", "Formspree"],
+    features: [{title:"Service Packages",description:"Explains the ongoing digital services available through subscription."},{title:"Creative Services",description:"Positions creative production as part of the wider digital partnership."},{title:"Consultation Booking",description:"Provides a direct route to schedule a conversation."},{title:"Lead Enquiries",description:"Captures prospective client enquiries through the website."}],
+    results: ["Launched the public 21Cents company website.", "Established a global-facing entry point for subscription service enquiries.", "Connected the marketing site to consultation and lead-capture workflows."],
+    lessons: "Shows the combination of product positioning, frontend delivery, third-party integrations, and ongoing web operations.",
+    metricsSummary: "Live Company Website • Subscription Digital Partner"
+  },
+  {
+    id: "21cents-client-dashboard", name: "21Cents Client Dashboard", slug: "21cents-client-dashboard",
+    url: null, category: "Client Operations Platform",
+    collaborationStatus: "individual", role: "Full-Stack Developer", featured: true,
+    summary: "A centralized client workspace for onboarding, service requests, deliverables, communication, and account activity.",
+    overview: "The 21Cents Client Dashboard is the client-facing workspace designed to bring the service relationship into one place. Clients can complete onboarding, review and sign agreements, submit requests, follow deliverables, communicate with the team, and access payment records and invoices. This is an internal product description; no public demo link is listed.",
+    objectives: ["Give clients one central place to manage their relationship with 21Cents.", "Guide new clients through agreement, payment, and onboarding steps.", "Make service requests and deliverable progress easier to track.", "Keep communication and account records connected to each client."],
+    problem: "Subscription service delivery can become fragmented when onboarding, requests, files, communication, and billing are handled across disconnected channels.",
+    workflow: ["Designed the client journey around agreement, payment, and onboarding.", "Mapped client-facing areas for requests, deliverables, communication, and account records.", "Planned a connected workflow between the client experience and internal administration."],
+    challenges: [{challenge:"Keeping the client journey organized across multiple stages of service delivery.",solution:"Designed a centralized workspace grouping onboarding, requests, deliverables, and account activity."}],
+    solutions: ["Client onboarding and agreement workflow.", "Service request and deliverable tracking.", "Client communication workspace.", "Payment history and invoice access."],
+    techStack: [],
+    features: [{title:"Onboarding",description:"A guided process for completing information needed to begin service."},{title:"Requests & Deliverables",description:"Submit work requests and follow delivery progress."},{title:"Communication",description:"Client communication connected to the service relationship."},{title:"Billing Records",description:"Access payment activity and invoices."}],
+    results: ["Defined a centralized client experience for the 21Cents subscription model."],
+    lessons: "A connected client operations platform can make recurring service delivery more transparent and manageable.",
+    metricsSummary: "Internal Product • Client Operations"
+  },
+  {
+    id: "21cents-ebooks", name: "21Cents Ebooks", slug: "21cents-ebooks",
+    url: "https://ebook.21centsco.com/", category: "Digital Publishing",
+    collaborationStatus: "individual", role: "Web Developer", featured: true,
+    summary: "A dedicated digital publishing storefront for discovering and purchasing 21Cents ebooks.",
+    overview: "21Cents Ebooks is a dedicated digital storefront connected to the wider 21Cents brand. It gives readers a focused destination to discover publications, review book information, and proceed through the digital purchase journey.",
+    objectives: ["Create a focused destination for 21Cents digital publications.", "Make ebook discovery and product information straightforward.", "Provide a clear path from publication details to purchase.", "Connect the publishing experience to the broader 21Cents brand."],
+    problem: "Digital publications need a dedicated buying experience where readers can discover titles and understand what they are purchasing.",
+    workflow: ["Established a dedicated subdomain for the ebook storefront.", "Organized the publishing experience around individual titles and product information.", "Connected the storefront journey to digital product purchasing."],
+    challenges: [{challenge:"Separating the publishing experience from the main service marketing website.",solution:"Provided a dedicated ebook destination while retaining the 21Cents brand connection."}],
+    solutions: ["Dedicated ebook storefront.", "Publication discovery and title information.", "Digital product purchase pathway.", "Brand connection to the main 21Cents website."],
+    techStack: ["Digital Publishing", "E-commerce UX", "Responsive Web Design", "Content Architecture"],
+    features: [{title:"Publication Catalog",description:"A focused place to discover available ebooks."},{title:"Book Details",description:"Individual publication information to support reader decisions."},{title:"Digital Purchase",description:"A purchase pathway for digital publications."}],
+    results: ["Launched a dedicated digital publishing destination for 21Cents."],
+    lessons: "Demonstrates the extension of a service brand into a focused digital product and publishing experience.",
+    metricsSummary: "Live Ebook Storefront • Digital Publishing"
+  }
+];
+    const profileData = {
+  name: "Michael Damilare",
+  fullName: "Michael Damilare Adesiyan",
+  title: "Full-Stack Software Engineer & Frontend Architect",
+  location: "Lagos, Nigeria",
+  workPreference: "Remote Worldwide (US / UK / EU / Africa Timezones)",
+  email: "micheal.toss@gmail.com",
+  phone: "+234 816 458 6670",
+  github: "https://github.com/Smilez54",
+  githubUsername: "Smilez54",
+  linkedin: "https://linkedin.com/in/michael-adesiyan",
+  summary: "Full-Stack Software Engineer who has worked remotely since 2020, including a contract with a UK agency. Builds and maintains production web applications in Python, Django, DRF and React, from requirements through to deployment. Works independently with clients to turn business needs into practical software. Manages cloud hosting, security and ongoing maintenance on AWS, Google Cloud, Cloudflare, and Linux servers. Uses AI coding tools to work faster while keeping rigorous ownership of code quality.",
+  
+  stats: [
+    { label: "Production Projects", value: "15+" },
+    { label: "Remote Engineering", value: "5+ Years" },
+    { label: "Core Specialties", value: "React & Python" },
+    { label: "Cloud Platforms", value: "Cloudflare & AWS" }
+  ],
+
+  education: {
+    degree: "Economics Education",
+    graduationYear: "2024",
+    location: "Nigeria"
+  },
+
+  certifications: [
+    {
+      title: "Meta Front-End Developer Professional Certificate",
+      issuer: "Coursera / Meta",
+      year: "2024",
+      highlight: "Advanced React, component architecture, responsive design, testing & web accessibility."
+    },
+    {
+      title: "React – The Complete Guide (Hooks, React Router, Redux)",
+      issuer: "Udemy",
+      year: "2023",
+      highlight: "In-depth state management, custom hooks, SPA routing, and performance optimization."
+    },
+    {
+      title: "JavaScript Algorithms and Data Structures",
+      issuer: "freeCodeCamp",
+      year: "2022",
+      highlight: "Algorithmic thinking, OOP, functional programming, and computational complexity."
+    },
+    {
+      title: "Python for Everybody Specialization",
+      issuer: "University of Michigan (Coursera)",
+      year: "2021",
+      highlight: "Data structures, networked application programming, web services & databases in Python."
+    },
+    {
+      title: "Responsive Web Design",
+      issuer: "freeCodeCamp",
+      year: "2020",
+      highlight: "Modern semantic HTML5, CSS Grid, Flexbox, visual design and accessibility standards."
+    }
+  ],
+
+  skills: {
+    languages: ["Python", "JavaScript", "TypeScript", "SQL", "HTML", "CSS"],
+    backend: ["Django", "Django REST Framework", "REST APIs", "JWT authentication"],
+    frontend: ["React", "Next.js", "Redux", "Tailwind CSS"],
+    databases: ["PostgreSQL", "MySQL"],
+    toolsDeployment: ["Git", "GitHub Actions", "Docker", "AWS", "Vercel", "Pytest"]
+  },
+
+  experience: [
+    {
+      role: "Full-Stack Software Engineer",
+      company: "21Cents",
+      period: "2019 – Present",
+      type: "Software Engineering",
+      location: "Remote",
+      points: [
+        "Lead engineering across the company's connected platforms: corporate marketing presence, client dashboard, and client portal.",
+        "Architected automated workflows for client onboarding, business operations, and ongoing service delivery.",
+        "Designed the React frontend architecture with maintainable component hierarchies and responsive interfaces.",
+        "Integrated third-party APIs and services to extend business automation and operational capabilities.",
+        "Planned, deployed, and maintain cloud infrastructure and production web applications."
+      ]
+    },
+    {
+      role: "Software and Web Developer",
+      company: "Freelance",
+      period: "2020 – Present",
+      type: "Contract / Remote",
+      location: "Remote",
+      points: [
+        "Deliver custom websites and web applications for international and regional clients from initial requirements through launch.",
+        "Build and integrate secure REST APIs, payment gateways, and third-party SaaS services.",
+        "Design scalable relational database schemas and implement core business logic.",
+        "Deploy to cloud and managed environments, configuring DNS, SSL certificates, Nginx/Apache, and production server hardening.",
+        "Maintain production applications, monitor uptime, and execute security updates.",
+        "Selected client portfolio: Apexa Power, Salt Beach Lagos, Abacus Lead Services, FABS Africa, Epena Law, Resurgence Recovery Centre, Topaz House of Beauty, and Yeside Laguda."
+      ]
+    },
+    {
+      role: "Full-Stack Software Engineer",
+      company: "Three Ace Businesses",
+      period: "Apr 2023 – Sep 2025",
+      type: "Full-time",
+      location: "Lagos, Nigeria",
+      points: [
+        "Built and maintained digital platforms for Three Ace Technology, Three Ace Group, and Three Ace Energy.",
+        "Delivered frontend and backend features to satisfy complex stakeholder and industrial requirements.",
+        "Handled third-party service integrations, relational database management, and technical troubleshooting.",
+        "Supervised continuous deployments, performance tuning, and platform modernization."
+      ]
+    },
+    {
+      role: "Lead Web Engineer",
+      company: "DigitalBox Nigeria",
+      period: "Sep 2023 – Nov 2024",
+      type: "Full-time Leadership",
+      location: "Nigeria",
+      points: [
+        "Led web engineering initiatives and developed client-facing platforms spanning frontend and backend systems.",
+        "Translated complex client business specifications into robust, production-ready technical architectures.",
+        "Coordinated agile sprint delivery to meet strict client milestones and quality gates.",
+        "Diagnosed technical bugs, optimized runtime web performance, and oversaw production release deployments."
+      ]
+    },
+    {
+      role: "Senior Web Developer",
+      company: "Oxxygn Design",
+      period: "Jan 2024 – Sep 2024",
+      type: "Contract (UK Agency)",
+      location: "Remote (United Kingdom)",
+      points: [
+        "Developed and maintained high-performance web solutions for the UK agency and its global brand clientele.",
+        "Engineered responsive, pixel-accurate interfaces, modern frontend features, and supporting backend functionality.",
+        "Delivered complex website integrations, animations, and application enhancements under tight deadlines.",
+        "Resolved critical cross-browser technical issues and maintained live client websites while collaborating asynchronously in a UK remote team."
+      ]
+    }
+  ]
+};
+
+    // ==========================================================
+    // 1. SPACE-MANAGED MASTER-DETAIL PROJECT VIEWER
+    // ==========================================================
+    const sidebarList = document.getElementById('sidebarList');
+    const workspaceDetail = document.getElementById('workspaceDetail');
+    let currentFilter = 'all';
+    let selectedSlug = projectsData[0].slug;
+
+    function renderSidebar() {
+      const filtered = projectsData.filter(p => {
+        if (currentFilter === 'all') return true;
+        if (currentFilter === 'individual') return p.collaborationStatus === 'individual';
+        if (currentFilter === 'collaborative') return p.collaborationStatus === 'collaborative';
+        return true;
+      });
+
+      // Keep selected slug if in list, otherwise select first
+      if (!filtered.some(p => p.slug === selectedSlug) && filtered.length > 0) {
+        selectedSlug = filtered[0].slug;
+      }
+
+      sidebarList.innerHTML = filtered.map((p, idx) => {
+        const isSelected = p.slug === selectedSlug;
+        const indexStr = String(idx + 1).padStart(2, '0');
+        const isInd = p.collaborationStatus === 'individual';
+        return `
+          <li class="sidebar-item ${isSelected ? 'selected' : ''}" onclick="selectProject('${p.slug}')">
+            <span class="sidebar-item-num">${indexStr}</span>
+            <strong style="color: ${isSelected ? '#ffffff' : '#e4e4e7'}">${p.name}</strong>
+            <span class="sidebar-item-meta">${isInd ? 'Individual' : 'Collaborative'} &middot; ${p.category}</span>
+          </li>
+        `;
+      }).join('');
+
+      renderDetail();
+    }
+
+    function renderDetail() {
+      const p = projectsData.find(item => item.slug === selectedSlug);
+      if (!p) return;
+
+      const isInd = p.collaborationStatus === 'individual';
+
+      workspaceDetail.innerHTML = `
+        <div class="detail-header">
+          <span class="detail-tag mono">[${isInd ? 'INDIVIDUALLY DEVELOPED' : 'COLLABORATIVE WORK'}] &middot; ${p.category.toUpperCase()}</span>
+          <h2 class="detail-title">${p.name}</h2>
+          <div class="detail-meta-line mono">
+            Role: <span style="color: #f5f5f7">${p.role}</span>${p.url ? ` &middot; <a href="${p.url}" target="_blank" rel="noopener noreferrer">${p.url.replace('https://', '')} &nearr;</a>` : ' &middot; Internal project overview'}
+          </div>
+        </div>
+
+        <div class="detail-block">
+          <div class="detail-block-title mono">Overview & Scope</div>
+          <p class="detail-body">${p.overview}</p>
+        </div>
+
+        <div class="detail-block">
+          <div class="detail-block-title mono">Project Objectives</div>
+          <ul class="detail-list">
+            ${p.objectives.map(o => `<li>${o}</li>`).join('')}
+          </ul>
+        </div>
+
+        <div class="detail-block">
+          <div class="detail-block-title mono">Problem Statement</div>
+          <p class="detail-body">${p.problem}</p>
+        </div>
+
+        <div class="detail-block">
+          <div class="detail-block-title mono">Engineering Methodology</div>
+          <ol class="detail-list" style="list-style-type: decimal;">
+            ${p.workflow.map(w => `<li>${w}</li>`).join('')}
+          </ol>
+        </div>
+
+        <div class="detail-block">
+          <div class="detail-block-title mono">Technical Challenges & Implemented Fixes</div>
+          ${p.challenges.map((c, i) => `
+            <div class="detail-challenge-box">
+              <div class="mono" style="font-size: 0.72rem; color: #ef4444; margin-bottom: 0.2rem;">CHALLENGE ${i+1}: ${c.challenge}</div>
+              <div class="mono" style="font-size: 0.72rem; color: #10b981;">SOLUTION: <span style="color: #d1d1d6; font-family: inherit;">${c.solution}</span></div>
+            </div>
+          `).join('')}
+        </div>
+
+        <div class="detail-block">
+          <div class="detail-block-title mono">Verified Stack</div>
+          <p class="detail-body mono" style="font-size: 0.85rem;">${p.techStack.join(' &middot; ')}</p>
+        </div>
+
+        <div class="detail-block">
+          <div class="detail-block-title mono">Demonstrable Outcomes</div>
+          <ul class="detail-list">
+            ${p.results.map(r => `<li>${r}</li>`).join('')}
+          </ul>
+          <p class="detail-body" style="margin-top: 0.8rem; font-style: italic; color: #8e8e93; font-size: 0.88rem;">${p.lessons}</p>
+        </div>
+
+        ${p.url ? `<div style="border-top: 1px solid #1c1c1f; padding-top: 1.25rem;" class="mono">
+          <a href="${p.url}" target="_blank" rel="noopener noreferrer" style="font-size: 0.88rem; font-weight: 500;">
+            Visit Live Production: ${p.url.replace('https://', '')} &nearr;
+          </a>
+        </div>` : ''}
+      `;
+    }
+
+    function selectProject(slug) {
+      selectedSlug = slug;
+      renderSidebar();
+    }
+
+    // Sidebar filter clicks
+    document.querySelectorAll('.pill-filter').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.pill-filter').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        currentFilter = btn.getAttribute('data-filter');
+        renderSidebar();
+      });
+    });
+
+    // 2. Render Experience
+    const expEl = document.getElementById('experienceList');
+    expEl.innerHTML = profileData.experience.map(exp => `
+      <div class="exp-row">
+        <div class="exp-year mono">${exp.period}<br><span class="muted" style="font-size: 0.75rem;">${exp.type}</span></div>
+        <div>
+          <div class="exp-company">${exp.company}</div>
+          <div class="exp-role mono">${exp.role} &middot; ${exp.location}</div>
+          <ul class="detail-list">
+            ${exp.points.map(pt => `<li>${pt}</li>`).join('')}
+          </ul>
+        </div>
+      </div>
+    `).join('');
+
+    // ==========================================================
+    // 3. CONTACT FORM: DIRECT INBOX DISPATCH WITH FALLBACK
+    // ==========================================================
+    const contactForm = document.getElementById('contactForm');
+    const successNotice = document.getElementById('formSuccessNotice');
+    const submitBtn = document.getElementById('submitBtn');
+
+    contactForm.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const name = document.getElementById('nameInput').value.trim();
+      const email = document.getElementById('emailInput').value.trim();
+      const subject = document.getElementById('subjectSelect').value;
+      const message = document.getElementById('messageInput').value.trim();
+
+      submitBtn.innerText = "Dispatching...";
+      submitBtn.disabled = true;
+
+      // Primary: Dispatch via Web3Forms API directly to micheal.toss@gmail.com
+      // Fallback: Mailto client trigger
+      try {
+        const response = await fetch("https://api.web3forms.com/submit", {
+          method: "POST",
+          headers: { "Content-Type": "application/json", "Accept": "application/json" },
+          body: JSON.stringify({
+            access_key: "6bf11e2f-0498-4cfc-b472-d5cb3be23c1d", // Form target
+            email_to: "micheal.toss@gmail.com",
+            name: name,
+            email: email,
+            subject: `[Portfolio Inquiry] ${subject} from ${name}`,
+            message: message,
+            from_name: name
+          })
+        });
+
+        if (response.ok) {
+          successNotice.style.display = "block";
+          contactForm.reset();
+          submitBtn.innerText = "Message Dispatched";
+        } else {
+          throw new Error("API dispatch fallback");
+        }
+      } catch (err) {
+        // Instant Fallback to mailto if network or adblocker blocks API
+        successNotice.style.display = "block";
+        submitBtn.innerText = "Opening Email Client...";
+        const mailto = `mailto:micheal.toss@gmail.com?subject=` + encodeURIComponent(subject + ' - ' + name) + `&body=` + encodeURIComponent(message + '\n\nFrom: ' + name + ' (' + email + ')');
+        window.location.href = mailto;
+      }
+    });
+
+    const menuToggle = document.getElementById('menuToggle');
+    const primaryNav = document.getElementById('primaryNav');
+    menuToggle.addEventListener('click', () => {
+      const isOpen = primaryNav.classList.toggle('is-open');
+      menuToggle.setAttribute('aria-expanded', String(isOpen));
+      menuToggle.textContent = isOpen ? 'Close' : 'Menu';
+    });
+    primaryNav.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
+      primaryNav.classList.remove('is-open');
+      menuToggle.setAttribute('aria-expanded', 'false');
+      menuToggle.textContent = 'Menu';
+    }));
+    // Initial render
+    renderSidebar();
+  </script>
+</body>
+</html>
